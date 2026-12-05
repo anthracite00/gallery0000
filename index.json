@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "updatedAt": 1796324650362,
+  "updatedAt": 1796494664423,
   "items": [
+    {
+      "id": "cdffcbb2e97710",
+      "name": "Black Lace Slip Dress",
+      "description": "A black fitted slip dress with sheer lace panels is worn under a black floral lace bolero shrug, accessorized with long black gloves and a gold necklace.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items/cdffcbb2e97710.jpg",
+      "thumb": "thumbs/cdffcbb2e97710.jpg",
+      "addedAt": 1796494664423
+    },
+    {
+      "id": "acca7dbf7315bd",
+      "name": "Black Lace Corset Set",
+      "description": "A black two-piece lingerie set features a lace-trimmed corset top and a matching sheer mesh mini skirt with floral lace appliqué and attached garter straps.",
+      "type": "underwear",
+      "gender": "female",
+      "image": "items/acca7dbf7315bd.jpg",
+      "thumb": "thumbs/acca7dbf7315bd.jpg",
+      "addedAt": 1796494649358
+    },
     {
       "id": "9de0ffda2b97fb",
       "name": "Teal Tulle Gown",
