@@ -1,7 +1,407 @@
 {
   "version": 1,
-  "updatedAt": 1796696016644,
+  "updatedAt": 1796738681147,
   "items": [
+    {
+      "id": "87a495d8dc4f47",
+      "name": "Black Feather Gown",
+      "description": "Black gown with a dramatic, oversized feathered collar and a fitted leather-like bodice. It features a feathered peplum waist with a central jewel and a flowing, sheer black skirt with a high slit.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items/87a495d8dc4f47.jpg",
+      "thumb": "thumbs/87a495d8dc4f47.jpg",
+      "addedAt": 1796738681147
+    },
+    {
+      "id": "c4fdd14c55eb0c",
+      "name": "Purple & Green Gown",
+      "description": "Purple gown with a structured bodice and a patterned central panel. It is worn under a long green velvet overgown with wide draped sleeves and gold jeweled trim along the edges and waist.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/c4fdd14c55eb0c.jpg",
+      "thumb": "thumbs/c4fdd14c55eb0c.jpg",
+      "addedAt": 1796738631124
+    },
+    {
+      "id": "0cfc0effee3443",
+      "name": "Silver Beaded Gown",
+      "description": "Blue gown heavily embellished with cascading silver beading and pearl strands. It features a high neckline, long draped sleeves, and a flowing skirt with a watercolor-like finish.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items/0cfc0effee3443.jpg",
+      "thumb": "thumbs/0cfc0effee3443.jpg",
+      "addedAt": 1796738607946
+    },
+    {
+      "id": "5fbda75eb08cfb",
+      "name": "Black & Gold Gown",
+      "description": "Black off-the-shoulder gown with a sweetheart neckline and a heavily gold-embroidered bodice. It features long sheer lace sleeves and a voluminous black skirt with gold botanical appliqués.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/5fbda75eb08cfb.jpg",
+      "thumb": "thumbs/5fbda75eb08cfb.jpg",
+      "addedAt": 1796738583248
+    },
+    {
+      "id": "c17fddd23faf1c",
+      "name": "Dark Feather Gown",
+      "description": "Black gown with a fitted lace bodice and a dramatic black feathered collar and shoulder details. It features intricate silver and red jewel embellishments and a long, flowing black cape.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items/c17fddd23faf1c.jpg",
+      "thumb": "thumbs/c17fddd23faf1c.jpg",
+      "addedAt": 1796738558737
+    },
+    {
+      "id": "bfc0e10eb5a8b0",
+      "name": "Plaid & Black",
+      "description": "Red and black buffalo plaid cropped sweater with a crew neckline. A black button-front mini skirt with a ring belt, a black studded newsboy cap, and black platform boots with buckle straps complete the look.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items/bfc0e10eb5a8b0.jpg",
+      "thumb": "thumbs/bfc0e10eb5a8b0.jpg",
+      "addedAt": 1796738535631
+    },
+    {
+      "id": "ac208fe268dd67",
+      "name": "Dark Victorian Gown",
+      "description": "Black gown with a draped, off-the-shoulder neckline and a high lace collar. It features long fitted sleeves, a silver ornate bodice panel with a red gem, and a full skirt with a central silver patterned panel and draped overskirt.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items/ac208fe268dd67.jpg",
+      "thumb": "thumbs/ac208fe268dd67.jpg",
+      "addedAt": 1796738515012
+    },
+    {
+      "id": "03bad6c3ac48fd",
+      "name": "Red Plaid Set",
+      "description": "Red plaid cropped blazer worn over a white ribbed turtleneck sweater. A matching red plaid pleated mini skirt, a red velvet headband, white socks, and white Mary Jane heels complete the look.",
+      "type": "work",
+      "gender": "female",
+      "image": "items/03bad6c3ac48fd.jpg",
+      "thumb": "thumbs/03bad6c3ac48fd.jpg",
+      "addedAt": 1796738479148
+    },
+    {
+      "id": "db30c6483e72d4",
+      "name": "White & Tan Corset",
+      "description": "White long-sleeve button-up shirt dress worn with a tan underbust corset belt featuring gold hook-and-eye closures. White over-the-knee stiletto boots and a tan Prada shoulder bag complete the look.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items/db30c6483e72d4.jpg",
+      "thumb": "thumbs/db30c6483e72d4.jpg",
+      "addedAt": 1796738455721
+    },
+    {
+      "id": "d33eff4f57cfb4",
+      "name": "White & Corset",
+      "description": "White oversized long-sleeve button-up shirt with voluminous sleeves, cinched at the waist with a wide black corset belt. Black leather thigh-high boots, a black leather crossbody bag, and layered silver necklaces complete the look.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items/d33eff4f57cfb4.jpg",
+      "thumb": "thumbs/d33eff4f57cfb4.jpg",
+      "addedAt": 1796738436875
+    },
+    {
+      "id": "3e0b1ad14fa8ff",
+      "name": "Denim & Leather",
+      "description": "Oversized medium wash denim shirt jacket with chest pockets and a button front. Black leather thigh-high stiletto boots complete the look.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items/3e0b1ad14fa8ff.jpg",
+      "thumb": "thumbs/3e0b1ad14fa8ff.jpg",
+      "addedAt": 1796738384542
+    },
+    {
+      "id": "eaabd6d6b4d4bb",
+      "name": "Dark Harness",
+      "description": "Dark grey button-up shirt with rolled sleeves, worn under a black leather harness and a black belt. Black skinny jeans and black lace-up knee-high boots complete the look.",
+      "type": "work",
+      "gender": "female",
+      "image": "items/eaabd6d6b4d4bb.jpg",
+      "thumb": "thumbs/eaabd6d6b4d4bb.jpg",
+      "addedAt": 1796738358928
+    },
+    {
+      "id": "3bdfbbeade67c2",
+      "name": "Brown & Burgundy Suit",
+      "description": "Dark brown blazer worn over a burgundy button-up vest and a white collared shirt with a burgundy neck tie. Brown pinstriped trousers with a black belt and a brown leather handbag complete the look.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items/3bdfbbeade67c2.jpg",
+      "thumb": "thumbs/3bdfbbeade67c2.jpg",
+      "addedAt": 1796738335408
+    },
+    {
+      "id": "9d13b9fae3dc67",
+      "name": "Black & Shearling Coat",
+      "description": "Black long coat with a large white shearling collar and lapels. It features a wide black belt with a silver buckle, worn over a deep red top and paired with long red leather gloves.",
+      "type": "outer",
+      "gender": "female",
+      "image": "items/9d13b9fae3dc67.jpg",
+      "thumb": "thumbs/9d13b9fae3dc67.jpg",
+      "addedAt": 1796738304194
+    },
+    {
+      "id": "3b03de8ab3be95",
+      "name": "Black Utility Jumpsuit",
+      "description": "Black utility jumpsuit with a deep V-neckline, wide collar, and a front zipper. It features a cinched waist, multiple flap and cargo pockets, and strap details, worn over a blue top.",
+      "type": "work",
+      "gender": "female",
+      "image": "items/3b03de8ab3be95.jpg",
+      "thumb": "thumbs/3b03de8ab3be95.jpg",
+      "addedAt": 1796738179715
+    },
+    {
+      "id": "deb71eafa919c0",
+      "name": "Fair Isle Sweater",
+      "description": "Cream Fair Isle patterned V-neck sweater worn over a white collared shirt with a brown tie. High-waisted olive green trousers with button details complete the look.",
+      "type": "work",
+      "gender": "female",
+      "image": "items/deb71eafa919c0.jpg",
+      "thumb": "thumbs/deb71eafa919c0.jpg",
+      "addedAt": 1796738158834
+    },
+    {
+      "id": "e87aadbf9d54cf",
+      "name": "Rose & Leopard",
+      "description": "Dusty rose ribbed knit turtleneck sweater with voluminous sleeves. It is paired with a brown and black leopard print midi skirt featuring a gathered side slit, a brown shoulder bag, and a gold necklace.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items/e87aadbf9d54cf.jpg",
+      "thumb": "thumbs/e87aadbf9d54cf.jpg",
+      "addedAt": 1796738136872
+    },
+    {
+      "id": "202a2e1cf402c5",
+      "name": "Red Velvet Gown",
+      "description": "Deep red velvet gown with a corset-style lace-up bodice and voluminous sheer white sleeves. It features intricate gold embroidery, a high ruffled lace collar, and a full skirt with lace panels.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/202a2e1cf402c5.jpg",
+      "thumb": "thumbs/202a2e1cf402c5.jpg",
+      "addedAt": 1796738112356
+    },
+    {
+      "id": "e43a75bbf41419",
+      "name": "Beige & Black",
+      "description": "Beige cropped cardigan with voluminous sleeves, worn over a black camisole. Black high-waisted tailored trousers with a black belt, a gold chain necklace, and a light pink chain-strap handbag complete the look.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items/e43a75bbf41419.jpg",
+      "thumb": "thumbs/e43a75bbf41419.jpg",
+      "addedAt": 1796738088338
+    },
+    {
+      "id": "ccda9b1d1c8cf2",
+      "name": "Green Satin Robe",
+      "description": "Emerald green satin robe with a deep V-neckline, wide sleeves, and a belted waist tie.",
+      "type": "home",
+      "gender": "female",
+      "image": "items/ccda9b1d1c8cf2.jpg",
+      "thumb": "thumbs/ccda9b1d1c8cf2.jpg",
+      "addedAt": 1796738060945
+    },
+    {
+      "id": "fd4a0baecbc2ae",
+      "name": "Olive Brocade Dress",
+      "description": "Olive green structured dress with a square neckline and long sleeves. It features a button-front bodice, a flared peplum waist, and a fitted pencil skirt, all in a textured floral brocade fabric.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items/fd4a0baecbc2ae.jpg",
+      "thumb": "thumbs/fd4a0baecbc2ae.jpg",
+      "addedAt": 1796738038853
+    },
+    {
+      "id": "c6738ce6cc3d7e",
+      "name": "White Satin Gown",
+      "description": "White satin floor-length gown with a high neckline and a chest cutout. It features voluminous long sleeves, a button-front bodice, and a wide black belt with a silver buckle, paired with black gloves.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items/c6738ce6cc3d7e.jpg",
+      "thumb": "thumbs/c6738ce6cc3d7e.jpg",
+      "addedAt": 1796738012657
+    },
+    {
+      "id": "5220f40e8d6908",
+      "name": "Silver Satin Gown",
+      "description": "Silver satin gown with a deep V-neckline and voluminous long sleeves. It features a fitted, embellished waist and a flowing skirt scattered with small star details.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items/5220f40e8d6908.jpg",
+      "thumb": "thumbs/5220f40e8d6908.jpg",
+      "addedAt": 1796737993672
+    },
+    {
+      "id": "1000989c23a4d7",
+      "name": "Brown & Cream Gown",
+      "description": "Brown and cream gown with a fitted, lace-up bodice and voluminous puff sleeves. It features a brown velvet off-the-shoulder overlay and a full brown skirt with a jeweled center detail.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/1000989c23a4d7.jpg",
+      "thumb": "thumbs/1000989c23a4d7.jpg",
+      "addedAt": 1796737972203
+    },
+    {
+      "id": "7ccbd3f7eb8d52",
+      "name": "Grecian Gown",
+      "description": "Bronze and cream draped gown with an asymmetrical neckline and sheer flowing sleeves. It features a gold collar necklace, a patterned gold waist belt, and a high slit.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/7ccbd3f7eb8d52.jpg",
+      "thumb": "thumbs/7ccbd3f7eb8d52.jpg",
+      "addedAt": 1796737954576
+    },
+    {
+      "id": "947ae8bc24ff79",
+      "name": "Burgundy Drape Set",
+      "description": "Deep burgundy two-piece set featuring a draped off-the-shoulder crop top and a matching high-slit maxi skirt. It includes sheer, split balloon sleeves with gold trim and an ornate gold belt with cascading chains.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/947ae8bc24ff79.jpg",
+      "thumb": "thumbs/947ae8bc24ff79.jpg",
+      "addedAt": 1796737934636
+    },
+    {
+      "id": "9bc3bbfcffbdec",
+      "name": "Egyptian Warrior",
+      "description": "Egyptian-inspired costume featuring a heavily beaded gold collar necklace and a black top with gold crisscross lacing. It is paired with a draped, deep red skirt with a high slit and gold leg wrappings, along with matching gold armbands.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/9bc3bbfcffbdec.jpg",
+      "thumb": "thumbs/9bc3bbfcffbdec.jpg",
+      "addedAt": 1796737916477
+    },
+    {
+      "id": "94c1fe4fd303dd",
+      "name": "Red Folk Dress",
+      "description": "Red and white traditional dress featuring a white blouse with red floral embroidery on the voluminous sleeves. It is worn under a red floral-patterned pinafore dress with wide straps and a high, embroidered waistband.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/94c1fe4fd303dd.jpg",
+      "thumb": "thumbs/94c1fe4fd303dd.jpg",
+      "addedAt": 1796737894776
+    },
+    {
+      "id": "b36e0b87ac5846",
+      "name": "Black & Burgundy Gown",
+      "description": "Black Victorian-style gown with a black lace corset bodice and voluminous puff sleeves. It features deep burgundy velvet trim on the shoulders, a jeweled embellishment at the chest, and a full, draped black skirt with a train.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/b36e0b87ac5846.jpg",
+      "thumb": "thumbs/b36e0b87ac5846.jpg",
+      "addedAt": 1796737850300
+    },
+    {
+      "id": "bff234ffb467bf",
+      "name": "Folk Dress",
+      "description": "Blue and white traditional dress with a white puff-sleeve blouse and a high lace neckline. It features a blue corset-style bodice, a patterned central panel, and a full patterned skirt, cinched with a red braided belt with tassels.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/bff234ffb467bf.jpg",
+      "thumb": "thumbs/bff234ffb467bf.jpg",
+      "addedAt": 1796737828304
+    },
+    {
+      "id": "7c38aba94ea2ad",
+      "name": "Butterfly Gown",
+      "description": "Blue gown with a fitted bodice featuring a silver butterfly and celestial embroidery. It is paired with a long, draped shawl with a textured pattern, scalloped edges, and purple tassels.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/7c38aba94ea2ad.jpg",
+      "thumb": "thumbs/7c38aba94ea2ad.jpg",
+      "addedAt": 1796737807937
+    },
+    {
+      "id": "1cac01cc3cbbe0",
+      "name": "Folk Dress",
+      "description": "Black traditional dress with a white high-neck lace blouse featuring voluminous sleeves. The black bodice is detailed with red trim, intricate embroidery, and ornate gold buttons, paired with a full black skirt and a red-tasseled sash.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/1cac01cc3cbbe0.jpg",
+      "thumb": "thumbs/1cac01cc3cbbe0.jpg",
+      "addedAt": 1796737785955
+    },
+    {
+      "id": "0073ebb0a08ebc",
+      "name": "Blue Floral Gown",
+      "description": "Blue gown with a high lace collar and long sleeves. It features a fitted bodice and a draped, layered skirt with a white floral pattern throughout.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/0073ebb0a08ebc.jpg",
+      "thumb": "thumbs/0073ebb0a08ebc.jpg",
+      "addedAt": 1796737766595
+    },
+    {
+      "id": "37cc6a9cfd4c87",
+      "name": "Beige & Burgundy",
+      "description": "Beige long coat worn over a white lace bustier top. It is paired with matching beige tailored trousers, a wide black belt, a burgundy fringed scarf, a red clutch, and layered silver necklaces.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items/37cc6a9cfd4c87.jpg",
+      "thumb": "thumbs/37cc6a9cfd4c87.jpg",
+      "addedAt": 1796737741678
+    },
+    {
+      "id": "c4804ebdaf1aaa",
+      "name": "Grey & Pink Uniform",
+      "description": "Dark grey cropped blazer with pink trim on the collar and pockets, worn over a white shirt and a dark striped tie. It is paired with a light pink ruched mini skirt and a silver chain belt.",
+      "type": "work",
+      "gender": "female",
+      "image": "items/c4804ebdaf1aaa.jpg",
+      "thumb": "thumbs/c4804ebdaf1aaa.jpg",
+      "addedAt": 1796737718447
+    },
+    {
+      "id": "7f4fee8d357e2d",
+      "name": "Blue & Black Harness",
+      "description": "Blue off-the-shoulder top with long puff sleeves and a fitted silhouette. It features a black strappy harness overlay with silver hardware and a diagonal shoulder strap, paired with black gloves, black trousers, and black lace-up boots.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items/7f4fee8d357e2d.jpg",
+      "thumb": "thumbs/7f4fee8d357e2d.jpg",
+      "addedAt": 1796737697630
+    },
+    {
+      "id": "11d4e547d4ccf3",
+      "name": "Burgundy Corset",
+      "description": "Burgundy and black corset-style top with an off-the-shoulder neckline and long lace sleeves. It features a black lace choker, a front zipper, and a brown leather belt. Black fitted trousers with thigh straps complete the look.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items/11d4e547d4ccf3.jpg",
+      "thumb": "thumbs/11d4e547d4ccf3.jpg",
+      "addedAt": 1796737677391
+    },
+    {
+      "id": "48b5c13e67e456",
+      "name": "Fantasy Corset",
+      "description": "Cream blouse with voluminous sheer sleeves and a deep V-neckline. It is worn under a brown and black patterned corset with a high black waist cincher, accessorized with layered silver chain belts and black clawed gloves, paired with black trousers.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items/48b5c13e67e456.jpg",
+      "thumb": "thumbs/48b5c13e67e456.jpg",
+      "addedAt": 1796737650439
+    },
+    {
+      "id": "a6c8877eeeb411",
+      "name": "Steampunk Pirate",
+      "description": "Burgundy velvet cropped jacket with gold embroidery, worn over a white blouse with red patterned panels. A black corset with gold lacing and studs sits over the waist, paired with dark brown leather trousers and brown boots.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/a6c8877eeeb411.jpg",
+      "thumb": "thumbs/a6c8877eeeb411.jpg",
+      "addedAt": 1796737622986
+    },
+    {
+      "id": "c725c5b3eaf3de",
+      "name": "Black & Gold Gown",
+      "description": "Black and gold ornate gown with an off-the-shoulder neckline and heavily embroidered bodice. It features voluminous sleeves, a silver and gold patterned central panel, and a tiered black lace skirt with gold ruffled trim.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/c725c5b3eaf3de.jpg",
+      "thumb": "thumbs/c725c5b3eaf3de.jpg",
+      "addedAt": 1796737490240
+    },
     {
       "id": "baaefedfcb6fdc",
       "name": "Navy Satin Set",
