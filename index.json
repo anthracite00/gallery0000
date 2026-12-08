@@ -1,7 +1,207 @@
 {
   "version": 1,
-  "updatedAt": 1796738681147,
+  "updatedAt": 1796740296966,
   "items": [
+    {
+      "id": "60ce2b4a1282b7",
+      "name": "Leather & Burgundy",
+      "description": "Black leather bomber jacket worn over a burgundy turtleneck sweater. Black wide-leg trousers, a black leather belt, black leather dress shoes, a black leather flat cap, and a striped scarf complete the look.",
+      "type": "outer",
+      "gender": "male",
+      "image": "items/60ce2b4a1282b7.jpg",
+      "thumb": "thumbs/60ce2b4a1282b7.jpg",
+      "addedAt": 1796740296966
+    },
+    {
+      "id": "cc58c6f061cc73",
+      "name": "Winter Greatcoat",
+      "description": "Grey-green long button-up coat with a fur collar, worn over olive green trousers. A brown fur hat and brown leather boots complete the look.",
+      "type": "outer",
+      "gender": "male",
+      "image": "items/cc58c6f061cc73.jpg",
+      "thumb": "thumbs/cc58c6f061cc73.jpg",
+      "addedAt": 1796740275713
+    },
+    {
+      "id": "35e727aa9afcf2",
+      "name": "Pioneer Uniform",
+      "description": "Dark blue long-sleeve dress with a white collar and a white ruffled apron. A red neckerchief and a small badge complete the look.",
+      "type": "work",
+      "gender": "female",
+      "image": "items/35e727aa9afcf2.jpg",
+      "thumb": "thumbs/35e727aa9afcf2.jpg",
+      "addedAt": 1796740254309
+    },
+    {
+      "id": "5fddaaa0d9f91d",
+      "name": "Brown Lace Dress",
+      "description": "Dark brown short-sleeve dress with a high collar and white lace trim. It features a white lace apron with a ruffled bib and a matching lace collar and cuffs.",
+      "type": "work",
+      "gender": "female",
+      "image": "items/5fddaaa0d9f91d.jpg",
+      "thumb": "thumbs/5fddaaa0d9f91d.jpg",
+      "addedAt": 1796740207256
+    },
+    {
+      "id": "fcb7ef817e189f",
+      "name": "Brown Check Dress",
+      "description": "Brown and white micro-check short-sleeve dress with a pointed collar and button details. A brown leather shoulder bag, cream lace socks, brown platform Mary Jane shoes, and brown wire-rimmed glasses complete the look.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items/fcb7ef817e189f.jpg",
+      "thumb": "thumbs/fcb7ef817e189f.jpg",
+      "addedAt": 1796740186930
+    },
+    {
+      "id": "aaa28ebfbfae5d",
+      "name": "Houndstooth Pinafore",
+      "description": "Black double-breasted coat with a rounded collar and fur cuffs. A grey and white houndstooth pinafore dress worn over a white short-sleeve collared shirt, white tights, and black Mary Jane shoes complete the look.",
+      "type": "work",
+      "gender": "female",
+      "image": "items/aaa28ebfbfae5d.jpg",
+      "thumb": "thumbs/aaa28ebfbfae5d.jpg",
+      "addedAt": 1796740161214
+    },
+    {
+      "id": "ff6a21ee3d93cb",
+      "name": "Brown Leather Bomber",
+      "description": "Brown leather bomber jacket worn over a black turtleneck sweater. Brown trousers, a brown flat cap, and black leather shoes complete the look.",
+      "type": "outer",
+      "gender": "male",
+      "image": "items/ff6a21ee3d93cb.jpg",
+      "thumb": "thumbs/ff6a21ee3d93cb.jpg",
+      "addedAt": 1796740130425
+    },
+    {
+      "id": "aa43c8566d1bbf",
+      "name": "Plaid & Vest",
+      "description": "Grey button-up vest with a white trim, worn over a white short-sleeve blouse. A plaid midi skirt with side buttons and cream bow-embellished heels complete the look.",
+      "type": "work",
+      "gender": "female",
+      "image": "items/aa43c8566d1bbf.jpg",
+      "thumb": "thumbs/aa43c8566d1bbf.jpg",
+      "addedAt": 1796740107665
+    },
+    {
+      "id": "6c4ee49bebf7ce",
+      "name": "Brown Polka Dot",
+      "description": "Brown and white polka dot short-sleeve dress with a white collar and button-front closure. A brown corduroy coat with a fur collar and brown leather Mary Jane heels complete the look.",
+      "type": "outer",
+      "gender": "female",
+      "image": "items/6c4ee49bebf7ce.jpg",
+      "thumb": "thumbs/6c4ee49bebf7ce.jpg",
+      "addedAt": 1796740083212
+    },
+    {
+      "id": "eadb4caf47ec55",
+      "name": "Green Retro Dress",
+      "description": "Green patterned mini dress with short sleeves and a high neckline. It features a teal V-neck bodice overlay with button details, paired with sheer black tights and black Mary Jane heels. A black headband, gold watch, round sunglasses, and a black choker complete the look.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items/eadb4caf47ec55.jpg",
+      "thumb": "thumbs/eadb4caf47ec55.jpg",
+      "addedAt": 1796740061724
+    },
+    {
+      "id": "5a297c7edcca8c",
+      "name": "Black & Cream Mini",
+      "description": "Cream long-sleeve blouse with a large front bow tie, worn under a black sleeveless mini dress with a silver chain detail at the waist. Bright orange tights and black strappy heels complete the look.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items/5a297c7edcca8c.jpg",
+      "thumb": "thumbs/5a297c7edcca8c.jpg",
+      "addedAt": 1796740024322
+    },
+    {
+      "id": "09a95227a536e8",
+      "name": "Plaid & White",
+      "description": "Cream long-sleeve turtleneck sweater tucked into a black and white buffalo plaid pleated mini skirt. White knee-high boots complete the look.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items/09a95227a536e8.jpg",
+      "thumb": "thumbs/09a95227a536e8.jpg",
+      "addedAt": 1796739993921
+    },
+    {
+      "id": "b523de09df8b17",
+      "name": "Burgundy Cardigan",
+      "description": "Burgundy ribbed cropped cardigan worn over a grey top. A black high-waisted midi skirt with a thin brown belt, white tights, and burgundy Mary Jane shoes complete the look.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items/b523de09df8b17.jpg",
+      "thumb": "thumbs/b523de09df8b17.jpg",
+      "addedAt": 1796739974011
+    },
+    {
+      "id": "bfb0bea8ae694a",
+      "name": "Vintage Checkered & Red",
+      "description": "Beige and white checkered short-sleeve button-up blouse with a collar. A high-waisted, long red skirt completes the look.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items/bfb0bea8ae694a.jpg",
+      "thumb": "thumbs/bfb0bea8ae694a.jpg",
+      "addedAt": 1796739951721
+    },
+    {
+      "id": "afdbfd9c8f0c69",
+      "name": "Vintage Brown & Cream",
+      "description": "Brown button-up vest worn over a cream short-sleeve blouse with a ruffled collar and hem. A brown houndstooth pleated midi skirt, cream lace socks, and black patent leather loafers complete the look.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items/afdbfd9c8f0c69.jpg",
+      "thumb": "thumbs/afdbfd9c8f0c69.jpg",
+      "addedAt": 1796739930391
+    },
+    {
+      "id": "440b475da8c24f",
+      "name": "Camel & Plaid",
+      "description": "Camel-colored long coat with voluminous sleeves and a lace appliqué on the lower pocket. It is worn open over a dark grey pleated dress with a belted waist and a light grey plaid scarf.",
+      "type": "outer",
+      "gender": "female",
+      "image": "items/440b475da8c24f.jpg",
+      "thumb": "thumbs/440b475da8c24f.jpg",
+      "addedAt": 1796739907231
+    },
+    {
+      "id": "9dcbaf8d5ee2a9",
+      "name": "Corduroy & Plaid",
+      "description": "Brown corduroy blazer worn over a dark plaid dress with a buttoned bodice, tie waist, and a full, pleated skirt.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items/9dcbaf8d5ee2a9.jpg",
+      "thumb": "thumbs/9dcbaf8d5ee2a9.jpg",
+      "addedAt": 1796739887056
+    },
+    {
+      "id": "5516bfbf8eaa8c",
+      "name": "Winter Luxe",
+      "description": "Black long-sleeve belted jacket with a large brown fur collar. It is paired with black pinstripe wide-leg trousers, a black fur hat, black leather gloves, and dark olive green slouchy boots with buckles.",
+      "type": "outer",
+      "gender": "female",
+      "image": "items/5516bfbf8eaa8c.jpg",
+      "thumb": "thumbs/5516bfbf8eaa8c.jpg",
+      "addedAt": 1796739868429
+    },
+    {
+      "id": "dba36decd4b9ee",
+      "name": "Leather & Knit",
+      "description": "Black leather bomber jacket with multiple pockets. A brown striped knit henley sweater, black pleated trousers, a black leather flat cap, black leather dress shoes, and a plaid scarf complete the look.",
+      "type": "outer",
+      "gender": "male",
+      "image": "items/dba36decd4b9ee.jpg",
+      "thumb": "thumbs/dba36decd4b9ee.jpg",
+      "addedAt": 1796739845779
+    },
+    {
+      "id": "dfabfb5f35dc1b",
+      "name": "Military Uniform",
+      "description": "Olive green military uniform tunic with red collar tabs and gold buttons. It is paired with matching breeches, a brown leather belt, black knee-high boots, a brown leather satchel, and a peaked cap with a red band.",
+      "type": "work",
+      "gender": "male",
+      "image": "items/dfabfb5f35dc1b.jpg",
+      "thumb": "thumbs/dfabfb5f35dc1b.jpg",
+      "addedAt": 1796739807006
+    },
     {
       "id": "87a495d8dc4f47",
       "name": "Black Feather Gown",
