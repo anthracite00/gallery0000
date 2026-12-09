@@ -1,7 +1,237 @@
 {
   "version": 1,
-  "updatedAt": 1796783151932,
+  "updatedAt": 1796783868348,
   "items": [
+    {
+      "id": "231cd97d2e8dfc",
+      "name": "Black & Orange Shorts",
+      "description": "Black athletic shorts with an orange drawstring and Adidas logo are paired with white low-top sneakers.",
+      "type": "beach",
+      "gender": "male",
+      "image": "items/231cd97d2e8dfc.jpg",
+      "thumb": "thumbs/231cd97d2e8dfc.jpg",
+      "addedAt": 1796783868347
+    },
+    {
+      "id": "6e432ee761c840",
+      "name": "Blue Adidas Shorts",
+      "description": "Light blue athletic shorts with a white drawstring and Adidas logo are paired with white low-top sneakers.",
+      "type": "beach",
+      "gender": "male",
+      "image": "items/6e432ee761c840.jpg",
+      "thumb": "thumbs/6e432ee761c840.jpg",
+      "addedAt": 1796783850886
+    },
+    {
+      "id": "8de8f6f8f4e8a7",
+      "name": "Black Adidas Shorts",
+      "description": "Black athletic shorts with a neon yellow drawstring and Adidas logo are paired with white low-top sneakers.",
+      "type": "beach",
+      "gender": "male",
+      "image": "items/8de8f6f8f4e8a7.jpg",
+      "thumb": "thumbs/8de8f6f8f4e8a7.jpg",
+      "addedAt": 1796783833269
+    },
+    {
+      "id": "b6c3af5bafdbea",
+      "name": "Grey Adidas Shorts",
+      "description": "Dark grey athletic shorts with a neon yellow drawstring and Adidas logo are paired with white low-top sneakers.",
+      "type": "beach",
+      "gender": "male",
+      "image": "items/b6c3af5bafdbea.jpg",
+      "thumb": "thumbs/b6c3af5bafdbea.jpg",
+      "addedAt": 1796783813015
+    },
+    {
+      "id": "22fbf71b287c6a",
+      "name": "Tommy Hilfiger Boxer Briefs",
+      "description": "A pair of black boxer briefs features a blue waistband with \"TOMMY HILFIGER\" printed in white and a small logo on the leg.",
+      "type": "underwear",
+      "gender": "male",
+      "image": "items/22fbf71b287c6a.jpg",
+      "thumb": "thumbs/22fbf71b287c6a.jpg",
+      "addedAt": 1796783791671
+    },
+    {
+      "id": "e45c8660e0d36c",
+      "name": "Tommy Hilfiger Boxers",
+      "description": "A pair of heather grey boxer shorts features a white waistband with \"TOMMY HILFIGER\" printed in navy blue and the brand's red and white logo.",
+      "type": "underwear",
+      "gender": "male",
+      "image": "items/e45c8660e0d36c.jpg",
+      "thumb": "thumbs/e45c8660e0d36c.jpg",
+      "addedAt": 1796783773096
+    },
+    {
+      "id": "2bc4ffb22f3b9d",
+      "name": "Reserved Striped Boxers",
+      "description": "A pair of red and grey horizontally striped boxer briefs features a white waistband with the word \"RESERVED\" printed in black.",
+      "type": "underwear",
+      "gender": "male",
+      "image": "items/2bc4ffb22f3b9d.jpg",
+      "thumb": "thumbs/2bc4ffb22f3b9d.jpg",
+      "addedAt": 1796783754260
+    },
+    {
+      "id": "af0dcfbfe2bf1c",
+      "name": "Pistachio Graphic Set",
+      "description": "A white t-shirt with a green \"Pistachio\" graphic and text is paired with light green ruffled shorts.",
+      "type": "home",
+      "gender": "female",
+      "image": "items/af0dcfbfe2bf1c.jpg",
+      "thumb": "thumbs/af0dcfbfe2bf1c.jpg",
+      "addedAt": 1796783737321
+    },
+    {
+      "id": "78054c4afe2ff0",
+      "name": "Brown Striped Set",
+      "description": "A brown short-sleeve t-shirt with horizontal blue and white stripes is paired with solid brown shorts featuring an elastic waistband.",
+      "type": "home",
+      "gender": "male",
+      "image": "items/78054c4afe2ff0.jpg",
+      "thumb": "thumbs/78054c4afe2ff0.jpg",
+      "addedAt": 1796783717439
+    },
+    {
+      "id": "fe0efbffe5dc6c",
+      "name": "Striped Lounge Set",
+      "description": "A matching loungewear set features a white short-sleeve t-shirt and shorts, both with thin horizontal black stripes.",
+      "type": "home",
+      "gender": "male",
+      "image": "items/fe0efbffe5dc6c.jpg",
+      "thumb": "thumbs/fe0efbffe5dc6c.jpg",
+      "addedAt": 1796783701067
+    },
+    {
+      "id": "97832e8b715eea",
+      "name": "Black Tee & Plaid Shorts",
+      "description": "A black short-sleeve t-shirt with a small white chest logo is paired with black and white plaid shorts.",
+      "type": "home",
+      "gender": "unisex",
+      "image": "items/97832e8b715eea.jpg",
+      "thumb": "thumbs/97832e8b715eea.jpg",
+      "addedAt": 1796783682645
+    },
+    {
+      "id": "2fab4edc1beb57",
+      "name": "Sheer Cream Camisole Set",
+      "description": "A cream-colored sheer camisole with lace trim and pintuck pleating is paired with matching ruffled shorts featuring small bow details.",
+      "type": "sleep",
+      "gender": "female",
+      "image": "items/2fab4edc1beb57.jpg",
+      "thumb": "thumbs/2fab4edc1beb57.jpg",
+      "addedAt": 1796783663258
+    },
+    {
+      "id": "cd2bf3efda01ac",
+      "name": "Victorian Lace Robe",
+      "description": "A white sheer chiffon robe features elaborate lace trim along the neckline and front, voluminous balloon sleeves, and a ribbon tie closure, worn over a matching slip.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/cd2bf3efda01ac.jpg",
+      "thumb": "thumbs/cd2bf3efda01ac.jpg",
+      "addedAt": 1796783644898
+    },
+    {
+      "id": "9ffb8857e71fb5",
+      "name": "Pastel Lace Pajamas",
+      "description": "A white satin pajama top with delicate lace trim is paired with light blue ruffled shorts, a blue lace choker, and white thigh-high stockings.",
+      "type": "sleep",
+      "gender": "female",
+      "image": "items/9ffb8857e71fb5.jpg",
+      "thumb": "thumbs/9ffb8857e71fb5.jpg",
+      "addedAt": 1796783627454
+    },
+    {
+      "id": "f7d8ae79f1f7cf",
+      "name": "White Ruffled Halter",
+      "description": "A white halter-neck mini dress with a deep V-neckline and tiered ruffled hem is paired with a matching lace choker and white lace thigh-high stockings.",
+      "type": "sleep",
+      "gender": "female",
+      "image": "items/f7d8ae79f1f7cf.jpg",
+      "thumb": "thumbs/f7d8ae79f1f7cf.jpg",
+      "addedAt": 1796783606480
+    },
+    {
+      "id": "ce2bd8cd8094d0",
+      "name": "Toy Boy & Adidas Shorts",
+      "description": "A white t-shirt with blue trim and \"toy boy\" text is paired with blue Adidas athletic shorts featuring white side stripes.",
+      "type": "sport",
+      "gender": "male",
+      "image": "items/ce2bd8cd8094d0.jpg",
+      "thumb": "thumbs/ce2bd8cd8094d0.jpg",
+      "addedAt": 1796783587823
+    },
+    {
+      "id": "8bfbaebbabae0e",
+      "name": "White Nike Sweatshirt",
+      "description": "A white long-sleeve Nike sweatshirt with navy blue sleeve panels is paired with light beige fleece shorts, white Nike crew socks, and white Nike Air Force 1 sneakers.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/8bfbaebbabae0e.jpg",
+      "thumb": "thumbs/8bfbaebbabae0e.jpg",
+      "addedAt": 1796783571912
+    },
+    {
+      "id": "1207ce14a8fae0",
+      "name": "Striped Oversized Tee",
+      "description": "A red, navy, and white horizontally striped oversized t-shirt is paired with blue denim shorts, white graphic crew socks, and white high-top Converse sneakers.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/1207ce14a8fae0.jpg",
+      "thumb": "thumbs/1207ce14a8fae0.jpg",
+      "addedAt": 1796783549414
+    },
+    {
+      "id": "c7eed1ca546ec6",
+      "name": "Mahagrid Hoodie & Shorts",
+      "description": "A light grey hoodie with \"MAHAGRID DESIGN\" graphic text is paired with black shorts, white crew socks, and black high-top Converse sneakers.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/c7eed1ca546ec6.jpg",
+      "thumb": "thumbs/c7eed1ca546ec6.jpg",
+      "addedAt": 1796783531971
+    },
+    {
+      "id": "feb18d756ccae1",
+      "name": "Layered Grunge Camo",
+      "description": "A dark grey short-sleeve t-shirt with text is layered over a light grey long-sleeve shirt, paired with wide-leg camouflage cargo shorts and black high-top Converse sneakers.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/feb18d756ccae1.jpg",
+      "thumb": "thumbs/feb18d756ccae1.jpg",
+      "addedAt": 1796783515423
+    },
+    {
+      "id": "72aedd14d4f1a4",
+      "name": "Grunge Graphic Streetwear",
+      "description": "A light grey sleeveless graphic t-shirt is worn with wide-leg black shorts, a black and white plaid shirt tied around the waist, and black high-top Converse sneakers.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/72aedd14d4f1a4.jpg",
+      "thumb": "thumbs/72aedd14d4f1a4.jpg",
+      "addedAt": 1796783499919
+    },
+    {
+      "id": "7cdbbeeea95ab4",
+      "name": "Tactical Cargo Look",
+      "description": "A fitted black tank top is paired with loose-fitting grey camouflage cargo pants, a brown leather belt, and white socks.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/7cdbbeeea95ab4.jpg",
+      "thumb": "thumbs/7cdbbeeea95ab4.jpg",
+      "addedAt": 1796783434999
+    },
+    {
+      "id": "965e6d67446304",
+      "name": "Casual Athletic Wear",
+      "description": "A dark grey fitted scoop-neck t-shirt is paired with dark blue athletic shorts.",
+      "type": "sport",
+      "gender": "male",
+      "image": "items/965e6d67446304.jpg",
+      "thumb": "thumbs/965e6d67446304.jpg",
+      "addedAt": 1796783397190
+    },
     {
       "id": "cde9775a5d2803",
       "name": "Houndstooth & Beige",
