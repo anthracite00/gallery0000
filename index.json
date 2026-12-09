@@ -1,7 +1,107 @@
 {
   "version": 1,
-  "updatedAt": 1796783868348,
+  "updatedAt": 1796784397081,
   "items": [
+    {
+      "id": "750e2a711eadbd",
+      "name": "Grey Ribbed Knit Set",
+      "description": "A dark grey ribbed knit long-sleeve henley shirt with button details is paired with matching fitted briefs.",
+      "type": "underwear",
+      "gender": "male",
+      "image": "items/750e2a711eadbd.jpg",
+      "thumb": "thumbs/750e2a711eadbd.jpg",
+      "addedAt": 1796784397081
+    },
+    {
+      "id": "f0de25ca31712c",
+      "name": "Everlast Boxing Shorts",
+      "description": "Black satin boxing shorts feature a large white \"EVERLAST\" logo across the front and a matching label on the gathered elastic waistband.",
+      "type": "sport",
+      "gender": "male",
+      "image": "items/f0de25ca31712c.jpg",
+      "thumb": "thumbs/f0de25ca31712c.jpg",
+      "addedAt": 1796784376711
+    },
+    {
+      "id": "cae83d1cbf2fb5",
+      "name": "White Tribal Muay Thai Shorts",
+      "description": "White satin Muay Thai shorts feature black and red tribal-style graphics and a gathered waistband with a \"PEGGNACH\" label.",
+      "type": "sport",
+      "gender": "male",
+      "image": "items/cae83d1cbf2fb5.jpg",
+      "thumb": "thumbs/cae83d1cbf2fb5.jpg",
+      "addedAt": 1796784346069
+    },
+    {
+      "id": "ef3acba1c2dcc2",
+      "name": "Bangkok Muay Thai Gear",
+      "description": "A white tank top with \"Walk in Bangkok\" text is paired with green satin Muay Thai shorts featuring \"WALK\" lettering, worn with large white boxing gloves and black hand wraps.",
+      "type": "sport",
+      "gender": "female",
+      "image": "items/ef3acba1c2dcc2.jpg",
+      "thumb": "thumbs/ef3acba1c2dcc2.jpg",
+      "addedAt": 1796784319575
+    },
+    {
+      "id": "cada2e484cc78a",
+      "name": "Scorpion Muay Thai Shorts",
+      "description": "Black Muay Thai shorts feature red scorpion graphics and flames, with the word \"AMBITION\" printed in red on the waistband and red trim along the edges.",
+      "type": "sport",
+      "gender": "male",
+      "image": "items/cada2e484cc78a.jpg",
+      "thumb": "thumbs/cada2e484cc78a.jpg",
+      "addedAt": 1796784294833
+    },
+    {
+      "id": "f7aefed0edcd26",
+      "name": "Green & Purple Splat Shorts",
+      "description": "A pair of lime green athletic shorts features large, abstract purple splotches and an elastic waistband.",
+      "type": "beach",
+      "gender": "male",
+      "image": "items/f7aefed0edcd26.jpg",
+      "thumb": "thumbs/f7aefed0edcd26.jpg",
+      "addedAt": 1796784271479
+    },
+    {
+      "id": "abbbfa1ec85501",
+      "name": "Leopard Print Boxers",
+      "description": "A pair of leopard-print boxer briefs features a white waistband with black text reading \"STOP STEALING MY SWAG.\"",
+      "type": "underwear",
+      "gender": "male",
+      "image": "items/abbbfa1ec85501.jpg",
+      "thumb": "thumbs/abbbfa1ec85501.jpg",
+      "addedAt": 1796784246653
+    },
+    {
+      "id": "fccfd065b6a12c",
+      "name": "White Button-Fly Boxers",
+      "description": "A pair of white fitted boxer briefs features a button-fly front with contrasting brown buttons.",
+      "type": "underwear",
+      "gender": "male",
+      "image": "items/fccfd065b6a12c.jpg",
+      "thumb": "thumbs/fccfd065b6a12c.jpg",
+      "addedAt": 1796784226575
+    },
+    {
+      "id": "d5e705faaeb30c",
+      "name": "Cream Knit Shorts",
+      "description": "A pair of cream-colored ribbed knit shorts feature a button-fly front and a wide, smooth waistband.",
+      "type": "underwear",
+      "gender": "male",
+      "image": "items/d5e705faaeb30c.jpg",
+      "thumb": "thumbs/d5e705faaeb30c.jpg",
+      "addedAt": 1796784204417
+    },
+    {
+      "id": "2b6f0ba3ed1f66",
+      "name": "Blue Nike Activewear",
+      "description": "A blue Nike sleeveless athletic shirt is paired with matching blue Nike shorts and black Nike flip-flops.",
+      "type": "beach",
+      "gender": "male",
+      "image": "items/2b6f0ba3ed1f66.jpg",
+      "thumb": "thumbs/2b6f0ba3ed1f66.jpg",
+      "addedAt": 1796784178195
+    },
     {
       "id": "231cd97d2e8dfc",
       "name": "Black & Orange Shorts",
