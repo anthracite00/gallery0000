@@ -1,7 +1,357 @@
 {
   "version": 1,
-  "updatedAt": 1796740296966,
+  "updatedAt": 1796783151932,
   "items": [
+    {
+      "id": "cde9775a5d2803",
+      "name": "Houndstooth & Beige",
+      "description": "A brown and white houndstooth blazer is draped with a tan sweater over a light beige button-up shirt, paired with matching light beige trousers and brown suede desert boots.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items/cde9775a5d2803.jpg",
+      "thumb": "thumbs/cde9775a5d2803.jpg",
+      "addedAt": 1796783151932
+    },
+    {
+      "id": "dfc05f9a15b827",
+      "name": "Plaid Blazer & Khakis",
+      "description": "A multi-colored plaid blazer in shades of red, blue, and tan is worn over a light blue dress shirt and a dark patterned tie, paired with khaki trousers.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items/dfc05f9a15b827.jpg",
+      "thumb": "thumbs/dfc05f9a15b827.jpg",
+      "addedAt": 1796783134805
+    },
+    {
+      "id": "455dba1aef3bbe",
+      "name": "Tartan Trousers & Blazer",
+      "description": "A black blazer is worn over a white dress shirt with a black knit tie, paired with dark green and blue tartan plaid trousers, a brown leather belt, and brown leather horsebit loafers.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items/455dba1aef3bbe.jpg",
+      "thumb": "thumbs/455dba1aef3bbe.jpg",
+      "addedAt": 1796783114875
+    },
+    {
+      "id": "b4cf5ae45bcbc7",
+      "name": "Tartan Blazer & Loafers",
+      "description": "A blue and green tartan plaid blazer is worn over a blue and white striped dress shirt and a solid green tie, paired with light grey trousers and brown leather horsebit loafers.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items/b4cf5ae45bcbc7.jpg",
+      "thumb": "thumbs/b4cf5ae45bcbc7.jpg",
+      "addedAt": 1796783096409
+    },
+    {
+      "id": "3fa0dbd56bd3da",
+      "name": "Plaid Blazer & Sweater Vest",
+      "description": "A dark blue and green plaid blazer is layered over a brown V-neck sweater vest, a light blue dress shirt, and a patterned tie, paired with light aqua trousers and brown leather moc-toe shoes.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items/3fa0dbd56bd3da.jpg",
+      "thumb": "thumbs/3fa0dbd56bd3da.jpg",
+      "addedAt": 1796783078668
+    },
+    {
+      "id": "abe5cd64ca7bf6",
+      "name": "Teal Corduroy & Vest",
+      "description": "A dark teal corduroy blazer is layered over a brown herringbone vest, a yellow dress shirt, and a patterned tie, paired with light grey trousers, brown brogue shoes, and blue patterned socks.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items/abe5cd64ca7bf6.jpg",
+      "thumb": "thumbs/abe5cd64ca7bf6.jpg",
+      "addedAt": 1796783059005
+    },
+    {
+      "id": "bfabdb3ec6fe03",
+      "name": "Real Madrid Jersey",
+      "description": "A light blue Real Madrid soccer jersey with \"Emirates FLY BETTER\" text and orange sleeve accents is paired with navy blue athletic shorts.",
+      "type": "sport",
+      "gender": "male",
+      "image": "items/bfabdb3ec6fe03.jpg",
+      "thumb": "thumbs/bfabdb3ec6fe03.jpg",
+      "addedAt": 1796783040837
+    },
+    {
+      "id": "abf1eb9dedd8f6",
+      "name": "Cherry Ringer Tee",
+      "description": "A white ringer t-shirt with black trim features a pink \"Cherry Girl\" graphic and cherry illustrations, paired with black shorts.",
+      "type": "sleep",
+      "gender": "male",
+      "image": "items/abf1eb9dedd8f6.jpg",
+      "thumb": "thumbs/abf1eb9dedd8f6.jpg",
+      "addedAt": 1796783020827
+    },
+    {
+      "id": "39b4a3a8e21f3b",
+      "name": "Graphic Tee & Boxers",
+      "description": "A light grey t-shirt with a square graphic is paired with blue and white striped boxer shorts.",
+      "type": "sleep",
+      "gender": "male",
+      "image": "items/39b4a3a8e21f3b.jpg",
+      "thumb": "thumbs/39b4a3a8e21f3b.jpg",
+      "addedAt": 1796783003420
+    },
+    {
+      "id": "5ff21fc5a787d8",
+      "name": "Surf Style Casual",
+      "description": "A navy blue \"Santa Cruz Life Guard\" hoodie is paired with red and white board shorts, mustard yellow socks, and brown suede Birkenstock clogs.",
+      "type": "work",
+      "gender": "female",
+      "image": "items/5ff21fc5a787d8.jpg",
+      "thumb": "thumbs/5ff21fc5a787d8.jpg",
+      "addedAt": 1796782981413
+    },
+    {
+      "id": "adf3bb73cdafff",
+      "name": "Graphic Tee & Track Shorts",
+      "description": "A light grey t-shirt with a large black insect graphic is paired with red Adidas athletic shorts featuring white stripes, green Onitsuka Tiger sneakers, and a black digital watch.",
+      "type": "sport",
+      "gender": "male",
+      "image": "items/adf3bb73cdafff.jpg",
+      "thumb": "thumbs/adf3bb73cdafff.jpg",
+      "addedAt": 1796782962533
+    },
+    {
+      "id": "dccef08bccd58d",
+      "name": "Green Track Jacket",
+      "description": "A green zip-up track jacket with black sleeve stripes and \"DUBLIN\" text is worn over a white t-shirt, paired with blue denim shorts and white Adidas sneakers.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/dccef08bccd58d.jpg",
+      "thumb": "thumbs/dccef08bccd58d.jpg",
+      "addedAt": 1796782940354
+    },
+    {
+      "id": "c0b04ed1c90cc8",
+      "name": "Green Plaid & Khaki",
+      "description": "A green and black plaid flannel shirt is layered over a light grey button-up vest, a red checkered dress shirt, and a navy tie, paired with light khaki trousers, a brown leather belt, and burgundy loafers.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items/c0b04ed1c90cc8.jpg",
+      "thumb": "thumbs/c0b04ed1c90cc8.jpg",
+      "addedAt": 1796782921117
+    },
+    {
+      "id": "13ee8c3fdfd5f3",
+      "name": "Land Rover Racing Jacket",
+      "description": "A dark green and black Land Rover racing jacket with yellow text is paired with light wash distressed jeans and white Adidas Samba sneakers with black stripes.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/13ee8c3fdfd5f3.jpg",
+      "thumb": "thumbs/13ee8c3fdfd5f3.jpg",
+      "addedAt": 1796782894079
+    },
+    {
+      "id": "bf5b4edcdecdca",
+      "name": "Green Workwear Jacket",
+      "description": "A green canvas work jacket is worn over a light grey sweatshirt, paired with dark grey Carhartt work pants, white Adidas sneakers with black stripes, and a black and white trucker hat.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/bf5b4edcdecdca.jpg",
+      "thumb": "thumbs/bf5b4edcdecdca.jpg",
+      "addedAt": 1796782875412
+    },
+    {
+      "id": "780e8332fef22e",
+      "name": "Red Nike & Carhartt",
+      "description": "A bright red long-sleeve Nike sweatshirt is paired with dark wash Carhartt carpenter jeans and white New Balance 550 sneakers with red accents.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/780e8332fef22e.jpg",
+      "thumb": "thumbs/780e8332fef22e.jpg",
+      "addedAt": 1796782857260
+    },
+    {
+      "id": "5463bfed4a0b30",
+      "name": "Nike Sweatshirt & Jeans",
+      "description": "A black long-sleeve sweatshirt with a white Nike swoosh logo is paired with light wash Levi's jeans and black high-top Converse sneakers.",
+      "type": "casual",
+      "gender": "unisex",
+      "image": "items/5463bfed4a0b30.jpg",
+      "thumb": "thumbs/5463bfed4a0b30.jpg",
+      "addedAt": 1796782835836
+    },
+    {
+      "id": "63f26d602903fb",
+      "name": "Harley Thermal & Carpenter Pants",
+      "description": "A black long-sleeve Harley-Davidson thermal shirt with red flame graphics is paired with beige carpenter pants and black high-top Converse sneakers.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/63f26d602903fb.jpg",
+      "thumb": "thumbs/63f26d602903fb.jpg",
+      "addedAt": 1796782817035
+    },
+    {
+      "id": "901f46af2da18b",
+      "name": "Harley-Davidson Tee",
+      "description": "A black long-sleeve Harley-Davidson t-shirt with a large eagle graphic is paired with grey carpenter jeans and black high-top Converse sneakers.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/901f46af2da18b.jpg",
+      "thumb": "thumbs/901f46af2da18b.jpg",
+      "addedAt": 1796782798492
+    },
+    {
+      "id": "2a216b755b3ca4",
+      "name": "Layered Tee & Denim",
+      "description": "A black t-shirt with a small \"JACK DANIEL'S\" logo is layered over a white long-sleeve shirt, paired with black distressed jeans and black high-top Converse sneakers.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/2a216b755b3ca4.jpg",
+      "thumb": "thumbs/2a216b755b3ca4.jpg",
+      "addedAt": 1796782780113
+    },
+    {
+      "id": "df37430aafa722",
+      "name": "Plaid Flannel & Jeans",
+      "description": "A green, yellow, and black plaid flannel shirt is layered over a white t-shirt and paired with dark grey jeans, black high-top Converse sneakers, and a green LA Dodgers baseball cap.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/df37430aafa722.jpg",
+      "thumb": "thumbs/df37430aafa722.jpg",
+      "addedAt": 1796782677841
+    },
+    {
+      "id": "3cd1b5be280d0f",
+      "name": "Denim Trucker & Converse",
+      "description": "A blue denim trucker jacket with a brown corduroy collar is layered over a black button-up shirt, paired with dark wash jeans and black high-top Converse sneakers.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/3cd1b5be280d0f.jpg",
+      "thumb": "thumbs/3cd1b5be280d0f.jpg",
+      "addedAt": 1796782650829
+    },
+    {
+      "id": "dacafe8fe0cfe2",
+      "name": "Brown Sweater Vest",
+      "description": "A dark brown knit sweater vest is layered over a black and white plaid button-up shirt, paired with black trousers and a silver watch.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/dacafe8fe0cfe2.jpg",
+      "thumb": "thumbs/dacafe8fe0cfe2.jpg",
+      "addedAt": 1796782633373
+    },
+    {
+      "id": "3a560dd6893e06",
+      "name": "Plaid Blazer & Vest",
+      "description": "A blue and beige plaid blazer is worn over a brown houndstooth vest, a white dress shirt, and a red tie, paired with dark navy trousers and beige suede desert boots.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items/3a560dd6893e06.jpg",
+      "thumb": "thumbs/3a560dd6893e06.jpg",
+      "addedAt": 1796782615997
+    },
+    {
+      "id": "c22bc1b882d93f",
+      "name": "Vintage Waistcoat & Shirt",
+      "description": "A dark grey textured waistcoat with a chain detail is worn over a grey striped shirt with rolled sleeves and a black high-neck top, paired with black trousers.",
+      "type": "vintage",
+      "gender": "male",
+      "image": "items/c22bc1b882d93f.jpg",
+      "thumb": "thumbs/c22bc1b882d93f.jpg",
+      "addedAt": 1796782595229
+    },
+    {
+      "id": "2bda0acabe18fc",
+      "name": "Victorian Tailcoat & Vest",
+      "description": "A long black tailcoat is worn over a grey textured double-breasted waistcoat, a white dress shirt, and a black cravat, paired with black trousers.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items/2bda0acabe18fc.jpg",
+      "thumb": "thumbs/2bda0acabe18fc.jpg",
+      "addedAt": 1796782576728
+    },
+    {
+      "id": "a7cfcaecc6bf3b",
+      "name": "Steampunk Vest & Shirt",
+      "description": "A dark textured vest is worn over a white poet-style shirt with voluminous sleeves, paired with black pinstripe trousers, a studded leather waist pouch, and black fingerless gloves.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items/a7cfcaecc6bf3b.jpg",
+      "thumb": "thumbs/a7cfcaecc6bf3b.jpg",
+      "addedAt": 1796782559774
+    },
+    {
+      "id": "0febc6bd06f7de",
+      "name": "Historical Black Tailcoat",
+      "description": "A historical black tailcoat is worn over a matching buttoned waistcoat and knee-length breeches, paired with a white cravat and tall black leather boots with green trim.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items/0febc6bd06f7de.jpg",
+      "thumb": "thumbs/0febc6bd06f7de.jpg",
+      "addedAt": 1796782535205
+    },
+    {
+      "id": "a28ed6bbe21fe4",
+      "name": "90s Grunge Layering",
+      "description": "A brown corduroy jacket is paired with a dark patterned knit sweater, dark wash straight-leg jeans, and colorful striped socks.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/a28ed6bbe21fe4.jpg",
+      "thumb": "thumbs/a28ed6bbe21fe4.jpg",
+      "addedAt": 1796782518149
+    },
+    {
+      "id": "4c43bfd9ec096b",
+      "name": "Vintage Knit & Cords",
+      "description": "A burgundy knit sweater with a scenic graphic and brown elbow patches is paired with green wide-leg trousers, brown lace-up shoes, and a dark corduroy flat cap.",
+      "type": "vintage",
+      "gender": "male",
+      "image": "items/4c43bfd9ec096b.jpg",
+      "thumb": "thumbs/4c43bfd9ec096b.jpg",
+      "addedAt": 1796782495860
+    },
+    {
+      "id": "ad83eacb1d6e41",
+      "name": "Brown Leather & Tweed",
+      "description": "A dark brown leather jacket is worn over a blue dress shirt with a plaid tie, paired with brown tweed trousers and dark brown brogue shoes.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/ad83eacb1d6e41.jpg",
+      "thumb": "thumbs/ad83eacb1d6e41.jpg",
+      "addedAt": 1796782466681
+    },
+    {
+      "id": "e07ff8bada7ce0",
+      "name": "Leather & Tweed Look",
+      "description": "A black leather jacket with a shearling collar is worn over a black top, paired with grey herringbone trousers and black leather loafers.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/e07ff8bada7ce0.jpg",
+      "thumb": "thumbs/e07ff8bada7ce0.jpg",
+      "addedAt": 1796782446010
+    },
+    {
+      "id": "a98cf30d3f48b3",
+      "name": "Denim & Tailored Trousers",
+      "description": "A dark indigo denim jacket is worn over a white dress shirt with a dark patterned tie, paired with grey trousers, a black braided leather belt, and black leather loafers.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items/a98cf30d3f48b3.jpg",
+      "thumb": "thumbs/a98cf30d3f48b3.jpg",
+      "addedAt": 1796782418405
+    },
+    {
+      "id": "a02bcd02dddd82",
+      "name": "Purple Velvet Blazer",
+      "description": "A deep purple velvet blazer is paired with a white ribbed turtleneck sweater, blue jeans, a black leather belt, and black tassel loafers.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items/a02bcd02dddd82.jpg",
+      "thumb": "thumbs/a02bcd02dddd82.jpg",
+      "addedAt": 1796782397513
+    },
+    {
+      "id": "59eaefed7c7eac",
+      "name": "Red Sweater Vest & Trousers",
+      "description": "A deep red V-neck sweater vest is worn over a white long-sleeve dress shirt and a patterned tie, paired with grey pleated trousers.",
+      "type": "work",
+      "gender": "male",
+      "image": "items/59eaefed7c7eac.jpg",
+      "thumb": "thumbs/59eaefed7c7eac.jpg",
+      "addedAt": 1796782377815
+    },
     {
       "id": "60ce2b4a1282b7",
       "name": "Leather & Burgundy",
