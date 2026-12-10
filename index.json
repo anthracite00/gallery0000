@@ -1,7 +1,417 @@
 {
   "version": 1,
-  "updatedAt": 1796784397081,
+  "updatedAt": 1796874810402,
   "items": [
+    {
+      "id": "a38e36be3774d6",
+      "name": "Blue & Cream Suit",
+      "description": "Light blue long coat worn over a cream double-breasted waistcoat with floral embroidery. A light pink dress shirt and a light blue tie complete the look.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items/a38e36be3774d6.jpg",
+      "thumb": "thumbs/a38e36be3774d6.jpg",
+      "addedAt": 1796874810402
+    },
+    {
+      "id": "ee35a2f8bad7b6",
+      "name": "White Formal Suit",
+      "description": "White three-piece suit with a tailored jacket, matching waistcoat, and trousers. A white dress shirt, a silver patterned tie, a white pocket square, and a pink floral boutonnière complete the look.",
+      "type": "wedding",
+      "gender": "male",
+      "image": "items/ee35a2f8bad7b6.jpg",
+      "thumb": "thumbs/ee35a2f8bad7b6.jpg",
+      "addedAt": 1796874789304
+    },
+    {
+      "id": "ada3dfc15adfaa",
+      "name": "White Three-Piece Suit",
+      "description": "White three-piece suit with a double-breasted jacket, matching waistcoat, and trousers. A white dress shirt with a patterned tie, a silver brooch, and white shoes complete the look.",
+      "type": "wedding",
+      "gender": "male",
+      "image": "items/ada3dfc15adfaa.jpg",
+      "thumb": "thumbs/ada3dfc15adfaa.jpg",
+      "addedAt": 1796874770417
+    },
+    {
+      "id": "7cc1ae325470f9",
+      "name": "White & Gold Tailcoat",
+      "description": "White tailcoat with gold embroidered detailing down the front and on the cuffs, featuring a high collar and black buttons. It is paired with black trousers and tall black leather boots.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items/7cc1ae325470f9.jpg",
+      "thumb": "thumbs/7cc1ae325470f9.jpg",
+      "addedAt": 1796874751707
+    },
+    {
+      "id": "e1506fbac1bded",
+      "name": "Blue Velvet Tailcoat",
+      "description": "Royal blue velvet tailcoat with gold fringed epaulettes and double-breasted gold buttons. It is worn over a white shirt with a gold brooch, paired with white breeches and tall black leather boots.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items/e1506fbac1bded.jpg",
+      "thumb": "thumbs/e1506fbac1bded.jpg",
+      "addedAt": 1796874732159
+    },
+    {
+      "id": "a31dbbacce9428",
+      "name": "Navy Tailcoat",
+      "description": "Navy blue pinstripe tailcoat with a double-breasted front, worn over a white shirt and a light pink bow tie. Tan breeches, tall black leather boots, a black top hat, white gloves, and a walking stick complete the look.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items/a31dbbacce9428.jpg",
+      "thumb": "thumbs/a31dbbacce9428.jpg",
+      "addedAt": 1796874712824
+    },
+    {
+      "id": "b046b1b62fbaf9",
+      "name": "Red Tailcoat",
+      "description": "Red double-breasted tailcoat with gold buttons, worn over a white ruffled shirt and a dark cravat. Cream riding breeches, tall black leather boots with brown cuffs, and a black top hat complete the look.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items/b046b1b62fbaf9.jpg",
+      "thumb": "thumbs/b046b1b62fbaf9.jpg",
+      "addedAt": 1796874694954
+    },
+    {
+      "id": "babc4c0fd799d1",
+      "name": "Cream Historical Suit",
+      "description": "Cream long-sleeve shirt with a high ruffled neck tie, worn under a cream waistcoat with a delicate floral pattern. Beige trousers and black shoes complete the look.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items/babc4c0fd799d1.jpg",
+      "thumb": "thumbs/babc4c0fd799d1.jpg",
+      "addedAt": 1796874669301
+    },
+    {
+      "id": "9ac8ca74a2792d",
+      "name": "Black Tailcoat",
+      "description": "Black double-breasted tailcoat with a high collar, worn over a white shirt and a black bow tie. Black trousers, black leather gloves, black shoes, and a black top hat complete the look.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items/9ac8ca74a2792d.jpg",
+      "thumb": "thumbs/9ac8ca74a2792d.jpg",
+      "addedAt": 1796874650337
+    },
+    {
+      "id": "061d1ee7bea971",
+      "name": "Historical Grey Suit",
+      "description": "Charcoal grey long coat with a button front and large cuffs. It is worn over a matching waistcoat and a white ruffled cravat, paired with dark grey knee breeches, white stockings, and black shoes.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items/061d1ee7bea971.jpg",
+      "thumb": "thumbs/061d1ee7bea971.jpg",
+      "addedAt": 1796874633042
+    },
+    {
+      "id": "a2a9f4c3fcecac",
+      "name": "Historical Brown Coat",
+      "description": "Brown long coat worn over a brown and cream striped waistcoat and a white ruffled cravat. Cream knee breeches, white stockings, and black leather boots complete the look.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items/a2a9f4c3fcecac.jpg",
+      "thumb": "thumbs/a2a9f4c3fcecac.jpg",
+      "addedAt": 1796874612400
+    },
+    {
+      "id": "2cfa314defcf81",
+      "name": "Burgundy Velvet Suit",
+      "description": "Burgundy velvet long coat with ornate gold embroidery along the edges and cuffs. It is worn over a patterned gold waistcoat and a white ruffled cravat, paired with matching burgundy knee breeches, white stockings, and brown shoes.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items/2cfa314defcf81.jpg",
+      "thumb": "thumbs/2cfa314defcf81.jpg",
+      "addedAt": 1796874580792
+    },
+    {
+      "id": "bc019c37dfab01",
+      "name": "Historical Coat",
+      "description": "Burgundy and navy blue patterned long coat with ornate gold braiding, button details, and tassels. It is worn over a white ruffled shirt and matching navy blue knee breeches.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items/bc019c37dfab01.jpg",
+      "thumb": "thumbs/bc019c37dfab01.jpg",
+      "addedAt": 1796874558202
+    },
+    {
+      "id": "7f71254a9aec1e",
+      "name": "Pirate Captain",
+      "description": "Blue long distressed coat with gold trim and large cuffs. It is worn over a patterned waistcoat, a white shirt, a brown leather baldric, and a wide belt, paired with distressed grey trousers and tall brown boots. A brown tricorn hat completes the look.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items/7f71254a9aec1e.jpg",
+      "thumb": "thumbs/7f71254a9aec1e.jpg",
+      "addedAt": 1796874539959
+    },
+    {
+      "id": "0e2de5a5e8bfd3",
+      "name": "Pirate Adventurer",
+      "description": "White oversized long-sleeve shirt with a deep V-neckline and voluminous sleeves. It is paired with silver harem pants, a wide brown leather belt, a green waist sash, and brown leather lace-up boots.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items/0e2de5a5e8bfd3.jpg",
+      "thumb": "thumbs/0e2de5a5e8bfd3.jpg",
+      "addedAt": 1796874522951
+    },
+    {
+      "id": "ef3c7cfdcb27bb",
+      "name": "Tom Ford Boxers",
+      "description": "Gold satin boxer briefs with a black \"TOM FORD\" waistband.",
+      "type": "underwear",
+      "gender": "male",
+      "image": "items/ef3c7cfdcb27bb.jpg",
+      "thumb": "thumbs/ef3c7cfdcb27bb.jpg",
+      "addedAt": 1796874487407
+    },
+    {
+      "id": "8f4659eef4fef7",
+      "name": "Broncos Vintage",
+      "description": "Navy blue oversized t-shirt with a \"Super Bowl Champions Denver Broncos\" graphic. Orange athletic shorts with yellow trim, white socks, and white high-top sneakers complete the look.",
+      "type": "sport",
+      "gender": "male",
+      "image": "items/8f4659eef4fef7.jpg",
+      "thumb": "thumbs/8f4659eef4fef7.jpg",
+      "addedAt": 1796874466336
+    },
+    {
+      "id": "5a8de2ec053b62",
+      "name": "Vintage Adidas",
+      "description": "Rust orange short-sleeve t-shirt with a colorful, faded Adidas trefoil graphic. Green athletic shorts with white side stripes, rust orange suede sneakers, and a black and white Adidas crossbody bag complete the look.",
+      "type": "sport",
+      "gender": "male",
+      "image": "items/5a8de2ec053b62.jpg",
+      "thumb": "thumbs/5a8de2ec053b62.jpg",
+      "addedAt": 1796874444343
+    },
+    {
+      "id": "7ec40fbf53b896",
+      "name": "Rolling Stones Set",
+      "description": "Heather grey sleeveless tank top with a large red Rolling Stones tongue logo and text. It is paired with matching grey shorts featuring an all-over print of the logo.",
+      "type": "sleep",
+      "gender": "male",
+      "image": "items/7ec40fbf53b896.jpg",
+      "thumb": "thumbs/7ec40fbf53b896.jpg",
+      "addedAt": 1796874424767
+    },
+    {
+      "id": "f477dc0bbb3ca7",
+      "name": "Superman Set",
+      "description": "Blue sleeveless tank top with a large Superman logo graphic. It is paired with matching blue shorts featuring an all-over small Superman logo print.",
+      "type": "sleep",
+      "gender": "male",
+      "image": "items/f477dc0bbb3ca7.jpg",
+      "thumb": "thumbs/f477dc0bbb3ca7.jpg",
+      "addedAt": 1796874406000
+    },
+    {
+      "id": "6e1f9caecbfdd5",
+      "name": "Leopard Lingerie",
+      "description": "Leopard print camisole and matching panties with black lace trim. The camisole features thin black straps with small bow accents.",
+      "type": "sleep",
+      "gender": "female",
+      "image": "items/6e1f9caecbfdd5.jpg",
+      "thumb": "thumbs/6e1f9caecbfdd5.jpg",
+      "addedAt": 1796874388313
+    },
+    {
+      "id": "cbd8502e6a77da",
+      "name": "Camo Set",
+      "description": "Green, brown, and cream digital camouflage two-piece set featuring a spaghetti-strap tank top. It is paired with matching shorts with a \"BOOTY CAMP\" and \"U.S. ARMY\" waistband.",
+      "type": "sleep",
+      "gender": "female",
+      "image": "items/cbd8502e6a77da.jpg",
+      "thumb": "thumbs/cbd8502e6a77da.jpg",
+      "addedAt": 1796874358104
+    },
+    {
+      "id": "ef8ec5bceb5cbc",
+      "name": "Camo Swimsuit",
+      "description": "Olive green, brown, and black camouflage one-piece swimsuit with a V-neckline and thin black straps.",
+      "type": "beach",
+      "gender": "female",
+      "image": "items/ef8ec5bceb5cbc.jpg",
+      "thumb": "thumbs/ef8ec5bceb5cbc.jpg",
+      "addedAt": 1796874338617
+    },
+    {
+      "id": "bc0aefa7e4e9dc",
+      "name": "Adidas Bikini",
+      "description": "Black Adidas two-piece swimsuit featuring a bikini top with a front clasp and white three-stripe detailing on one side. It is paired with matching black bikini bottoms with white three-stripe accents on the hips.",
+      "type": "beach",
+      "gender": "female",
+      "image": "items/bc0aefa7e4e9dc.jpg",
+      "thumb": "thumbs/bc0aefa7e4e9dc.jpg",
+      "addedAt": 1796874321065
+    },
+    {
+      "id": "cd93c17988e57e",
+      "name": "Adidas Swimsuit",
+      "description": "Navy blue Adidas two-piece swimsuit featuring a crop top with white three-stripe detailing and a logo. It is paired with matching navy blue bikini bottoms with white trim.",
+      "type": "beach",
+      "gender": "female",
+      "image": "items/cd93c17988e57e.jpg",
+      "thumb": "thumbs/cd93c17988e57e.jpg",
+      "addedAt": 1796874292913
+    },
+    {
+      "id": "64be6e002d5dce",
+      "name": "Red Jersey Set",
+      "description": "Red cropped short-sleeve jersey with white shoulder panels, a large white \"60\" graphic, and star details. Matching red drawstring shorts and white socks complete the look.",
+      "type": "sport",
+      "gender": "male",
+      "image": "items/64be6e002d5dce.jpg",
+      "thumb": "thumbs/64be6e002d5dce.jpg",
+      "addedAt": 1796874272686
+    },
+    {
+      "id": "bb17c67dfc6bd3",
+      "name": "Red & Denim",
+      "description": "Cream sleeveless muscle t-shirt with red trim and a small red logo. Light wash denim drawstring shorts, a gold chain necklace, white socks, and white high-top sneakers complete the look.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/bb17c67dfc6bd3.jpg",
+      "thumb": "thumbs/bb17c67dfc6bd3.jpg",
+      "addedAt": 1796874252380
+    },
+    {
+      "id": "7c65b4c2dd7ccb",
+      "name": "Sun & Floral",
+      "description": "White oversized short-sleeve t-shirt with a small orange sun graphic. Cream shorts with a vibrant red, pink, and green floral pattern, and beige slip-on sandals complete the look.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/7c65b4c2dd7ccb.jpg",
+      "thumb": "thumbs/7c65b4c2dd7ccb.jpg",
+      "addedAt": 1796874211524
+    },
+    {
+      "id": "1af2ffae75b6b8",
+      "name": "Paradiso Casual",
+      "description": "White short-sleeve ringer t-shirt with yellow trim and a \"Paradiso Coast\" graphic. White corduroy wide-leg pants and blue flip-flops complete the look.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/1af2ffae75b6b8.jpg",
+      "thumb": "thumbs/1af2ffae75b6b8.jpg",
+      "addedAt": 1796874193604
+    },
+    {
+      "id": "00699549aeb5f2",
+      "name": "Nautical Stripes",
+      "description": "White long-sleeve button-up shirt with a chest pocket and rolled cuffs. Navy blue and white striped wide-leg drawstring pants, a navy blue tote bag, and black flip-flops complete the look.",
+      "type": "beach",
+      "gender": "male",
+      "image": "items/00699549aeb5f2.jpg",
+      "thumb": "thumbs/00699549aeb5f2.jpg",
+      "addedAt": 1796874174953
+    },
+    {
+      "id": "431f0c1ab2ca64",
+      "name": "Cream Linen Set",
+      "description": "Cream long-sleeve button-up shirt with a chest pocket, worn open. Matching cream shorts, a dark brown textured tote bag, and black leather slip-on shoes complete the look.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items/431f0c1ab2ca64.jpg",
+      "thumb": "thumbs/431f0c1ab2ca64.jpg",
+      "addedAt": 1796874155639
+    },
+    {
+      "id": "df6fcc2a96ec77",
+      "name": "Harem Costume",
+      "description": "Green and gold embellished crop top with a matching ornate belt and harem pants. The outfit is completed with a long, open black velvet cape.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/df6fcc2a96ec77.jpg",
+      "thumb": "thumbs/df6fcc2a96ec77.jpg",
+      "addedAt": 1796874131437
+    },
+    {
+      "id": "5f6944db9f2aa8",
+      "name": "Cream Draped Gown",
+      "description": "Cream floor-length gown with a deep V-neckline and draped detailing at the waist. It features long, wide bell sleeves and a flowing, pleated skirt.",
+      "type": "home",
+      "gender": "female",
+      "image": "items/5f6944db9f2aa8.jpg",
+      "thumb": "thumbs/5f6944db9f2aa8.jpg",
+      "addedAt": 1796874104232
+    },
+    {
+      "id": "a890efeccdbf18",
+      "name": "White Chiffon Gown",
+      "description": "White chiffon floor-length gown with an asymmetrical, draped one-shoulder neckline. It features a fitted waist and a full, flowing skirt with a sweeping train.",
+      "type": "wedding",
+      "gender": "female",
+      "image": "items/a890efeccdbf18.jpg",
+      "thumb": "thumbs/a890efeccdbf18.jpg",
+      "addedAt": 1796874079384
+    },
+    {
+      "id": "83f8cc9eeee6a9",
+      "name": "White Draped Gown",
+      "description": "White satin floor-length gown with a strapless, heavily ruched bodice and a draped, asymmetrical skirt. It features a sheer chiffon overlay that drapes over one shoulder and a pearl necklace.",
+      "type": "wedding",
+      "gender": "female",
+      "image": "items/83f8cc9eeee6a9.jpg",
+      "thumb": "thumbs/83f8cc9eeee6a9.jpg",
+      "addedAt": 1796874061547
+    },
+    {
+      "id": "0e4badeeef884f",
+      "name": "White Satin Gown",
+      "description": "White satin gown with an off-the-shoulder scoop neckline and thick straps. It features a fitted bodice, draped detailing at the hips, and a flowing skirt with a train.",
+      "type": "wedding",
+      "gender": "female",
+      "image": "items/0e4badeeef884f.jpg",
+      "thumb": "thumbs/0e4badeeef884f.jpg",
+      "addedAt": 1796874038849
+    },
+    {
+      "id": "ae4edc5f7545cd",
+      "name": "Beige & Burgundy Suit",
+      "description": "Beige three-piece suit with a tailored jacket, matching waistcoat, and trousers. A white dress shirt, a burgundy textured tie, and a floral boutonnière complete the look.",
+      "type": "wedding",
+      "gender": "male",
+      "image": "items/ae4edc5f7545cd.jpg",
+      "thumb": "thumbs/ae4edc5f7545cd.jpg",
+      "addedAt": 1796874021565
+    },
+    {
+      "id": "c3949fa52bc7fa",
+      "name": "Brown & Orange Tweed",
+      "description": "Brown houndstooth blazer worn over a white button-down shirt and an orange waistcoat. A brown textured tie, beige trousers, a patterned pocket square, and a dried floral boutonnière complete the look, along with brown leather loafers.",
+      "type": "wedding",
+      "gender": "male",
+      "image": "items/c3949fa52bc7fa.jpg",
+      "thumb": "thumbs/c3949fa52bc7fa.jpg",
+      "addedAt": 1796874003030
+    },
+    {
+      "id": "a1563ed25b18db",
+      "name": "Blue Linen Suit",
+      "description": "Light blue textured three-piece suit with a tailored jacket, matching waistcoat, and trousers. A white dress shirt, a navy blue tie with a silver tie clip, a blue pocket square, and a floral boutonnière complete the look.",
+      "type": "wedding",
+      "gender": "male",
+      "image": "items/a1563ed25b18db.jpg",
+      "thumb": "thumbs/a1563ed25b18db.jpg",
+      "addedAt": 1796873983206
+    },
+    {
+      "id": "c37ec1d99247ee",
+      "name": "Grey & Blush Suit",
+      "description": "Grey suit jacket worn over a blush pink waistcoat and a white dress shirt. A matching blush pink tie, pocket square, and a pink rose boutonnière complete the look.",
+      "type": "wedding",
+      "gender": "male",
+      "image": "items/c37ec1d99247ee.jpg",
+      "thumb": "thumbs/c37ec1d99247ee.jpg",
+      "addedAt": 1796873964511
+    },
+    {
+      "id": "e531dad5b5c0d7",
+      "name": "Grey & Olive Suit",
+      "description": "Light grey three-piece suit with a tailored jacket, matching waistcoat, and trousers. A white dress shirt, an olive green tie, a white pocket square, and a peach rose boutonnière complete the look.",
+      "type": "wedding",
+      "gender": "male",
+      "image": "items/e531dad5b5c0d7.jpg",
+      "thumb": "thumbs/e531dad5b5c0d7.jpg",
+      "addedAt": 1796873944539
+    },
     {
       "id": "750e2a711eadbd",
       "name": "Grey Ribbed Knit Set",
