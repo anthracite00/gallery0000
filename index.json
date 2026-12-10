@@ -1,7 +1,357 @@
 {
   "version": 1,
-  "updatedAt": 1796874810402,
+  "updatedAt": 1796876131456,
   "items": [
+    {
+      "id": "c9ce1d7ccd56cb",
+      "name": "Teal Floral Shirt",
+      "description": "Teal long-sleeve button-up shirt with a large peach and cream floral pattern. Cream tailored trousers, a silver chain bracelet, and rings complete the look.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/c9ce1d7ccd56cb.jpg",
+      "thumb": "thumbs2/c9ce1d7ccd56cb.jpg",
+      "addedAt": 1796876131456
+    },
+    {
+      "id": "f9b5bbbd51dc1a",
+      "name": "Teal Striped Shirt",
+      "description": "Teal, black, and white vertically striped short-sleeve button-up shirt. It is paired with dark navy trousers, a black belt with a silver buckle, and a pearl necklace.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/f9b5bbbd51dc1a.jpg",
+      "thumb": "thumbs2/f9b5bbbd51dc1a.jpg",
+      "addedAt": 1796876113224
+    },
+    {
+      "id": "ed14e6310caf79",
+      "name": "Blue & Black",
+      "description": "Royal blue short-sleeve button-up shirt with chest pockets, worn over a black turtleneck. Black tailored trousers, a black belt with a silver buckle, and silver jewelry complete the look.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/ed14e6310caf79.jpg",
+      "thumb": "thumbs2/ed14e6310caf79.jpg",
+      "addedAt": 1796876087999
+    },
+    {
+      "id": "6d6d2caf28b7ee",
+      "name": "Purple V-Neck Sweater",
+      "description": "Purple V-neck sweater worn over a white collared shirt with a dark striped tie. Grey trousers and a black backpack complete the look.",
+      "type": "work",
+      "gender": "male",
+      "image": "items/6d6d2caf28b7ee.jpg",
+      "thumb": "thumbs/6d6d2caf28b7ee.jpg",
+      "addedAt": 1796876064690
+    },
+    {
+      "id": "db50b79d34bf31",
+      "name": "Beige V-Neck Sweater",
+      "description": "Beige oversized V-neck sweater with striped trim at the collar and hem, worn over a white collared shirt and a dark patterned tie. Black tailored trousers complete the look.",
+      "type": "work",
+      "gender": "male",
+      "image": "items/db50b79d34bf31.jpg",
+      "thumb": "thumbs/db50b79d34bf31.jpg",
+      "addedAt": 1796876047502
+    },
+    {
+      "id": "2a4107ab13a720",
+      "name": "Navy Blazer & Plaid",
+      "description": "Navy blue blazer with a crest patch on the chest, worn over a white dress shirt and a burgundy and beige striped tie. Grey plaid trousers complete the look.",
+      "type": "work",
+      "gender": "male",
+      "image": "items/2a4107ab13a720.jpg",
+      "thumb": "thumbs/2a4107ab13a720.jpg",
+      "addedAt": 1796876025807
+    },
+    {
+      "id": "ea71f9fb7bccde",
+      "name": "School Uniform",
+      "description": "Black blazer with a crest patch, worn over a grey V-neck sweater vest, a white collared shirt, and a dark red striped tie. Dark grey trousers complete the look.",
+      "type": "work",
+      "gender": "male",
+      "image": "items/ea71f9fb7bccde.jpg",
+      "thumb": "thumbs/ea71f9fb7bccde.jpg",
+      "addedAt": 1796876006885
+    },
+    {
+      "id": "a44e2b60cbcc3c",
+      "name": "School Uniform",
+      "description": "Navy blue blazer with silver buttons, worn over a white collared shirt and a navy blue patterned bow tie. A matching navy and blue plaid pleated mini skirt, white scrunched socks, and black loafers complete the look.",
+      "type": "work",
+      "gender": "female",
+      "image": "items/a44e2b60cbcc3c.jpg",
+      "thumb": "thumbs/a44e2b60cbcc3c.jpg",
+      "addedAt": 1796875988022
+    },
+    {
+      "id": "c51d1b2fc514bd",
+      "name": "Beige Cardigan Uniform",
+      "description": "Beige oversized V-neck cardigan with buttons and front pockets, worn over a white collared shirt with a green and navy striped bow tie. A grey pleated mini skirt, white scrunched leg warmers, and black platform loafers complete the look.",
+      "type": "work",
+      "gender": "female",
+      "image": "items/c51d1b2fc514bd.jpg",
+      "thumb": "thumbs/c51d1b2fc514bd.jpg",
+      "addedAt": 1796875969822
+    },
+    {
+      "id": "daf8c4f78290e9",
+      "name": "Preppy Cardigan",
+      "description": "Grey oversized V-neck cardigan with front pockets and buttons, worn over a light grey collared shirt with a burgundy patterned bow tie. A dark plaid pleated mini skirt completes the look.",
+      "type": "work",
+      "gender": "female",
+      "image": "items/daf8c4f78290e9.jpg",
+      "thumb": "thumbs/daf8c4f78290e9.jpg",
+      "addedAt": 1796875951817
+    },
+    {
+      "id": "2e185bbffbf5a0",
+      "name": "Clerical Robe",
+      "description": "Black floor-length clerical robe with a shoulder cape and bright pink trim. It features a row of pink buttons down the front and a wide pink sash with fringed ends at the waist.",
+      "type": "work",
+      "gender": "male",
+      "image": "items/2e185bbffbf5a0.jpg",
+      "thumb": "thumbs/2e185bbffbf5a0.jpg",
+      "addedAt": 1796875931578
+    },
+    {
+      "id": "cae7db8fe50fea",
+      "name": "Military Uniform",
+      "description": "Navy blue military-style uniform tunic with silver buttons, a belted waist, and a winged badge on the chest. It is worn over a light blue shirt with a dark tie, paired with matching navy trousers.",
+      "type": "work",
+      "gender": "male",
+      "image": "items/cae7db8fe50fea.jpg",
+      "thumb": "thumbs/cae7db8fe50fea.jpg",
+      "addedAt": 1796875913241
+    },
+    {
+      "id": "df8de3ccba2ab6",
+      "name": "Military Uniform",
+      "description": "Navy blue military-style tunic with a high collar and two rows of gold buttons. It features a red sash with tassels at the waist, matching navy trousers with a red side stripe, and black shoes.",
+      "type": "work",
+      "gender": "male",
+      "image": "items/df8de3ccba2ab6.jpg",
+      "thumb": "thumbs/df8de3ccba2ab6.jpg",
+      "addedAt": 1796875889355
+    },
+    {
+      "id": "d2bb9efba2699e",
+      "name": "Preppy Uniform",
+      "description": "Olive green V-neck sweater worn over a white collared shirt with a maroon striped tie. A blue and green plaid pleated mini skirt completes the look.",
+      "type": "work",
+      "gender": "female",
+      "image": "items/d2bb9efba2699e.jpg",
+      "thumb": "thumbs/d2bb9efba2699e.jpg",
+      "addedAt": 1796875867927
+    },
+    {
+      "id": "26637e2d4d601a",
+      "name": "Fantasy Adventurer",
+      "description": "Deep red long-sleeve tunic with a ruffled collar and cuffs, worn under a dark brown quilted leather-like vest with ornate metal clasps. A large dark red cape drapes over one shoulder, paired with dark pinstripe trousers and a leather pouch.",
+      "type": "fantasy",
+      "gender": "male",
+      "image": "items/26637e2d4d601a.jpg",
+      "thumb": "thumbs/26637e2d4d601a.jpg",
+      "addedAt": 1796875844582
+    },
+    {
+      "id": "c9a32d48f5f7c2",
+      "name": "Historical Adventurer",
+      "description": "Blue velvet vest with a patterned front and a brown leather belt, worn over a white long-sleeve shirt with voluminous sleeves. Brown trousers and black boots complete the look, along with a sword.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items/c9a32d48f5f7c2.jpg",
+      "thumb": "thumbs/c9a32d48f5f7c2.jpg",
+      "addedAt": 1796875826269
+    },
+    {
+      "id": "96a0f75e3eb5d8",
+      "name": "Fantasy Pirate",
+      "description": "Cream long-sleeve blouse with voluminous sleeves and lace detailing. It is worn under a blue and brown layered corset and sash, accessorized with a wide brown leather belt, brown leather bracers, and layered necklaces, paired with a blue gathered skirt.",
+      "type": "fantasy",
+      "gender": "unisex",
+      "image": "items/96a0f75e3eb5d8.jpg",
+      "thumb": "thumbs/96a0f75e3eb5d8.jpg",
+      "addedAt": 1796875798773
+    },
+    {
+      "id": "d141edadac9453",
+      "name": "Plaid Peplum Suit",
+      "description": "Black and grey plaid tailored jacket with a cinched waist and a flared peplum. It features a large black satin bow at the neckline and is paired with a matching fitted pencil skirt.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items/d141edadac9453.jpg",
+      "thumb": "thumbs/d141edadac9453.jpg",
+      "addedAt": 1796875776118
+    },
+    {
+      "id": "284677795a4eae",
+      "name": "Paisley Gown",
+      "description": "Long-sleeve off-the-shoulder gown in a purple, gold, and brown paisley print, accented with scattered rhinestones throughout.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items/284677795a4eae.jpg",
+      "thumb": "thumbs/284677795a4eae.jpg",
+      "addedAt": 1796875755319
+    },
+    {
+      "id": "68e11cfdf2032d",
+      "name": "Yellow Floral Gown",
+      "description": "Yellow satin sleeveless gown with a V-neckline and a full skirt, featuring a vibrant red, blue, and purple floral print. It is paired with a long, flowing blue satin coat.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items/68e11cfdf2032d.jpg",
+      "thumb": "thumbs/68e11cfdf2032d.jpg",
+      "addedAt": 1796875737526
+    },
+    {
+      "id": "4f3cfebfbe595b",
+      "name": "Blue & Gold Ensemble",
+      "description": "Royal blue long-sleeve top with a high collar, adorned with gold floral embroidery and frog closures. It is cinched with a wide gold satin sash that ties at the waist and features fringed ends, paired with matching gold wide-leg trousers.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/4f3cfebfbe595b.jpg",
+      "thumb": "thumbs/4f3cfebfbe595b.jpg",
+      "addedAt": 1796875718637
+    },
+    {
+      "id": "47a6333cf06bac",
+      "name": "Blue & Gold Robe",
+      "description": "Royal blue long robe with voluminous sleeves, heavily embroidered with gold botanical motifs. It is worn over a white collared shirt and cinched with a wide belt featuring large round silver buckles.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/47a6333cf06bac.jpg",
+      "thumb": "thumbs/47a6333cf06bac.jpg",
+      "addedAt": 1796875695986
+    },
+    {
+      "id": "a8598ff4ed2aab",
+      "name": "Butterfly Robe",
+      "description": "Green and gold patterned sheer robe with wide sleeves, worn over a cream inner gown with floral details. It is accessorized with elaborate beaded necklaces and long pearl tassels.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/a8598ff4ed2aab.jpg",
+      "thumb": "thumbs/a8598ff4ed2aab.jpg",
+      "addedAt": 1796875677352
+    },
+    {
+      "id": "305b187b4ec7ac",
+      "name": "Ombre Hanfu",
+      "description": "Light blue and cream ombre gown with long, wide sleeves and a wrap-style bodice. It features a wide tan waist belt with a long hanging tie and white diagonal trim across the skirt.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/305b187b4ec7ac.jpg",
+      "thumb": "thumbs/305b187b4ec7ac.jpg",
+      "addedAt": 1796875659631
+    },
+    {
+      "id": "aa0cea9a0f1b1b",
+      "name": "Blue Traditional Gown",
+      "description": "Light blue flowing gown with very wide, draped sleeves and a long train. It features a patterned waist sash with blue ties, a layered necklace, and a dark teal fan.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/aa0cea9a0f1b1b.jpg",
+      "thumb": "thumbs/aa0cea9a0f1b1b.jpg",
+      "addedAt": 1796875641589
+    },
+    {
+      "id": "be1fde3ece3ec3",
+      "name": "Green Velvet Robe",
+      "description": "Emerald green velvet robe with wide, draped sleeves and intricate gold embroidery along the edges and shoulders. It is worn over a matching green gown with gold detailing and a gold belt.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/be1fde3ece3ec3.jpg",
+      "thumb": "thumbs/be1fde3ece3ec3.jpg",
+      "addedAt": 1796875623465
+    },
+    {
+      "id": "b927fabe5d2cfd",
+      "name": "Theatrical Robe",
+      "description": "Green layered robe with very wide, draped sleeves and intricate gold patterned trim. It features a red and gold embellished bodice panel, accessorized with a cream scarf and green tassels.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/b927fabe5d2cfd.jpg",
+      "thumb": "thumbs/b927fabe5d2cfd.jpg",
+      "addedAt": 1796875606065
+    },
+    {
+      "id": "76bed6a78d57bf",
+      "name": "Blue Velvet Tunic",
+      "description": "Blue velvet long tunic with large gold patterned motifs and purple trim. It is worn over a light pink dress with voluminous sleeves and a full, pleated skirt.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/76bed6a78d57bf.jpg",
+      "thumb": "thumbs/76bed6a78d57bf.jpg",
+      "addedAt": 1796875443829
+    },
+    {
+      "id": "dd0d0fc1b232d8",
+      "name": "Rust & Gold Gown",
+      "description": "Rust orange textured floor-length gown with a high neckline and long sleeves. It is paired with a wide gold patterned belt and a long, open brown textured coat.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items/dd0d0fc1b232d8.jpg",
+      "thumb": "thumbs/dd0d0fc1b232d8.jpg",
+      "addedAt": 1796875424904
+    },
+    {
+      "id": "7aef335febffe9",
+      "name": "Fantasy Tunic",
+      "description": "Dark navy long-sleeve tunic with burgundy patterned panels and gold trim. It is cinched with a wide brown leather belt and paired with matching burgundy wide-leg pants.",
+      "type": "fantasy",
+      "gender": "male",
+      "image": "items/7aef335febffe9.jpg",
+      "thumb": "thumbs/7aef335febffe9.jpg",
+      "addedAt": 1796875404537
+    },
+    {
+      "id": "943dcf8a28bcc4",
+      "name": "Black & Gold Set",
+      "description": "Black velvet long-sleeve shirt with ornate gold floral embroidery on the chest and cuffs. It is paired with matching black wide-leg pants featuring gold embroidery at the hem, cinched with a brown leather belt and a large gold buckle.",
+      "type": "fantasy",
+      "gender": "male",
+      "image": "items/943dcf8a28bcc4.jpg",
+      "thumb": "thumbs/943dcf8a28bcc4.jpg",
+      "addedAt": 1796875381985
+    },
+    {
+      "id": "60b0f64a4436ff",
+      "name": "Cobra Sorcerer",
+      "description": "Black high-neck tunic with intricate gold embroidery, worn under a long burgundy cape with a wide collar. It features a gold cobra belt, voluminous burgundy sleeves, and black harem pants with gold ankle cuffs.",
+      "type": "fantasy",
+      "gender": "male",
+      "image": "items/60b0f64a4436ff.jpg",
+      "thumb": "thumbs/60b0f64a4436ff.jpg",
+      "addedAt": 1796875344027
+    },
+    {
+      "id": "eb0aaae126f705",
+      "name": "Cream & Gold Tunic",
+      "description": "Cream textured long-sleeve tunic with ornate gold trim along the edges and a matching inner panel. It is cinched with a wide, embellished gold belt and paired with matching cream trousers.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items/eb0aaae126f705.jpg",
+      "thumb": "thumbs/eb0aaae126f705.jpg",
+      "addedAt": 1796875321622
+    },
+    {
+      "id": "8dfccc3c0241db",
+      "name": "Theatrical Costume",
+      "description": "Cream long-sleeve tunic with a deep V-neckline, worn under a heavily embellished gold and red vest. It features a wide, ornate gold belt and matching red patterned harem pants with embellished cuffs.",
+      "type": "other",
+      "gender": "male",
+      "image": "items/8dfccc3c0241db.jpg",
+      "thumb": "thumbs/8dfccc3c0241db.jpg",
+      "addedAt": 1796875300582
+    },
+    {
+      "id": "ff9a1f1c0455bf",
+      "name": "Harem Set",
+      "description": "Green and gold patterned cropped jacket with long sleeves. It is paired with loose, brown patterned harem pants featuring a black ruffled waistband.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items/ff9a1f1c0455bf.jpg",
+      "thumb": "thumbs/ff9a1f1c0455bf.jpg",
+      "addedAt": 1796875262248
+    },
     {
       "id": "a38e36be3774d6",
       "name": "Blue & Cream Suit",
