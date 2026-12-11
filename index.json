@@ -1,7 +1,817 @@
 {
   "version": 1,
-  "updatedAt": 1796876131456,
+  "updatedAt": 1796954925173,
   "items": [
+    {
+      "id": "73ab01ac66cf4c",
+      "name": "Black & White Classic",
+      "description": "Black V-neck sweater vest worn over a white button-up shirt with rolled sleeves. Black trousers, a black belt, black shoes, and a black newsboy cap complete the look.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/73ab01ac66cf4c.jpg",
+      "thumb": "thumbs2/73ab01ac66cf4c.jpg",
+      "addedAt": 1796954925173
+    },
+    {
+      "id": "fdb958d486faa3",
+      "name": "Pinstripe Vest",
+      "description": "Black pinstripe button-up waistcoat worn over a white dress shirt with a black tie and a silver tie clip. Black trousers complete the look.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items2/fdb958d486faa3.jpg",
+      "thumb": "thumbs2/fdb958d486faa3.jpg",
+      "addedAt": 1796954902819
+    },
+    {
+      "id": "7a75fe2e20e74a",
+      "name": "Plague Doctor",
+      "description": "Long black hooded robe with a matching shoulder cape. It is accessorized with a black top hat, a plague doctor mask with a long beak and red lenses, black gloves, and a walking stick.",
+      "type": "other",
+      "gender": "unisex",
+      "image": "items2/7a75fe2e20e74a.jpg",
+      "thumb": "thumbs2/7a75fe2e20e74a.jpg",
+      "addedAt": 1796954876013
+    },
+    {
+      "id": "b2e48bf1b542af",
+      "name": "Vintage Diving Suit",
+      "description": "Tan vintage diving suit with a large, antique bronze diving helmet. It features a chest weight and heavy black boots.",
+      "type": "work",
+      "gender": "unisex",
+      "image": "items2/b2e48bf1b542af.jpg",
+      "thumb": "thumbs2/b2e48bf1b542af.jpg",
+      "addedAt": 1796954854056
+    },
+    {
+      "id": "66ff92b4ab3f23",
+      "name": "Pink Fairy Costume",
+      "description": "Pink and green fairy costume featuring a heavily sequined, floral-appliqué bodice with cutout details. It includes large, matching wings with floral motifs and a ruffled, layered tulle skirt.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/66ff92b4ab3f23.jpg",
+      "thumb": "thumbs2/66ff92b4ab3f23.jpg",
+      "addedAt": 1796954826623
+    },
+    {
+      "id": "820e28e1f5b1b5",
+      "name": "Fairy Costume",
+      "description": "Iridescent fairy costume featuring a heavily rhinestoned bodice and a cascading skirt made of blue, pink, and white sequins. It includes large, translucent butterfly wings with gold vein details.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/820e28e1f5b1b5.jpg",
+      "thumb": "thumbs2/820e28e1f5b1b5.jpg",
+      "addedAt": 1796954807952
+    },
+    {
+      "id": "bd53fdbb64fd54",
+      "name": "Pink Mermaid Gown",
+      "description": "Pink iridescent mermaid gown with a heavily sequined bodice and a high, jeweled collar. It features a fitted silhouette with an open back, accented by gold chains, and a flared skirt made of ruffled, shimmering fabric.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/bd53fdbb64fd54.jpg",
+      "thumb": "thumbs2/bd53fdbb64fd54.jpg",
+      "addedAt": 1796954785823
+    },
+    {
+      "id": "6a9d18c7eeeb3e",
+      "name": "Mermaid Gown",
+      "description": "Blue mermaid-style gown with an off-the-shoulder neckline and sheer, flowing long sleeves. It is heavily embellished with pearls, starfish, and seashell motifs, featuring a fitted bodice and a tiered, ruffled tulle skirt.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/6a9d18c7eeeb3e.jpg",
+      "thumb": "thumbs2/6a9d18c7eeeb3e.jpg",
+      "addedAt": 1796954766346
+    },
+    {
+      "id": "c3cc15d0a4e7ec",
+      "name": "Ice Feather Gown",
+      "description": "Ice blue and white gown covered in layered feathers, featuring a high collar and intricate gold and silver embellishments. It includes a sheer, cape-like overlay and is accessorized with an ornate jeweled headpiece and a crescent moon pendant.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/c3cc15d0a4e7ec.jpg",
+      "thumb": "thumbs2/c3cc15d0a4e7ec.jpg",
+      "addedAt": 1796954744476
+    },
+    {
+      "id": "23ed0cc0849ea6",
+      "name": "Iridescent Fairy Gown",
+      "description": "Iridescent pastel gown with a fitted corset bodice and long, flowing sheer sleeves. It features intricate floral appliqués at the shoulders and waist, and a layered, petal-like skirt that cascades into a full train.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/23ed0cc0849ea6.jpg",
+      "thumb": "thumbs2/23ed0cc0849ea6.jpg",
+      "addedAt": 1796954693077
+    },
+    {
+      "id": "dac79f2a13eba1",
+      "name": "Fairy Wing Gown",
+      "description": "Iridescent, pale pink and lavender gown with a fitted bodice and large, translucent butterfly wing details at the shoulders. The skirt features layered, petal-like ruffles that cascade into a full train.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/dac79f2a13eba1.jpg",
+      "thumb": "thumbs2/dac79f2a13eba1.jpg",
+      "addedAt": 1796954670674
+    },
+    {
+      "id": "4bd1b44b6df94f",
+      "name": "Iridescent Fairy Gown",
+      "description": "Iridescent, sheer gown with a fitted, embellished bodice and long, flowing sheer sleeves. It features a voluminous, layered tulle skirt with a sweeping train, reflecting pastel colors.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/4bd1b44b6df94f.jpg",
+      "thumb": "thumbs2/4bd1b44b6df94f.jpg",
+      "addedAt": 1796954646656
+    },
+    {
+      "id": "a958885bf1ce60",
+      "name": "Pink Princess Gown",
+      "description": "Light pink ball gown with a heavily embellished, corset-style bodice and a full, sparkling skirt with silver embroidery. It is paired with a matching hooded cape featuring a thick white faux fur trim and a jeweled clasp.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/a958885bf1ce60.jpg",
+      "thumb": "thumbs2/a958885bf1ce60.jpg",
+      "addedAt": 1796954625650
+    },
+    {
+      "id": "ccfc5c3ae177d7",
+      "name": "Pink Holiday Knit",
+      "description": "Light pink long-sleeve knit mini dress with a high neckline. It features an all-over festive holiday pattern of pink and green ornaments, gifts, candy canes, and gold stars.",
+      "type": "home",
+      "gender": "female",
+      "image": "items2/ccfc5c3ae177d7.jpg",
+      "thumb": "thumbs2/ccfc5c3ae177d7.jpg",
+      "addedAt": 1796954603575
+    },
+    {
+      "id": "ffaafe2f4a0257",
+      "name": "White Dressing Gown",
+      "description": "White floor-length robe with long, voluminous sleeves and ruffled lace trim at the shoulders and cuffs. It features a wrap-style bodice with a belted waist tie.",
+      "type": "home",
+      "gender": "female",
+      "image": "items2/ffaafe2f4a0257.jpg",
+      "thumb": "thumbs2/ffaafe2f4a0257.jpg",
+      "addedAt": 1796954581645
+    },
+    {
+      "id": "cc6de54addaf6d",
+      "name": "Maid Uniform",
+      "description": "Black long-sleeve dress with a white rounded collar and ruffled white cuffs. It features a white ruffled apron tied at the waist and a matching white ruffled headpiece.",
+      "type": "work",
+      "gender": "female",
+      "image": "items2/cc6de54addaf6d.jpg",
+      "thumb": "thumbs2/cc6de54addaf6d.jpg",
+      "addedAt": 1796954562920
+    },
+    {
+      "id": "bf02379f9afb2c",
+      "name": "Silver & Black",
+      "description": "Silver metallic long-sleeve button-up shirt worn over a black turtleneck. Black wide-leg trousers with a black belt and black suede Chelsea boots complete the look.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/bf02379f9afb2c.jpg",
+      "thumb": "thumbs2/bf02379f9afb2c.jpg",
+      "addedAt": 1796954542387
+    },
+    {
+      "id": "4081f0540f22ec",
+      "name": "Black Formal",
+      "description": "Black long coat worn over a white dress shirt with a black waistcoat and a dark striped tie. Black trousers and black dress shoes with red soles complete the look.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items2/4081f0540f22ec.jpg",
+      "thumb": "thumbs2/4081f0540f22ec.jpg",
+      "addedAt": 1796954524420
+    },
+    {
+      "id": "d5ecfbbb7fcdf1",
+      "name": "Maid Uniform",
+      "description": "Black short-sleeve dress with a white collar and white cuffs. It features a white apron with front pockets, paired with black patent leather ballet flats with bow details.",
+      "type": "work",
+      "gender": "female",
+      "image": "items2/d5ecfbbb7fcdf1.jpg",
+      "thumb": "thumbs2/d5ecfbbb7fcdf1.jpg",
+      "addedAt": 1796954504584
+    },
+    {
+      "id": "5f99013c795a16",
+      "name": "Burgundy Edwardian Coat",
+      "description": "Burgundy long-sleeve coat with a dark fur collar and cuffs, featuring a belted waist and button details. A matching burgundy hat with a wide brim and a small handbag complete the look.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/5f99013c795a16.jpg",
+      "thumb": "thumbs2/5f99013c795a16.jpg",
+      "addedAt": 1796954485092
+    },
+    {
+      "id": "d54f2fcebc5ebb",
+      "name": "Victorian Maid",
+      "description": "Grey long-sleeve high-neck dress with a full skirt, worn under a white pinafore apron. A beige blouse with a front tie and a silver tea service set are also pictured.",
+      "type": "work",
+      "gender": "female",
+      "image": "items2/d54f2fcebc5ebb.jpg",
+      "thumb": "thumbs2/d54f2fcebc5ebb.jpg",
+      "addedAt": 1796954460923
+    },
+    {
+      "id": "aa84ec8ccce563",
+      "name": "White Vintage Dress",
+      "description": "White short-sleeve midi dress with a pointed collar and chest pockets. It features a belted waist and large front pockets, paired with white peep-toe heels.",
+      "type": "work",
+      "gender": "female",
+      "image": "items2/aa84ec8ccce563.jpg",
+      "thumb": "thumbs2/aa84ec8ccce563.jpg",
+      "addedAt": 1796954432451
+    },
+    {
+      "id": "ef6e0d4abe9ca7",
+      "name": "Navy Dress & Apron",
+      "description": "Navy blue long-sleeve dress with a white collar. It is paired with a sheer cream apron featuring a small dark dotted pattern.",
+      "type": "work",
+      "gender": "female",
+      "image": "items2/ef6e0d4abe9ca7.jpg",
+      "thumb": "thumbs2/ef6e0d4abe9ca7.jpg",
+      "addedAt": 1796954409068
+    },
+    {
+      "id": "5f576ddf962d0b",
+      "name": "Vintage Maid Dress",
+      "description": "Burgundy short-sleeve dress with a white pointed collar and white cuffs. It features a button-up front and is paired with a white apron that ties at the back waist.",
+      "type": "work",
+      "gender": "female",
+      "image": "items2/5f576ddf962d0b.jpg",
+      "thumb": "thumbs2/5f576ddf962d0b.jpg",
+      "addedAt": 1796954390723
+    },
+    {
+      "id": "e3a49bdcd819a5",
+      "name": "Vintage Checkered Dress",
+      "description": "Blue and white checkered dress with short puff sleeves and a large, contrasting cream collar and cuffs. A matching cream apron ties at the waist.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/e3a49bdcd819a5.jpg",
+      "thumb": "thumbs2/e3a49bdcd819a5.jpg",
+      "addedAt": 1796954367986
+    },
+    {
+      "id": "fbf9bbef8af2e0",
+      "name": "Green Leather Armor",
+      "description": "Green and dark brown leather armor vest with intricate lacing and stud details. It features a high collar, a detailed chest piece, and matching leather bracers and leg guards, worn with dark brown trousers and boots.",
+      "type": "fantasy",
+      "gender": "male",
+      "image": "items2/fbf9bbef8af2e0.jpg",
+      "thumb": "thumbs2/fbf9bbef8af2e0.jpg",
+      "addedAt": 1796954333950
+    },
+    {
+      "id": "e6be494ef0bab5",
+      "name": "Fantasy Warrior",
+      "description": "Dark, distressed fantasy costume featuring a heavily textured, leaf-like shoulder piece and sleeve on one arm. It includes a wide, patterned brown belt, layered fabric panels at the waist, and tattered burgundy trousers with dark leather shin guards.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items2/e6be494ef0bab5.jpg",
+      "thumb": "thumbs2/e6be494ef0bab5.jpg",
+      "addedAt": 1796954313472
+    },
+    {
+      "id": "b2c2d90ba33ab9",
+      "name": "Gladiator Armor",
+      "description": "Dark brown and black leather gladiator-style armor featuring a single shoulder pauldron and a diagonal chest strap. It includes a wide, ornate belt with a large circular buckle and a layered brown and red fabric skirt, paired with matching leather greaves.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items2/b2c2d90ba33ab9.jpg",
+      "thumb": "thumbs2/b2c2d90ba33ab9.jpg",
+      "addedAt": 1796954289059
+    },
+    {
+      "id": "5fac7ca003faab",
+      "name": "Barbarian Costume",
+      "description": "Dark red textured fabric draped as a skirt, cinched with a wide brown leather belt. It is paired with a brown leather diagonal chest strap, a chainmail sleeve on one arm, a brown leather bracer, and a tall brown leather boot.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items2/5fac7ca003faab.jpg",
+      "thumb": "thumbs2/5fac7ca003faab.jpg",
+      "addedAt": 1796954265069
+    },
+    {
+      "id": "a3a497790dc76e",
+      "name": "Roman Tunic",
+      "description": "Black sleeveless tunic with gold patterned trim along the edges. It is cinched with a thin brown belt and features a long burgundy patterned scarf draped over one shoulder.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items2/a3a497790dc76e.jpg",
+      "thumb": "thumbs2/a3a497790dc76e.jpg",
+      "addedAt": 1796954245120
+    },
+    {
+      "id": "1b7c46bf3cabb5",
+      "name": "Historical Tunic",
+      "description": "Blue layered tunic with a V-neckline, worn over an olive green long-sleeve undershirt. It is cinched at the waist with a brown leather belt and paired with brown strappy sandals.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items2/1b7c46bf3cabb5.jpg",
+      "thumb": "thumbs2/1b7c46bf3cabb5.jpg",
+      "addedAt": 1796954227164
+    },
+    {
+      "id": "77eec51033f14d",
+      "name": "Green Halter Dress",
+      "description": "Green halter-neck dress with a deep V-neckline and an asymmetrical hem. It features a wide, ornate gold belt at the waist and subtle gold embroidery on the skirt.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/77eec51033f14d.jpg",
+      "thumb": "thumbs2/77eec51033f14d.jpg",
+      "addedAt": 1796954088087
+    },
+    {
+      "id": "db7bdeedaca2d8",
+      "name": "Fantasy Robe",
+      "description": "Burgundy and black robe with a deep V-neckline and long, draped sleeves. It features intricate gold embroidery along the edges and a large ornate gold belt buckle, worn over a cream dress.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/db7bdeedaca2d8.jpg",
+      "thumb": "thumbs2/db7bdeedaca2d8.jpg",
+      "addedAt": 1796954065806
+    },
+    {
+      "id": "ed4b5e520cd5c8",
+      "name": "Fantasy Corset",
+      "description": "Black off-the-shoulder top with long textured sleeves, worn under a brown corset-style leather bodice. A long, flowing cream skirt completes the look.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/ed4b5e520cd5c8.jpg",
+      "thumb": "thumbs2/ed4b5e520cd5c8.jpg",
+      "addedAt": 1796952496760
+    },
+    {
+      "id": "edbcbc8bbbde60",
+      "name": "Grey & Black Tracksuit",
+      "description": "Grey sweatshirt with black raglan sleeves, white piping, and a large oval logo on the chest. It is paired with matching grey track pants with black side panels and white piping, plus black, white, and grey sneakers.",
+      "type": "sport",
+      "gender": "male",
+      "image": "items2/edbcbc8bbbde60.jpg",
+      "thumb": "thumbs2/edbcbc8bbbde60.jpg",
+      "addedAt": 1796952458045
+    },
+    {
+      "id": "2f7de4256ebfeb",
+      "name": "Blue Jordan Tracksuit",
+      "description": "Light blue and navy blue color-blocked zip-up track jacket with a red Jordan logo. It is paired with matching color-blocked track pants and white sneakers.",
+      "type": "sport",
+      "gender": "male",
+      "image": "items2/2f7de4256ebfeb.jpg",
+      "thumb": "thumbs2/2f7de4256ebfeb.jpg",
+      "addedAt": 1796952439136
+    },
+    {
+      "id": "ca6b5df2c8dc70",
+      "name": "Burgundy Tracksuit",
+      "description": "Burgundy velvet zip-up track jacket with white piping and striped ribbed trim, worn over a white t-shirt. It is paired with matching burgundy velvet track pants with white piping and white chunky sneakers.",
+      "type": "sport",
+      "gender": "male",
+      "image": "items2/ca6b5df2c8dc70.jpg",
+      "thumb": "thumbs2/ca6b5df2c8dc70.jpg",
+      "addedAt": 1796952420685
+    },
+    {
+      "id": "c5e36f93f6e04f",
+      "name": "Green Velvet Tracksuit",
+      "description": "Dark green velvet zip-up track jacket with burgundy sleeves, grey striped arm details, and striped ribbed trim. It is paired with matching dark green velvet track pants.",
+      "type": "sport",
+      "gender": "male",
+      "image": "items2/c5e36f93f6e04f.jpg",
+      "thumb": "thumbs2/c5e36f93f6e04f.jpg",
+      "addedAt": 1796952393514
+    },
+    {
+      "id": "d7ed50e17b0d3a",
+      "name": "Olive Overalls",
+      "description": "Olive green short overalls with thin tie straps, worn over a white long-sleeve scoop-neck top. Beige and olive hiking sneakers and a brown fabric headband complete the look.",
+      "type": "sport",
+      "gender": "female",
+      "image": "items2/d7ed50e17b0d3a.jpg",
+      "thumb": "thumbs2/d7ed50e17b0d3a.jpg",
+      "addedAt": 1796952372227
+    },
+    {
+      "id": "2c19d047c228aa",
+      "name": "Black Oversized Coat",
+      "description": "Black oversized coat with wide, voluminous sleeves and a large draped collar. It is worn over a black turtleneck, paired with black leggings and black textured heeled boots.",
+      "type": "outer",
+      "gender": "female",
+      "image": "items2/2c19d047c228aa.jpg",
+      "thumb": "thumbs2/2c19d047c228aa.jpg",
+      "addedAt": 1796952346651
+    },
+    {
+      "id": "f45ddad9ff6697",
+      "name": "Black Draped Coat",
+      "description": "Black long-sleeve coat with an asymmetrical draped front and a large collar. It features a cinched waist and a flared skirt, worn over a black turtleneck, black leggings, and black textured heeled boots.",
+      "type": "outer",
+      "gender": "female",
+      "image": "items2/f45ddad9ff6697.jpg",
+      "thumb": "thumbs2/f45ddad9ff6697.jpg",
+      "addedAt": 1796952306114
+    },
+    {
+      "id": "2f80a3f2fcbf7f",
+      "name": "Grey Tailored Jumpsuit",
+      "description": "Grey tailored jumpsuit with a fitted bodice, wide straps with button details, and a square neckline. It features a cinched waist and wide-leg trousers with front pockets.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/2f80a3f2fcbf7f.jpg",
+      "thumb": "thumbs2/2f80a3f2fcbf7f.jpg",
+      "addedAt": 1796952286212
+    },
+    {
+      "id": "482fdfd0ccddac",
+      "name": "Olive Jumpsuit",
+      "description": "Olive green tailored jumpsuit featuring a deep V-neck vest-style bodice with buttons and a fitted waist. It is worn over a matching green blouse with sheer, voluminous sleeves and a studded collar.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/482fdfd0ccddac.jpg",
+      "thumb": "thumbs2/482fdfd0ccddac.jpg",
+      "addedAt": 1796952260433
+    },
+    {
+      "id": "fdb7e2eabaad04",
+      "name": "Blue Flight Suit",
+      "description": "Blue long-sleeve flight suit with a front zipper, multiple utility pockets, and a belted waist. It features a NASA patch on the chest and an American flag patch on the shoulder.",
+      "type": "work",
+      "gender": "male",
+      "image": "items2/fdb7e2eabaad04.jpg",
+      "thumb": "thumbs2/fdb7e2eabaad04.jpg",
+      "addedAt": 1796952233397
+    },
+    {
+      "id": "e76cd3799ccfad",
+      "name": "White Space Suit",
+      "description": "White long-sleeve jumpsuit with a high collar and an asymmetrical front zipper. It features a NASA patch on the chest, an American flag patch on the sleeve, and is paired with matching white boots.",
+      "type": "work",
+      "gender": "female",
+      "image": "items2/e76cd3799ccfad.jpg",
+      "thumb": "thumbs2/e76cd3799ccfad.jpg",
+      "addedAt": 1796952208140
+    },
+    {
+      "id": "c6be7d38ed7ff5",
+      "name": "White Tactical Suit",
+      "description": "White long-sleeve tactical jumpsuit with a high collar, chest harness with buckles, and a belted waist. It features cargo pockets on the legs and reinforced knee pads, paired with matching white lace-up boots.",
+      "type": "work",
+      "gender": "male",
+      "image": "items2/c6be7d38ed7ff5.jpg",
+      "thumb": "thumbs2/c6be7d38ed7ff5.jpg",
+      "addedAt": 1796952179035
+    },
+    {
+      "id": "94f22dbd46baf2",
+      "name": "Black Satin Pajama",
+      "description": "Black satin long-sleeve pajama shirt with white piping and a chest logo, paired with matching wide-leg pajama pants. A matching black satin sleep mask and pillow complete the set.",
+      "type": "sleep",
+      "gender": "unisex",
+      "image": "items2/94f22dbd46baf2.jpg",
+      "thumb": "thumbs2/94f22dbd46baf2.jpg",
+      "addedAt": 1796952155495
+    },
+    {
+      "id": "a03ededbe99152",
+      "name": "Navy Tailcoat",
+      "description": "Navy blue tailcoat with satin peak lapels, worn over a white dress shirt with a white bow tie and a white waistcoat. A gold pendant, a white pocket square, and black trousers complete the look.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items2/a03ededbe99152.jpg",
+      "thumb": "thumbs2/a03ededbe99152.jpg",
+      "addedAt": 1796952130113
+    },
+    {
+      "id": "7d5efd54191969",
+      "name": "Yellow Rain Gear",
+      "description": "Yellow waterproof rain jacket with a front zipper and hood. Matching yellow waterproof trousers, a blue beanie, and black boots complete the look.",
+      "type": "work",
+      "gender": "male",
+      "image": "items2/7d5efd54191969.jpg",
+      "thumb": "thumbs2/7d5efd54191969.jpg",
+      "addedAt": 1796952106411
+    },
+    {
+      "id": "62f9baf00df449",
+      "name": "Green & Yellow Folk",
+      "description": "Mustard yellow long-sleeve high-neck top with a button front. It is layered under a sage green sleeveless vest with floral embroidery and yellow buttons, paired with a cream maxi skirt featuring a botanical leaf print.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/62f9baf00df449.jpg",
+      "thumb": "thumbs2/62f9baf00df449.jpg",
+      "addedAt": 1796952009150
+    },
+    {
+      "id": "aa0d1dfc53afc8",
+      "name": "Gold Robe",
+      "description": "Gold patterned long robe with contrasting black lapels and cuffs. It features a belted waist with a long, dark tassel hanging from the tie.",
+      "type": "vintage",
+      "gender": "male",
+      "image": "items2/aa0d1dfc53afc8.jpg",
+      "thumb": "thumbs2/aa0d1dfc53afc8.jpg",
+      "addedAt": 1796951984395
+    },
+    {
+      "id": "6eaad1bc2ecd37",
+      "name": "Burgundy Robe",
+      "description": "Burgundy long-sleeve robe with a shawl collar and large front pockets, cinched with a belt at the waist. It is worn over a light blue and white striped button-up shirt.",
+      "type": "home",
+      "gender": "male",
+      "image": "items2/6eaad1bc2ecd37.jpg",
+      "thumb": "thumbs2/6eaad1bc2ecd37.jpg",
+      "addedAt": 1796951874975
+    },
+    {
+      "id": "af00c86cfd000e",
+      "name": "Blue Oversized Set",
+      "description": "Light blue oversized long-sleeve button-up shirt, worn slightly open. It is paired with matching light blue drawstring pants with a button-up front.",
+      "type": "home",
+      "gender": "male",
+      "image": "items2/af00c86cfd000e.jpg",
+      "thumb": "thumbs2/af00c86cfd000e.jpg",
+      "addedAt": 1796951857225
+    },
+    {
+      "id": "9a2d38984dc3aa",
+      "name": "Blue Striped Pajama",
+      "description": "Light blue long-sleeve pajama shirt with thin white vertical stripes, a collar, and chest pockets. It is paired with matching wide-leg pajama pants.",
+      "type": "sleep",
+      "gender": "male",
+      "image": "items2/9a2d38984dc3aa.jpg",
+      "thumb": "thumbs2/9a2d38984dc3aa.jpg",
+      "addedAt": 1796951839199
+    },
+    {
+      "id": "e0efb4cba1a29a",
+      "name": "Striped Set",
+      "description": "Grey and white vertically striped long-sleeve shirt with a collar and chest pockets. It is worn open over a white top and paired with matching wide-leg trousers and brown leather shoes.",
+      "type": "other",
+      "gender": "male",
+      "image": "items2/e0efb4cba1a29a.jpg",
+      "thumb": "thumbs2/e0efb4cba1a29a.jpg",
+      "addedAt": 1796951818735
+    },
+    {
+      "id": "251bbbc212cc4a",
+      "name": "Green Zoot Suit",
+      "description": "Sage green oversized zoot suit featuring a long blazer and extremely wide-leg, high-waisted trousers. It is worn over a white dress shirt with a matching green bow tie and dark suspenders, paired with two-tone brown and white shoes.",
+      "type": "vintage",
+      "gender": "male",
+      "image": "items2/251bbbc212cc4a.jpg",
+      "thumb": "thumbs2/251bbbc212cc4a.jpg",
+      "addedAt": 1796951791297
+    },
+    {
+      "id": "bc78cf0d4f9325",
+      "name": "Zoot Suit",
+      "description": "Brown pinstripe suit with an oversized blazer and extremely wide-leg trousers. A light-colored shirt with a dark tie, a burgundy pocket square, and a grey fedora complete the look.",
+      "type": "vintage",
+      "gender": "male",
+      "image": "items2/bc78cf0d4f9325.jpg",
+      "thumb": "thumbs2/bc78cf0d4f9325.jpg",
+      "addedAt": 1796951769622
+    },
+    {
+      "id": "8a065979e3bb52",
+      "name": "Vintage Zoot Suit",
+      "description": "Beige and brown horizontally striped suit featuring an oversized jacket with voluminous sleeves. It is worn over a burgundy patterned shirt with a dark tie, paired with matching high-waisted, wide-leg trousers, brown suspenders, and a brown wide-brim hat.",
+      "type": "vintage",
+      "gender": "male",
+      "image": "items2/8a065979e3bb52.jpg",
+      "thumb": "thumbs2/8a065979e3bb52.jpg",
+      "addedAt": 1796951748450
+    },
+    {
+      "id": "2dfdade0eda10f",
+      "name": "Vintage Knickerbockers",
+      "description": "Cream short-sleeve button-up shirt with rolled cuffs, worn with dark suspenders. It is paired with brown pinstriped plus-four knickerbockers and a brown and red patterned knit scarf.",
+      "type": "vintage",
+      "gender": "male",
+      "image": "items2/2dfdade0eda10f.jpg",
+      "thumb": "thumbs2/2dfdade0eda10f.jpg",
+      "addedAt": 1796951724210
+    },
+    {
+      "id": "936e3c3fc0c6ba",
+      "name": "Chambray & Suspenders",
+      "description": "Blue chambray short-sleeve button-up shirt with chest pockets. It is worn with brown and yellow striped suspenders, a burgundy patterned neckerchief, and khaki high-waisted pleated trousers.",
+      "type": "vintage",
+      "gender": "male",
+      "image": "items2/936e3c3fc0c6ba.jpg",
+      "thumb": "thumbs2/936e3c3fc0c6ba.jpg",
+      "addedAt": 1796951704194
+    },
+    {
+      "id": "27fcfb79da1dca",
+      "name": "Striped & Khaki",
+      "description": "Cream and navy blue horizontally striped short-sleeve t-shirt. It is paired with khaki high-waisted pleated trousers, beige suspenders, a blue patterned neckerchief, and a brown leather watch.",
+      "type": "vintage",
+      "gender": "male",
+      "image": "items2/27fcfb79da1dca.jpg",
+      "thumb": "thumbs2/27fcfb79da1dca.jpg",
+      "addedAt": 1796951685107
+    },
+    {
+      "id": "be4fc038437ea7",
+      "name": "Yellow Jacket & Denim",
+      "description": "Yellow long-sleeve jacket with a collar, worn open over a white button-up shirt and a white tank top. Light wash blue jeans with a black belt and black leather shoes complete the look.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/be4fc038437ea7.jpg",
+      "thumb": "thumbs2/be4fc038437ea7.jpg",
+      "addedAt": 1796951647758
+    },
+    {
+      "id": "fd411cbaf2cc4e",
+      "name": "Brown Patterned Shirt",
+      "description": "Brown long-sleeve button-up shirt with a repeating geometric pattern, worn open at the collar. Light wash blue jeans, black leather loafers, and a burgundy leather tote bag complete the look.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/fd411cbaf2cc4e.jpg",
+      "thumb": "thumbs2/fd411cbaf2cc4e.jpg",
+      "addedAt": 1796951629420
+    },
+    {
+      "id": "8fd6ddb4536ca1",
+      "name": "Burgundy Pinstripe",
+      "description": "Burgundy long-sleeve button-up shirt with thin white vertical stripes, worn open at the chest. Beige trousers with a matching fabric belt and black leather loafers complete the look.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/8fd6ddb4536ca1.jpg",
+      "thumb": "thumbs2/8fd6ddb4536ca1.jpg",
+      "addedAt": 1796951610397
+    },
+    {
+      "id": "eeeca1d69baf27",
+      "name": "Blue Ikat Shirt",
+      "description": "Blue long-sleeve button-up shirt with a dark ikat pattern, worn open at the collar. Cream trousers, a gold pendant necklace, and black leather strappy sandals complete the look.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/eeeca1d69baf27.jpg",
+      "thumb": "thumbs2/eeeca1d69baf27.jpg",
+      "addedAt": 1796951592382
+    },
+    {
+      "id": "ad7c2fe0fda4ad",
+      "name": "Grey & Olive Casual",
+      "description": "Grey short-sleeve henley top with button details. Olive green cargo shorts and cream high-top sneakers complete the look.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/ad7c2fe0fda4ad.jpg",
+      "thumb": "thumbs2/ad7c2fe0fda4ad.jpg",
+      "addedAt": 1796951572166
+    },
+    {
+      "id": "f9a0cd5b8ff05e",
+      "name": "Grey Track Jacket",
+      "description": "Grey washed zip-up track jacket with white stripes down the sleeves and a logo on the chest. It is worn over an olive green tank top and paired with grey wide-leg cargo pants and white sneakers.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/f9a0cd5b8ff05e.jpg",
+      "thumb": "thumbs2/f9a0cd5b8ff05e.jpg",
+      "addedAt": 1796951555227
+    },
+    {
+      "id": "d9d2f4564ea3be",
+      "name": "Olive Jumpsuit",
+      "description": "Olive green long-sleeve jumpsuit with a front zipper, collar, and elastic waist. It is worn partially unzipped over a black lace bralette, paired with black leather combat boots.",
+      "type": "work",
+      "gender": "female",
+      "image": "items2/d9d2f4564ea3be.jpg",
+      "thumb": "thumbs2/d9d2f4564ea3be.jpg",
+      "addedAt": 1796951537085
+    },
+    {
+      "id": "dd78499bfd471f",
+      "name": "Black Jumpsuit",
+      "description": "Black long-sleeve jumpsuit with a button front, chest pockets, and an elastic waist. It is worn over a white t-shirt and paired with white sneakers.",
+      "type": "work",
+      "gender": "male",
+      "image": "items2/dd78499bfd471f.jpg",
+      "thumb": "thumbs2/dd78499bfd471f.jpg",
+      "addedAt": 1796951515979
+    },
+    {
+      "id": "2ebf7f19af3c48",
+      "name": "Grey Jumpsuit",
+      "description": "Dark grey long-sleeve jumpsuit with a collar, chest pockets, and an elastic waist, worn over a grey ribbed turtleneck. Black lace-up combat boots complete the look.",
+      "type": "work",
+      "gender": "male",
+      "image": "items2/2ebf7f19af3c48.jpg",
+      "thumb": "thumbs2/2ebf7f19af3c48.jpg",
+      "addedAt": 1796951489084
+    },
+    {
+      "id": "cdda5c1a582693",
+      "name": "Green Coverall",
+      "description": "Green long-sleeve coverall with a front button closure and multiple pockets, worn over a white t-shirt. Tan work boots complete the look.",
+      "type": "work",
+      "gender": "male",
+      "image": "items2/cdda5c1a582693.jpg",
+      "thumb": "thumbs2/cdda5c1a582693.jpg",
+      "addedAt": 1796951328600
+    },
+    {
+      "id": "6cfa066096ec1c",
+      "name": "Teal Floral Sweatshirt",
+      "description": "Teal long-sleeve sweatshirt with a vibrant floral print featuring orange, white, and red flowers. It is tucked into dark brown pleated trousers with a black belt.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items2/6cfa066096ec1c.jpg",
+      "thumb": "thumbs2/6cfa066096ec1c.jpg",
+      "addedAt": 1796951305809
+    },
+    {
+      "id": "ddfbb1c1cbdba8",
+      "name": "Orange & White",
+      "description": "White short-sleeve t-shirt paired with bright orange wide-leg trousers. A matching orange jacket is tied around the waist, and beige shoes complete the look.",
+      "type": "work",
+      "gender": "male",
+      "image": "items2/ddfbb1c1cbdba8.jpg",
+      "thumb": "thumbs2/ddfbb1c1cbdba8.jpg",
+      "addedAt": 1796951285957
+    },
+    {
+      "id": "3cabbffa3a5534",
+      "name": "Orange Cargo",
+      "description": "White and grey horizontally striped long-sleeve turtleneck top. Bright orange wide-leg cargo pants with a matching jacket tied around the waist, and black and white low-top sneakers complete the look.",
+      "type": "work",
+      "gender": "female",
+      "image": "items2/3cabbffa3a5534.jpg",
+      "thumb": "thumbs2/3cabbffa3a5534.jpg",
+      "addedAt": 1796951267510
+    },
+    {
+      "id": "defb3fbf22c4d9",
+      "name": "Orange Flight Suit",
+      "description": "Orange long-sleeve flight suit with a front zipper and multiple zippered pockets on the chest and legs. It is decorated with various embroidered patches, including a US flag on the sleeve.",
+      "type": "work",
+      "gender": "unisex",
+      "image": "items2/defb3fbf22c4d9.jpg",
+      "thumb": "thumbs2/defb3fbf22c4d9.jpg",
+      "addedAt": 1796951244279
+    },
+    {
+      "id": "7c7a62989ee0dc",
+      "name": "Denim Jumpsuit",
+      "description": "Navy blue long-sleeve denim jumpsuit with a front zipper and chest pocket. It features a distressed, paint-splattered finish throughout.",
+      "type": "work",
+      "gender": "male",
+      "image": "items2/7c7a62989ee0dc.jpg",
+      "thumb": "thumbs2/7c7a62989ee0dc.jpg",
+      "addedAt": 1796951219713
+    },
+    {
+      "id": "0ed17f4938f00e",
+      "name": "Mechanic Jumpsuit",
+      "description": "Grey long-sleeve mechanic jumpsuit with orange contrast stitching, a central orange zipper, and orange stripes on the sleeves. It features chest pockets with \"COROLLA\" and \"KYOTO-SAN\" text.",
+      "type": "work",
+      "gender": "male",
+      "image": "items2/0ed17f4938f00e.jpg",
+      "thumb": "thumbs2/0ed17f4938f00e.jpg",
+      "addedAt": 1796951202491
+    },
+    {
+      "id": "5fceefc9bcfcd8",
+      "name": "Beige Utility",
+      "description": "Beige short-sleeve button-up shirt with chest pockets and shoulder epaulettes, worn with a dark navy elastic belt. Matching beige high-waisted trousers complete the look.",
+      "type": "work",
+      "gender": "unisex",
+      "image": "items2/5fceefc9bcfcd8.jpg",
+      "thumb": "thumbs2/5fceefc9bcfcd8.jpg",
+      "addedAt": 1796951181902
+    },
+    {
+      "id": "e7a4bc7cf52e3d",
+      "name": "Dragon Shirt",
+      "description": "Black short-sleeve button-up shirt with a gold dragon print, worn open over a white tank top. Khaki trousers, a black belt with a silver chain, and black and white high-top sneakers complete the look.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/e7a4bc7cf52e3d.jpg",
+      "thumb": "thumbs2/e7a4bc7cf52e3d.jpg",
+      "addedAt": 1796951144149
+    },
+    {
+      "id": "ae5b6ece2e1ebc",
+      "name": "Tropical Shirt",
+      "description": "Grey short-sleeve button-up shirt with a tropical palm tree print. It is worn open over a black t-shirt and paired with black jeans, a black leather belt, and a silver wallet chain.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/ae5b6ece2e1ebc.jpg",
+      "thumb": "thumbs2/ae5b6ece2e1ebc.jpg",
+      "addedAt": 1796951124538
+    },
+    {
+      "id": "ae5fd4e0ab1d1a",
+      "name": "Sunflower Shirt",
+      "description": "Light blue short-sleeve button-up shirt with a large yellow sunflower print. It is worn open over a brown t-shirt with a small daisy graphic and paired with black trousers.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/ae5fd4e0ab1d1a.jpg",
+      "thumb": "thumbs2/ae5fd4e0ab1d1a.jpg",
+      "addedAt": 1796951106212
+    },
     {
       "id": "c9ce1d7ccd56cb",
       "name": "Teal Floral Shirt",
