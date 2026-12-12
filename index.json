@@ -1,7 +1,587 @@
 {
   "version": 1,
-  "updatedAt": 1796954925173,
+  "updatedAt": 1797110640894,
   "items": [
+    {
+      "id": "c027b41dd366e5",
+      "name": "Navy Striped Swim Set",
+      "description": "Navy blue sleeveless tank top and matching fitted shorts, both featuring white horizontal stripes near the hems.",
+      "type": "vintage",
+      "gender": "male",
+      "image": "items2/c027b41dd366e5.jpg",
+      "thumb": "thumbs2/c027b41dd366e5.jpg",
+      "addedAt": 1797110640893
+    },
+    {
+      "id": "9ebf606b54f1c0",
+      "name": "Navy Snowflake Lingerie Set",
+      "description": "Navy blue lace lingerie set featuring a push-up bra with white feather trim, silver snowflake embroidery, and jeweled bows on the straps and center, paired with matching high-cut panties with feather trim and side bows.",
+      "type": "underwear",
+      "gender": "female",
+      "image": "items2/9ebf606b54f1c0.jpg",
+      "thumb": "thumbs2/9ebf606b54f1c0.jpg",
+      "addedAt": 1797110609978
+    },
+    {
+      "id": "e0dac7d415f08f",
+      "name": "Crystal Feathered Corset Bodysuit",
+      "description": "White corset-style bodysuit with sheer mesh panels, heavy silver crystal and bead embellishments, white satin trim, and fluffy feather accents on the straps and hips.",
+      "type": "underwear",
+      "gender": "female",
+      "image": "items2/e0dac7d415f08f.jpg",
+      "thumb": "thumbs2/e0dac7d415f08f.jpg",
+      "addedAt": 1797110593785
+    },
+    {
+      "id": "abb889b7fdb1eb",
+      "name": "Purple Snowflake Lingerie Set",
+      "description": "Purple satin and lace lingerie set featuring a sheer babydoll top with snowflake embroidery, jeweled bow appliqués, and adjustable straps, paired with matching ruffled shorts.",
+      "type": "underwear",
+      "gender": "female",
+      "image": "items2/abb889b7fdb1eb.jpg",
+      "thumb": "thumbs2/abb889b7fdb1eb.jpg",
+      "addedAt": 1797110569916
+    },
+    {
+      "id": "afcfbf1c6aea6c",
+      "name": "Leather Jacket & Lace Bloomers",
+      "description": "Oversized black leather jacket over a brown top, paired with voluminous white lace-trimmed bloomers, a wide studded belt with a gold buckle, and black harness boots.",
+      "type": "outer",
+      "gender": "female",
+      "image": "items2/afcfbf1c6aea6c.jpg",
+      "thumb": "thumbs2/afcfbf1c6aea6c.jpg",
+      "addedAt": 1797110550340
+    },
+    {
+      "id": "e8fbe49aebbcf7",
+      "name": "Quilted Vest & Midi Skirt Set",
+      "description": "Dark gray quilted vest over a brown long-sleeve shirt, paired with a dark gray textured midi skirt with large patch pockets, dark brown socks, black leather shoes, and a beige canvas tote bag.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/e8fbe49aebbcf7.jpg",
+      "thumb": "thumbs2/e8fbe49aebbcf7.jpg",
+      "addedAt": 1797110530700
+    },
+    {
+      "id": "4abfe1cc8c451a",
+      "name": "Lace Blouse & Ruffled Pinafore",
+      "description": "Black sleeveless dress with a ruffled hem, layered over a white long-sleeve blouse with lace collar and cuffs, paired with patterned black tights and a brown leather shoulder bag.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/4abfe1cc8c451a.jpg",
+      "thumb": "thumbs2/4abfe1cc8c451a.jpg",
+      "addedAt": 1797110511635
+    },
+    {
+      "id": "da1ecfcf5aa6df",
+      "name": "Dark Floral Layered Outfit",
+      "description": "Long black coat with a fur collar, a black turtleneck top, a brown floral midi skirt, black fingerless gloves, a silver pendant necklace, a black scarf, and black shoes.",
+      "type": "outer",
+      "gender": "female",
+      "image": "items2/da1ecfcf5aa6df.jpg",
+      "thumb": "thumbs2/da1ecfcf5aa6df.jpg",
+      "addedAt": 1797110490601
+    },
+    {
+      "id": "b3afabc6feabd4",
+      "name": "Black Lace Corset Dress",
+      "description": "Black sheer lace lingerie dress with thin straps, a ruffled asymmetrical hem, and white corset-style lacing at the front, accessorized with a gold padlock necklace.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/b3afabc6feabd4.jpg",
+      "thumb": "thumbs2/b3afabc6feabd4.jpg",
+      "addedAt": 1797110475169
+    },
+    {
+      "id": "2a07aee4f51910",
+      "name": "Mauve Lace Bodysuit Set",
+      "description": "Sheer mauve lace bodysuit with black trim and corset-style lacing, paired with high-waisted black shorts with a tie belt.",
+      "type": "home",
+      "gender": "female",
+      "image": "items2/2a07aee4f51910.jpg",
+      "thumb": "thumbs2/2a07aee4f51910.jpg",
+      "addedAt": 1797110441484
+    },
+    {
+      "id": "a5638b3bbedf09",
+      "name": "Witcher Leather Gear",
+      "description": "Black wide-brim hat, dark brown leather duster coat with shoulder armor and studded bracers, a buttoned brown vest, crossed leather straps, a multi-pouch belt, dark green trousers, and brown leather boots.",
+      "type": "fantasy",
+      "gender": "male",
+      "image": "items2/a5638b3bbedf09.jpg",
+      "thumb": "thumbs2/a5638b3bbedf09.jpg",
+      "addedAt": 1797110425186
+    },
+    {
+      "id": "e43b6d6273caba",
+      "name": "Striped Layered Streetwear Set",
+      "description": "Navy blue short-sleeve t-shirt with horizontal yellow stripes, layered over a long-sleeve white shirt, paired with black wide-leg cargo pants and white sneakers.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/e43b6d6273caba.jpg",
+      "thumb": "thumbs2/e43b6d6273caba.jpg",
+      "addedAt": 1797110406631
+    },
+    {
+      "id": "4c3c1aab3699a7",
+      "name": "Green Plaid Suit Set",
+      "description": "Green and white plaid blazer with a black belt featuring a gold buckle, paired with matching plaid trousers and a white structured shoulder bag.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/4c3c1aab3699a7.jpg",
+      "thumb": "thumbs2/4c3c1aab3699a7.jpg",
+      "addedAt": 1797110391027
+    },
+    {
+      "id": "9c3aceefbbb13e",
+      "name": "Camel & Pinstripe Winter Suit",
+      "description": "Camel double-breasted overcoat over a matching camel vest and turtleneck, paired with dark brown pinstripe trousers, dark brown leather gloves, and brown leather shoes.",
+      "type": "outer",
+      "gender": "male",
+      "image": "items2/9c3aceefbbb13e.jpg",
+      "thumb": "thumbs2/9c3aceefbbb13e.jpg",
+      "addedAt": 1797110373361
+    },
+    {
+      "id": "621ea227ef8f9d",
+      "name": "Champagne Satin Vest Suit",
+      "description": "Champagne satin suit jacket with dark contrast lapels, a striped gray and white buttoned waistcoat, a white shirt, a gray patterned tie with a tie pin, a dark pocket square, and matching satin trousers.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items2/621ea227ef8f9d.jpg",
+      "thumb": "thumbs2/621ea227ef8f9d.jpg",
+      "addedAt": 1797110355822
+    },
+    {
+      "id": "7fbb35eebeab05",
+      "name": "Gray Satin Three-Piece Suit",
+      "description": "Dark gray satin three-piece suit with a peak-lapel jacket, buttoned waistcoat, white shirt, black and white striped tie, white pocket square, and a silver watch.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items2/7fbb35eebeab05.jpg",
+      "thumb": "thumbs2/7fbb35eebeab05.jpg",
+      "addedAt": 1797110339444
+    },
+    {
+      "id": "baeb180cfe8ae4",
+      "name": "All-White Peak Lapel Tuxedo",
+      "description": "White double-breasted tuxedo jacket with wide peak lapels, a matching white buttoned waistcoat, a white bow tie, and white trousers.",
+      "type": "wedding",
+      "gender": "male",
+      "image": "items2/baeb180cfe8ae4.jpg",
+      "thumb": "thumbs2/baeb180cfe8ae4.jpg",
+      "addedAt": 1797110322174
+    },
+    {
+      "id": "babc2d92ed2cfb",
+      "name": "Cream Shawl Tuxedo",
+      "description": "Cream dinner jacket with a shawl collar and a floral boutonniere, worn over a white pleated tuxedo shirt with black buttons, a black bow tie, and black trousers.",
+      "type": "wedding",
+      "gender": "male",
+      "image": "items2/babc2d92ed2cfb.jpg",
+      "thumb": "thumbs2/babc2d92ed2cfb.jpg",
+      "addedAt": 1797110307575
+    },
+    {
+      "id": "b1dd96a5ff318a",
+      "name": "White & Black Track Set",
+      "description": "White zip-up track jacket with red piping and a small red logo, paired with black wide-leg sweatpants featuring a white logo and chunky white sneakers.",
+      "type": "sport",
+      "gender": "male",
+      "image": "items2/b1dd96a5ff318a.jpg",
+      "thumb": "thumbs2/b1dd96a5ff318a.jpg",
+      "addedAt": 1797110290868
+    },
+    {
+      "id": "928be9addb90e8",
+      "name": "Black Striped Tracksuit",
+      "description": "Black zip-up track jacket with white side stripes and an embroidered script logo, worn over a white t-shirt, paired with matching black wide-leg track pants with white stripes and a logo.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/928be9addb90e8.jpg",
+      "thumb": "thumbs2/928be9addb90e8.jpg",
+      "addedAt": 1797110240175
+    },
+    {
+      "id": "e464cb45b94b34",
+      "name": "Dope Snow Anorak Set",
+      "description": "Black and dark gray color-blocked ski jacket with \"DOPE SNOW\" chest text and sleeve lettering, paired with black cargo snow pants with matching thigh labels, black gloves, a black balaclava, and reflective goggles.",
+      "type": "outer",
+      "gender": "male",
+      "image": "items2/e464cb45b94b34.jpg",
+      "thumb": "thumbs2/e464cb45b94b34.jpg",
+      "addedAt": 1797110217336
+    },
+    {
+      "id": "dbebc31aa6f98c",
+      "name": "Burgundy Ski Shell Set",
+      "description": "Burgundy hooded ski jacket with white drawstrings and a chest pocket, paired with matching cargo ski pants featuring black lower-leg panels, black mittens, a black neck gaiter, a burgundy beanie, and reflective ski goggles.",
+      "type": "outer",
+      "gender": "male",
+      "image": "items2/dbebc31aa6f98c.jpg",
+      "thumb": "thumbs2/dbebc31aa6f98c.jpg",
+      "addedAt": 1797110201850
+    },
+    {
+      "id": "79afb96ddb7eab",
+      "name": "Snow Camo Ski Set",
+      "description": "White and gray camouflage ski jacket with black zippers and a chest pocket, matching cargo ski pants, black gloves, a black balaclava, and a black beanie with large reflective ski goggles.",
+      "type": "outer",
+      "gender": "male",
+      "image": "items2/79afb96ddb7eab.jpg",
+      "thumb": "thumbs2/79afb96ddb7eab.jpg",
+      "addedAt": 1797110184355
+    },
+    {
+      "id": "8ddbb0b33cb8bf",
+      "name": "Neon Pink Vacation Bikini Set",
+      "description": "White cropped t-shirt with pink contrast trim and a vintage \"Vacation\" graphic, paired with a neon pink string bikini featuring a halter-neck top and side-tie bottoms.",
+      "type": "beach",
+      "gender": "female",
+      "image": "items2/8ddbb0b33cb8bf.jpg",
+      "thumb": "thumbs2/8ddbb0b33cb8bf.jpg",
+      "addedAt": 1797110162190
+    },
+    {
+      "id": "3c65ee47f22497",
+      "name": "Camel Overcoat & Turtleneck",
+      "description": "Camel single-breasted overcoat over a black turtleneck, paired with matching camel trousers, a black and silver patterned fringed scarf, black leather gloves, and black leather boots.",
+      "type": "outer",
+      "gender": "male",
+      "image": "items2/3c65ee47f22497.jpg",
+      "thumb": "thumbs2/3c65ee47f22497.jpg",
+      "addedAt": 1797110048741
+    },
+    {
+      "id": "1dcb2c6bfe6ffc",
+      "name": "Pink Ribbed Heart Bikini",
+      "description": "Pink ribbed triangle bikini with string ties and silver heart-shaped ring hardware on the top and sides.",
+      "type": "beach",
+      "gender": "female",
+      "image": "items2/1dcb2c6bfe6ffc.jpg",
+      "thumb": "thumbs2/1dcb2c6bfe6ffc.jpg",
+      "addedAt": 1797109961852
+    },
+    {
+      "id": "761b02bdf4ff4f",
+      "name": "Strawberry Bikini Set",
+      "description": "Light pink bikini featuring a halter-neck top with 3D strawberry-shaped cups with green leaf details and red seed accents, paired with matching side-tie bottoms.",
+      "type": "beach",
+      "gender": "female",
+      "image": "items2/761b02bdf4ff4f.jpg",
+      "thumb": "thumbs2/761b02bdf4ff4f.jpg",
+      "addedAt": 1797109933201
+    },
+    {
+      "id": "9e64aeb5f7adea",
+      "name": "Beige Monogram Rash Guard Set",
+      "description": "Beige long-sleeve high-neck cropped rash guard with a small logo, paired with matching high-cut bikini bottoms featuring a brown monogram pattern along the edges.",
+      "type": "beach",
+      "gender": "female",
+      "image": "items2/9e64aeb5f7adea.jpg",
+      "thumb": "thumbs2/9e64aeb5f7adea.jpg",
+      "addedAt": 1797109910287
+    },
+    {
+      "id": "e6b29dad9d4edb",
+      "name": "Black Palm Rash Guard Set",
+      "description": "Black long-sleeve rash guard with white palm tree sleeves and a matching black swim shorts with white palm tree print.",
+      "type": "beach",
+      "gender": "male",
+      "image": "items2/e6b29dad9d4edb.jpg",
+      "thumb": "thumbs2/e6b29dad9d4edb.jpg",
+      "addedAt": 1797109892641
+    },
+    {
+      "id": "dcdfc0e89e8eb8",
+      "name": "Cream Crochet Halter Set",
+      "description": "Cream crochet halter top with shell embellishments and matching open-weave wide-leg pants, accessorized with a dark pendant necklace and a beaded bracelet.",
+      "type": "beach",
+      "gender": "female",
+      "image": "items2/dcdfc0e89e8eb8.jpg",
+      "thumb": "thumbs2/dcdfc0e89e8eb8.jpg",
+      "addedAt": 1797109876870
+    },
+    {
+      "id": "4c0cb244ffe4af",
+      "name": "Beige Crochet Linen Set",
+      "description": "Beige open-knit short-sleeve button-up shirt paired with white linen trousers, accessorized with a gold pendant necklace, gold bracelet, and silver watch.",
+      "type": "beach",
+      "gender": "male",
+      "image": "items2/4c0cb244ffe4af.jpg",
+      "thumb": "thumbs2/4c0cb244ffe4af.jpg",
+      "addedAt": 1797109789253
+    },
+    {
+      "id": "c9b6f84c604dcc",
+      "name": "White Crochet Beach Set",
+      "description": "White short-sleeve open-weave crochet shirt and matching shorts with a diamond lattice pattern, worn with a thin dark necklace and a black watch.",
+      "type": "beach",
+      "gender": "male",
+      "image": "items2/c9b6f84c604dcc.jpg",
+      "thumb": "thumbs2/c9b6f84c604dcc.jpg",
+      "addedAt": 1797109771131
+    },
+    {
+      "id": "8aaa10f4eeceeb",
+      "name": "Pink Floral Tropical Set",
+      "description": "White short-sleeve button-up shirt with pink hibiscus and green monstera leaf print, worn over a plain white t-shirt, paired with solid pink drawstring shorts.",
+      "type": "beach",
+      "gender": "male",
+      "image": "items2/8aaa10f4eeceeb.jpg",
+      "thumb": "thumbs2/8aaa10f4eeceeb.jpg",
+      "addedAt": 1797109756101
+    },
+    {
+      "id": "b8b2291d6e5208",
+      "name": "Tropical Palm Summer Set",
+      "description": "Light blue short-sleeve button-up shirt with dark blue palm leaf print, worn over a white t-shirt with a long pendant necklace, paired with solid light blue drawstring shorts.",
+      "type": "beach",
+      "gender": "male",
+      "image": "items2/b8b2291d6e5208.jpg",
+      "thumb": "thumbs2/b8b2291d6e5208.jpg",
+      "addedAt": 1797109741489
+    },
+    {
+      "id": "fdbd49cdbf6caa",
+      "name": "Pink Logo Knit Set",
+      "description": "Pink long-sleeve knit sweater dress with repeating white \"Moschino\" lettering, paired with a glossy pink tote bag featuring a medusa emblem and white pointed-toe lace-up stiletto boots.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/fdbd49cdbf6caa.jpg",
+      "thumb": "thumbs2/fdbd49cdbf6caa.jpg",
+      "addedAt": 1797109719990
+    },
+    {
+      "id": "fedbbb8de4e2de",
+      "name": "Burgundy & Gray Winter Ensemble",
+      "description": "Charcoal gray double-breasted wool overcoat over a burgundy turtleneck and dark trousers, accessorized with a striped black and burgundy fringed scarf, burgundy leather gloves, and matching burgundy leather shoes.",
+      "type": "outer",
+      "gender": "male",
+      "image": "items2/fedbbb8de4e2de.jpg",
+      "thumb": "thumbs2/fedbbb8de4e2de.jpg",
+      "addedAt": 1797109701253
+    },
+    {
+      "id": "4e36c21115add2",
+      "name": "Two-Tone Trench Dress",
+      "description": "Black and cream double-breasted coat dress with gold buttons, a wide black belt with a gold buckle, and shoulder epaulettes.",
+      "type": "work",
+      "gender": "female",
+      "image": "items2/4e36c21115add2.jpg",
+      "thumb": "thumbs2/4e36c21115add2.jpg",
+      "addedAt": 1797109461466
+    },
+    {
+      "id": "fd136b9b48aa66",
+      "name": "Combat Tactical Loadout",
+      "description": "Camouflage jacket and trousers with an olive green tactical vest featuring three front pouches, a black buckled belt, a thigh holster, and olive gloves.",
+      "type": "work",
+      "gender": "male",
+      "image": "items2/fd136b9b48aa66.jpg",
+      "thumb": "thumbs2/fd136b9b48aa66.jpg",
+      "addedAt": 1797109341907
+    },
+    {
+      "id": "b48930886f5e1c",
+      "name": "Golden Feather Harness",
+      "description": "Gold macramé halter neckpiece and harness with purple and gold feather accents, a matching gold woven loincloth with beaded tassels, and a brown woven wrist cuff.",
+      "type": "fantasy",
+      "gender": "unisex",
+      "image": "items2/b48930886f5e1c.jpg",
+      "thumb": "thumbs2/b48930886f5e1c.jpg",
+      "addedAt": 1797109322310
+    },
+    {
+      "id": "ffc495d2051eca",
+      "name": "Oceanic Net Fringe Set",
+      "description": "One-shoulder top with bronze spiral trim and dangling turquoise-to-dark feather fringe, paired with a matching bronze-edged turquoise and orange bikini bottom. A long, loose net-like knitted cardigan in mottled gray-green tones with trailing threads and small shell accents at the sleeves.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/ffc495d2051eca.jpg",
+      "thumb": "thumbs2/ffc495d2051eca.jpg",
+      "addedAt": 1797109295465
+    },
+    {
+      "id": "135cd8216d2a5a",
+      "name": "Arctic Shaman Raiment",
+      "description": "Fur-trimmed shoulder mantle over a dark brown wrapped top, paired with a layered skirt of white feather-like scales, brown leather, and hanging fringe. Accessories include a gold sunburst chest medallion, a small skull pouch, fur and bone arm bracers, and fur-topped white shin wraps with bare feet. Wields an orange feather-shaped blade.",
+      "type": "fantasy",
+      "gender": "male",
+      "image": "items2/135cd8216d2a5a.jpg",
+      "thumb": "thumbs2/135cd8216d2a5a.jpg",
+      "addedAt": 1797109272708
+    },
+    {
+      "id": "5353df038aeee0",
+      "name": "Na'vi Costume",
+      "description": "Blue humanoid costume featuring a tan fringed crop top with a beaded necklace. It includes a layered brown fabric skirt with a central patterned panel and long, elaborate fringed shin guards with white fur trim at the top.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/5353df038aeee0.jpg",
+      "thumb": "thumbs2/5353df038aeee0.jpg",
+      "addedAt": 1797109199037
+    },
+    {
+      "id": "3d7ca782cacf0c",
+      "name": "Avatar Warrior",
+      "description": "Blue alien costume featuring a large, elaborate red and purple feathered collar piece. It includes an ornate beaded belt with fringe and tassels, paired with matching beaded leg wraps.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/3d7ca782cacf0c.jpg",
+      "thumb": "thumbs2/3d7ca782cacf0c.jpg",
+      "addedAt": 1797109172496
+    },
+    {
+      "id": "de052aebaeafb8",
+      "name": "Avatar Costume",
+      "description": "Teal blue alien costume featuring a delicate top made of cascading colorful flowers and green vines. It includes a beaded belt with leaf details and a draped teal skirt with a fringed hem.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/de052aebaeafb8.jpg",
+      "thumb": "thumbs2/de052aebaeafb8.jpg",
+      "addedAt": 1797109131066
+    },
+    {
+      "id": "b4db921bd4971f",
+      "name": "Fantasy Warrior",
+      "description": "Teal and silver fantasy costume featuring a beaded harness-style chest piece with a central shell embellishment. It includes matching armbands and a draped teal skirt with an ornate, fringed belt.",
+      "type": "fantasy",
+      "gender": "male",
+      "image": "items2/b4db921bd4971f.jpg",
+      "thumb": "thumbs2/b4db921bd4971f.jpg",
+      "addedAt": 1797109013922
+    },
+    {
+      "id": "abea944bcff637",
+      "name": "Mermaid Top",
+      "description": "Teal and purple mermaid-style bra top covered in iridescent scales and pearl accents. It features ornate silver filigree detailing and flowing, fin-like fabric attachments on the sides.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/abea944bcff637.jpg",
+      "thumb": "thumbs2/abea944bcff637.jpg",
+      "addedAt": 1797108958165
+    },
+    {
+      "id": "92e8bd43ff2e78",
+      "name": "Burgundy Velvet Dress",
+      "description": "Burgundy long-sleeve mini dress with voluminous sleeves and a high neckline. It features a black velvet bodice overlay with silver embroidery, cinched with a wide black belt. Black tights and grey slouchy boots complete the look.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/92e8bd43ff2e78.jpg",
+      "thumb": "thumbs2/92e8bd43ff2e78.jpg",
+      "addedAt": 1797108931744
+    },
+    {
+      "id": "dac4d66658a34c",
+      "name": "Cream Lace Gown",
+      "description": "Cream gown with a high lace neckline, short puff sleeves, and a fitted, corset-style bodice. It features a dramatic satin overskirt with large fabric roses at the hips, revealing a heavily embellished lace underskirt.",
+      "type": "wedding",
+      "gender": "female",
+      "image": "items2/dac4d66658a34c.jpg",
+      "thumb": "thumbs2/dac4d66658a34c.jpg",
+      "addedAt": 1797108910766
+    },
+    {
+      "id": "50f5a4f6dbbedb",
+      "name": "Ivory Lace Gown",
+      "description": "Ivory satin gown with a ruched bodice and a sweetheart neckline. It features sheer lace sleeves with puff shoulders and a full skirt with lace side panels, a pearl button detail, and a lace-trimmed train.",
+      "type": "wedding",
+      "gender": "female",
+      "image": "items2/50f5a4f6dbbedb.jpg",
+      "thumb": "thumbs2/50f5a4f6dbbedb.jpg",
+      "addedAt": 1797108890738
+    },
+    {
+      "id": "dcf6d7a64aabc7",
+      "name": "Victorian Lace Gown",
+      "description": "White Victorian-style gown with a high lace neckline and long, sheer lace sleeves featuring puff shoulders. The bodice is heavily embellished with lace, and the skirt has a sheer overlay with a wide lace hem.",
+      "type": "wedding",
+      "gender": "female",
+      "image": "items2/dcf6d7a64aabc7.jpg",
+      "thumb": "thumbs2/dcf6d7a64aabc7.jpg",
+      "addedAt": 1797108864454
+    },
+    {
+      "id": "fe0bdee168bb08",
+      "name": "Grey Overcoat",
+      "description": "Grey tailored overcoat with a notch collar, worn over a grey zip-up hoodie and a grey turtleneck sweater. Dark grey pinstripe trousers and white sneakers complete the look.",
+      "type": "outer",
+      "gender": "male",
+      "image": "items2/fe0bdee168bb08.jpg",
+      "thumb": "thumbs2/fe0bdee168bb08.jpg",
+      "addedAt": 1797108842454
+    },
+    {
+      "id": "bcb5eb2256bf8b",
+      "name": "Lilac Sequin Gown",
+      "description": "Lilac iridescent sequin floor-length gown with a high neckline and a cascading ruffled side detail. Silver crystal earrings, a silver clutch, and lilac strappy heels complete the look.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/bcb5eb2256bf8b.jpg",
+      "thumb": "thumbs2/bcb5eb2256bf8b.jpg",
+      "addedAt": 1797108818802
+    },
+    {
+      "id": "f95effabcfbdfb",
+      "name": "Silver Shimmer Dress",
+      "description": "Silver metallic sleeveless mini dress with a ruched texture and subtle iridescent shimmer. A light pink metallic handbag with a chain strap, pink pointed-toe heels, and floral statement earrings complete the look.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/f95effabcfbdfb.jpg",
+      "thumb": "thumbs2/f95effabcfbdfb.jpg",
+      "addedAt": 1797108800329
+    },
+    {
+      "id": "ce10fe75e0fba4",
+      "name": "Blue Fuzzy Set",
+      "description": "Light blue fuzzy crop top and matching oversized fuzzy jacket with voluminous sleeves. Black denim shorts with lace-up sides, frayed lace trim, and tall black lace-up boots complete the look.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/ce10fe75e0fba4.jpg",
+      "thumb": "thumbs2/ce10fe75e0fba4.jpg",
+      "addedAt": 1797108780593
+    },
+    {
+      "id": "aab76ffbd7c792",
+      "name": "Mint & Black Lace Set",
+      "description": "Mint green lingerie set featuring a bra with white lace cups, black trim, and patterned black straps. It is paired with matching ruffled panties with white lace, black trim, and small black bows.",
+      "type": "underwear",
+      "gender": "female",
+      "image": "items2/aab76ffbd7c792.jpg",
+      "thumb": "thumbs2/aab76ffbd7c792.jpg",
+      "addedAt": 1797108697953
+    },
+    {
+      "id": "eedf4abdfec56c",
+      "name": "Olive & Denim",
+      "description": "Olive green zip-up jacket with a high collar, worn over a white button-up shirt. Light wash blue jeans, white sneakers, and a dark brown leather backpack complete the look.",
+      "type": "outer",
+      "gender": "male",
+      "image": "items2/eedf4abdfec56c.jpg",
+      "thumb": "thumbs2/eedf4abdfec56c.jpg",
+      "addedAt": 1797108606586
+    },
+    {
+      "id": "96b9dbdeb478fe",
+      "name": "Tan & Denim",
+      "description": "Tan zip-up jacket with a high collar and a small logo patch on the sleeve, worn over a navy blue polo shirt. Light wash blue jeans, dark brown sneakers with white soles, and a large dark brown leather duffle bag complete the look.",
+      "type": "outer",
+      "gender": "male",
+      "image": "items2/96b9dbdeb478fe.jpg",
+      "thumb": "thumbs2/96b9dbdeb478fe.jpg",
+      "addedAt": 1797108586597
+    },
+    {
+      "id": "ddc99f4f80d7e7",
+      "name": "Leather & Tie",
+      "description": "Brown leather jacket with a thick faux fur collar, worn over a black button-up shirt with a dark striped tie. Dark grey tailored trousers and black pointed-toe shoes complete the look.",
+      "type": "outer",
+      "gender": "male",
+      "image": "items2/ddc99f4f80d7e7.jpg",
+      "thumb": "thumbs2/ddc99f4f80d7e7.jpg",
+      "addedAt": 1797108563090
+    },
     {
       "id": "73ab01ac66cf4c",
       "name": "Black & White Classic",
@@ -11327,7 +11907,7 @@
       "name": "Silver Satin Pajama",
       "description": "A silver satin long-sleeved pajama-style top with an open front and waist tie is worn over a white lace bralette. Matching wide-leg satin trousers with side piping and white pointed-toe shoes complete the look.",
       "type": "formal",
-      "gender": "male",
+      "gender": "female",
       "image": "items/6ae060f7225770.webp",
       "thumb": "thumbs/6ae060f7225770.webp",
       "addedAt": 1793089783242
