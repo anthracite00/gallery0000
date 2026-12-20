@@ -1,7 +1,417 @@
 {
   "version": 1,
-  "updatedAt": 1797295629390,
+  "updatedAt": 1797762192486,
   "items": [
+    {
+      "id": "dfd7248cef69f2",
+      "name": "Floral Fairy Costume",
+      "description": "Pink, red, and green floral two-piece costume featuring a bra top adorned with fabric flowers, leaves, and a butterfly appliqué. It includes a matching floral belt with green leaf points hanging down.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/dfd7248cef69f2.jpg",
+      "thumb": "thumbs2/dfd7248cef69f2.jpg",
+      "addedAt": 1797762192486
+    },
+    {
+      "id": "2254f69767b61a",
+      "name": "Enchanted Floral Costume",
+      "description": "Purple, blue, and green floral carnival costume featuring a sheer base covered in large fabric flowers and iridescent leaves. It has a V-neckline accented with sequins, an asymmetrical floral waistpiece, and a skirt made of layered sheer and metallic shredded strips.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/2254f69767b61a.jpg",
+      "thumb": "thumbs2/2254f69767b61a.jpg",
+      "addedAt": 1797762171049
+    },
+    {
+      "id": "2ee07e0a1b60cc",
+      "name": "Purple Crystal Latin Dress",
+      "description": "Purple heavily sequined dance bodysuit with thin straps and a V-neckline. It features a large, multi-colored crystal leaf appliqué cascading down the front and long beaded fringe along the hem.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/2ee07e0a1b60cc.jpg",
+      "thumb": "thumbs2/2ee07e0a1b60cc.jpg",
+      "addedAt": 1797762149896
+    },
+    {
+      "id": "5b46c648fbac9d",
+      "name": "Red Rose Latin Dress",
+      "description": "Red Latin dance dress featuring a heavily beaded and sequined bodice adorned with large 3D red roses. It includes long red beaded arm cuffs, a sparkly choker, and a flared satin skirt with fringe details.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/5b46c648fbac9d.jpg",
+      "thumb": "thumbs2/5b46c648fbac9d.jpg",
+      "addedAt": 1797762130225
+    },
+    {
+      "id": "8bcbbea9ea98ad",
+      "name": "Green Latin Dance Dress",
+      "description": "Light green Latin dance dress with thin straps and a V-neckline. It features a heavily rhinestoned bodice, a fitted skirt with a high slit, and asymmetrical ruffled layers.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/8bcbbea9ea98ad.jpg",
+      "thumb": "thumbs2/8bcbbea9ea98ad.jpg",
+      "addedAt": 1797762110116
+    },
+    {
+      "id": "01eaeabdfdfe1d",
+      "name": "Strawberry Apron Dress",
+      "description": "Burgundy long-sleeve dress with a small white pattern, worn under a cream polka dot pinafore apron. The apron features a strawberry graphic on the bib, ruffled trim, and a ruffled hem, paired with black loafers.",
+      "type": "home",
+      "gender": "female",
+      "image": "items2/01eaeabdfdfe1d.jpg",
+      "thumb": "thumbs2/01eaeabdfdfe1d.jpg",
+      "addedAt": 1797762086675
+    },
+    {
+      "id": "bedc0ddb35dd54",
+      "name": "Folk Tunic",
+      "description": "White long-sleeve tunic with red and black geometric embroidery at the high collar, chest, and cuffs. It is cinched with a wide, woven red, yellow, and black patterned sash with tasseled ends, paired with grey cargo pants.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items2/bedc0ddb35dd54.jpg",
+      "thumb": "thumbs2/bedc0ddb35dd54.jpg",
+      "addedAt": 1797762065894
+    },
+    {
+      "id": "afedb4aaa7fb16",
+      "name": "Silver Belly Dance Costume",
+      "description": "Silver belly dance costume featuring a heavily rhinestone-embellished bra top with dangling beaded fringe. It includes a matching sheer, beaded asymmetrical skirt with cutout straps and chain drapes, accented with a layered silver necklace.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/afedb4aaa7fb16.jpg",
+      "thumb": "thumbs2/afedb4aaa7fb16.jpg",
+      "addedAt": 1797762044237
+    },
+    {
+      "id": "f970f89c5547d8",
+      "name": "Folk Blouse & Skirt",
+      "description": "Cream traditional blouse with voluminous sleeves and heavy red and black floral embroidery. It is paired with a long green patterned skirt, cinched with a red woven belt with tassels, and accessorized with layered beaded necklaces.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items2/f970f89c5547d8.jpg",
+      "thumb": "thumbs2/f970f89c5547d8.jpg",
+      "addedAt": 1797762023449
+    },
+    {
+      "id": "85231e5571d61b",
+      "name": "Red Floral Folk Dress",
+      "description": "Red floral print maxi dress with a gathered, square neckline and thin shoulder straps. It is worn over a white blouse with voluminous, sheer puff sleeves and lace cuffs, featuring black horizontal bands and tassel details on the skirt.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items2/85231e5571d61b.jpg",
+      "thumb": "thumbs2/85231e5571d61b.jpg",
+      "addedAt": 1797762006384
+    },
+    {
+      "id": "c4dec2aff90ed0",
+      "name": "Folk Pinafore Dress",
+      "description": "Red and white traditional folk dress featuring a white long-sleeve embroidered blouse worn under a red and white checkered pinafore. It is accessorized with a wide orange woven belt with long tasseled ends and layered beaded necklaces.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items2/c4dec2aff90ed0.jpg",
+      "thumb": "thumbs2/c4dec2aff90ed0.jpg",
+      "addedAt": 1797761986726
+    },
+    {
+      "id": "e891f374ee82ad",
+      "name": "Cream Satin Gown",
+      "description": "Cream satin floor-length gown with a draped cowl neckline and cap sleeves. The fitted bodice flows into a column skirt with subtle floral jacquard patterns, paired with a layered pearl and gold necklace.",
+      "type": "wedding",
+      "gender": "female",
+      "image": "items2/e891f374ee82ad.jpg",
+      "thumb": "thumbs2/e891f374ee82ad.jpg",
+      "addedAt": 1797761966030
+    },
+    {
+      "id": "692e770ed6bad6",
+      "name": "Teal Fantasy Gown",
+      "description": "Teal blue fantasy ball gown with a heavily beaded bodice featuring a silver shell motif. It has dramatic puffed sleeves that taper into fitted cuffs with dangling silver icicle-like ornaments, and a full, shimmering tulle skirt.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/692e770ed6bad6.jpg",
+      "thumb": "thumbs2/692e770ed6bad6.jpg",
+      "addedAt": 1797761946680
+    },
+    {
+      "id": "13aede5b930e73",
+      "name": "Gold Draped Gown",
+      "description": "Gold metallic satin two-piece gown featuring a draped high-neck crop top and a matching low-rise, form-fitting mermaid skirt with cascading side drapes and a sweeping train.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/13aede5b930e73.jpg",
+      "thumb": "thumbs2/13aede5b930e73.jpg",
+      "addedAt": 1797761924369
+    },
+    {
+      "id": "ba21a8aabecee2",
+      "name": "Silver Sun Gown",
+      "description": "Silver-grey satin gown with a draped neckline and wide, flowing sleeves. The bodice features a large, textured silver sunburst emblem, and the skirt is elegantly pleated.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/ba21a8aabecee2.jpg",
+      "thumb": "thumbs2/ba21a8aabecee2.jpg",
+      "addedAt": 1797761873639
+    },
+    {
+      "id": "ac9e9b07c56ac7",
+      "name": "Black Satin Halter Gown",
+      "description": "Black satin floor-length gown with a halter neckline and a long, draped scarf detail. It features ruched detailing through the bodice and skirt, paired with long black sheer gloves and a white faux fur stole draped over one shoulder.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/ac9e9b07c56ac7.jpg",
+      "thumb": "thumbs2/ac9e9b07c56ac7.jpg",
+      "addedAt": 1797761855047
+    },
+    {
+      "id": "00ed2fc52b995b",
+      "name": "Silver & Black Gown",
+      "description": "Silver satin floor-length gown with a strapless sweetheart neckline and a full, gathered skirt. It features an ornate, high-neck black and silver lace appliqué across the chest and collar, paired with long black sheer gloves.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/00ed2fc52b995b.jpg",
+      "thumb": "thumbs2/00ed2fc52b995b.jpg",
+      "addedAt": 1797761833412
+    },
+    {
+      "id": "db84dabef5ca6b",
+      "name": "Red Velvet Heart Gown",
+      "description": "Deep red velvet gown with a V-neckline and dramatic puff sleeves. The bodice features two large heart cutouts and delicate white floral embroidery, while the fitted skirt flares into a tiered, ruffled white and red lace hem.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/db84dabef5ca6b.jpg",
+      "thumb": "thumbs2/db84dabef5ca6b.jpg",
+      "addedAt": 1797761814272
+    },
+    {
+      "id": "03ce6e86c5ecee",
+      "name": "Black Suit",
+      "description": "Black tailored blazer with a matching fitted pencil skirt, worn over a white collared shirt and a black tie. Sheer black tights and black patent leather pointed-toe heels complete the look.",
+      "type": "work",
+      "gender": "female",
+      "image": "items2/03ce6e86c5ecee.jpg",
+      "thumb": "thumbs2/03ce6e86c5ecee.jpg",
+      "addedAt": 1797761793329
+    },
+    {
+      "id": "bdaadaa3b6c3ab",
+      "name": "Plaid & Denim",
+      "description": "Dark plaid long-sleeve flannel shirt with chest pockets. Dark wash jeans, brown leather lace-up boots, and a tan ribbed beanie complete the look.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/bdaadaa3b6c3ab.jpg",
+      "thumb": "thumbs2/bdaadaa3b6c3ab.jpg",
+      "addedAt": 1797761772625
+    },
+    {
+      "id": "ac7974f4f78be4",
+      "name": "Blush Midi Dress",
+      "description": "Blush pink sleeveless midi dress with a high scoop neckline and a thin belt at the waist. The dress features a fitted bodice and a full, A-line skirt, paired with clear or pale pink heeled sandals.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/ac7974f4f78be4.jpg",
+      "thumb": "thumbs2/ac7974f4f78be4.jpg",
+      "addedAt": 1797761752517
+    },
+    {
+      "id": "fa981c8b1ba1fb",
+      "name": "Blue Gingham Set",
+      "description": "Light blue and cream gingham two-piece set featuring a sleeveless cropped top with a high neckline and a matching fitted mini skirt.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/fa981c8b1ba1fb.jpg",
+      "thumb": "thumbs2/fa981c8b1ba1fb.jpg",
+      "addedAt": 1797761726510
+    },
+    {
+      "id": "cba5f49bc5d442",
+      "name": "Red Knit Dress",
+      "description": "Deep red fitted knit midi dress with cap sleeves and a high boat neckline. It features a draped, cinched waist and a tapered skirt.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/cba5f49bc5d442.jpg",
+      "thumb": "thumbs2/cba5f49bc5d442.jpg",
+      "addedAt": 1797761707521
+    },
+    {
+      "id": "f8ef6c8b8da106",
+      "name": "Cream Fur & Jeans",
+      "description": "Cream fluffy faux fur jacket. Dark grey straight-leg jeans, cream slip-on shoes, and a black structured handbag complete the look.",
+      "type": "outer",
+      "gender": "female",
+      "image": "items2/f8ef6c8b8da106.jpg",
+      "thumb": "thumbs2/f8ef6c8b8da106.jpg",
+      "addedAt": 1797761688860
+    },
+    {
+      "id": "fb3d5be0da0ae6",
+      "name": "Brown Fur & Denim",
+      "description": "Brown fluffy faux fur cropped jacket with a large collar. It is paired with dark wash loose-fit jeans, black pointed-toe heels, black leather gloves, and a black shoulder bag.",
+      "type": "outer",
+      "gender": "female",
+      "image": "items2/fb3d5be0da0ae6.jpg",
+      "thumb": "thumbs2/fb3d5be0da0ae6.jpg",
+      "addedAt": 1797761670704
+    },
+    {
+      "id": "54c76ed9ad1fdf",
+      "name": "Fluffy Pink Jacket",
+      "description": "luffy pale pink long-haired faux fur jacket. Light wash loose-fit blue jeans and tan suede sneakers with black stripes complete the look.",
+      "type": "casual",
+      "gender": "unisex",
+      "image": "items2/54c76ed9ad1fdf.jpg",
+      "thumb": "thumbs2/54c76ed9ad1fdf.jpg",
+      "addedAt": 1797761645793
+    },
+    {
+      "id": "57ab1a2a1c7ec6",
+      "name": "Pink Floral Knit",
+      "description": "Pink oversized V-neck knit sweater layered over a cream and pink floral print mini dress. A matching floral scarf is tied at the neck, and a dark brown handbag completes the look.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/57ab1a2a1c7ec6.jpg",
+      "thumb": "thumbs2/57ab1a2a1c7ec6.jpg",
+      "addedAt": 1797761625447
+    },
+    {
+      "id": "5dad3de0c36815",
+      "name": "Red Boat-Neck Dress",
+      "description": "Deep red sleeveless fitted midi dress with a high boat neckline. A black chain-strap handbag and delicate jewelry complete the look.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/5dad3de0c36815.jpg",
+      "thumb": "thumbs2/5dad3de0c36815.jpg",
+      "addedAt": 1797761605998
+    },
+    {
+      "id": "4fcc4cf1e85b4d",
+      "name": "Blue & Grey Sweats",
+      "description": "Slate blue oversized crewneck sweatshirt with white piping along the sleeves. It is paired with light grey baggy sweatpants, white crew socks, and navy blue, white, and black high-top sneakers.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/4fcc4cf1e85b4d.jpg",
+      "thumb": "thumbs2/4fcc4cf1e85b4d.jpg",
+      "addedAt": 1797761532935
+    },
+    {
+      "id": "6632d19be78ffb",
+      "name": "Black Satin & Pencil Skirt",
+      "description": "Black long-sleeve satin button-up shirt tucked into a black high-waisted fitted midi skirt. A brown folder is held in hand.",
+      "type": "work",
+      "gender": "female",
+      "image": "items2/6632d19be78ffb.jpg",
+      "thumb": "thumbs2/6632d19be78ffb.jpg",
+      "addedAt": 1797761508595
+    },
+    {
+      "id": "5ebfb188acdbcd",
+      "name": "Grey Sweatsuit",
+      "description": "Heather grey oversized crewneck sweatshirt paired with matching grey cuffed sweatpants. White socks and black, white, and red high-top sneakers complete the look.",
+      "type": "sport",
+      "gender": "male",
+      "image": "items2/5ebfb188acdbcd.jpg",
+      "thumb": "thumbs2/5ebfb188acdbcd.jpg",
+      "addedAt": 1797761486956
+    },
+    {
+      "id": "ddefb57cfec53c",
+      "name": "Olive Green Set",
+      "description": "Olive green oversized short-sleeve t-shirt paired with matching olive green shorts.",
+      "type": "home",
+      "gender": "male",
+      "image": "items2/ddefb57cfec53c.jpg",
+      "thumb": "thumbs2/ddefb57cfec53c.jpg",
+      "addedAt": 1797761467737
+    },
+    {
+      "id": "5c0ef8fc9aefad",
+      "name": "Pink Knit Y2K",
+      "description": "Pink ribbed knit zip-up hoodie with appliqué lettering and raw frayed cuffs, worn over a white t-shirt. Dark wash baggy jeans, a white studded belt with a silver chain, a pearl necklace, and white sneakers complete the look.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/5c0ef8fc9aefad.jpg",
+      "thumb": "thumbs2/5c0ef8fc9aefad.jpg",
+      "addedAt": 1797761447573
+    },
+    {
+      "id": "faf63cd0b3ead4",
+      "name": "Taupe Waffle Set",
+      "description": "Taupe waffle-knit oversized zip-up hoodie with front pockets, worn over a black top. Matching taupe waffle-knit wide-leg pants with large patch pockets and tan and cream slip-on shoes complete the look.",
+      "type": "home",
+      "gender": "male",
+      "image": "items2/faf63cd0b3ead4.jpg",
+      "thumb": "thumbs2/faf63cd0b3ead4.jpg",
+      "addedAt": 1797761424961
+    },
+    {
+      "id": "dc6cac514e7cd7",
+      "name": "Sage Knit & Sweatpants",
+      "description": "Sage green textured knit crewneck sweater, layered over a white t-shirt. Light grey wide-leg sweatpants and beige slip-on shoes complete the look.",
+      "type": "home",
+      "gender": "male",
+      "image": "items2/dc6cac514e7cd7.jpg",
+      "thumb": "thumbs2/dc6cac514e7cd7.jpg",
+      "addedAt": 1797761391675
+    },
+    {
+      "id": "9570fd3fa4a3be",
+      "name": "Taupe Ribbed Set",
+      "description": "Taupe grey vertically ribbed oversized short-sleeve t-shirt paired with matching drawstring shorts.",
+      "type": "home",
+      "gender": "male",
+      "image": "items2/9570fd3fa4a3be.jpg",
+      "thumb": "thumbs2/9570fd3fa4a3be.jpg",
+      "addedAt": 1797761369597
+    },
+    {
+      "id": "a137694e5a51bf",
+      "name": "Charcoal Lounge Set",
+      "description": "Charcoal grey oversized short-sleeve t-shirt paired with matching loose drawstring shorts. A silver pendant necklace and a dark watch complete the look.",
+      "type": "home",
+      "gender": "male",
+      "image": "items2/a137694e5a51bf.jpg",
+      "thumb": "thumbs2/a137694e5a51bf.jpg",
+      "addedAt": 1797761342961
+    },
+    {
+      "id": "beaa8eb9d30cd9",
+      "name": "Black Kimono Set",
+      "description": "Black short-sleeve kimono-style cardigan with a grey patterned panel on one side and vertical white Japanese text. It is paired with matching black shorts featuring the same vertical text.",
+      "type": "home",
+      "gender": "male",
+      "image": "items2/beaa8eb9d30cd9.jpg",
+      "thumb": "thumbs2/beaa8eb9d30cd9.jpg",
+      "addedAt": 1797761322014
+    },
+    {
+      "id": "fcc8a1b4b421dd",
+      "name": "Blue Lace Lingerie Set",
+      "description": "Blue and white floral lace lingerie set featuring a bralette and high-waisted garter belt with attached straps. It includes matching lace panties and dark blue bows.",
+      "type": "underwear",
+      "gender": "female",
+      "image": "items2/fcc8a1b4b421dd.jpg",
+      "thumb": "thumbs2/fcc8a1b4b421dd.jpg",
+      "addedAt": 1797761298607
+    },
+    {
+      "id": "7cdc22f6e66bc0",
+      "name": "Blue Floral High-Low Gown",
+      "description": "Light blue high-low gown with a fitted, heavily embellished bodice featuring feather-like shoulder details. It has long sheer sleeves and a voluminous, cascading ruffled skirt adorned with white floral appliqués.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/7cdc22f6e66bc0.jpg",
+      "thumb": "thumbs2/7cdc22f6e66bc0.jpg",
+      "addedAt": 1797761277368
+    },
+    {
+      "id": "e5ddcaacec39cb",
+      "name": "Dark Academia",
+      "description": "Black long-sleeve sweater with a grey ribbed buttoned collar, paired with a grey pleated mini skirt. Grey over-the-knee socks with ruffled tops, black Mary Jane shoes, a green striped tie, and a gold bow necklace complete the look.",
+      "type": "work",
+      "gender": "female",
+      "image": "items2/e5ddcaacec39cb.jpg",
+      "thumb": "thumbs2/e5ddcaacec39cb.jpg",
+      "addedAt": 1797761255124
+    },
     {
       "id": "3d8de5c6b5e3e8",
       "name": "Light Blue Suit",
