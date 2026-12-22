@@ -1,7 +1,477 @@
 {
   "version": 1,
-  "updatedAt": 1797762192486,
+  "updatedAt": 1797908735881,
   "items": [
+    {
+      "id": "4b4d787acdef06",
+      "name": "Taupe Lace-Up Set",
+      "description": "Taupe beige strapless corset top with prominent side lace-up detailing and long hanging cords. It is paired with matching fitted pants featuring lace-up sides along the legs.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/4b4d787acdef06.jpg",
+      "thumb": "thumbs2/4b4d787acdef06.jpg",
+      "addedAt": 1797908735881
+    },
+    {
+      "id": "d3a61a114af9ff",
+      "name": "Sun Knight Costume",
+      "description": "Cream long cape with a sun emblem and gold trim, worn over silver and gold torso armor with a wide brown leather belt. It is paired with dark grey trousers, matching bracers, and a gold sunburst brooch.",
+      "type": "historical",
+      "gender": "male",
+      "image": "items2/d3a61a114af9ff.jpg",
+      "thumb": "thumbs2/d3a61a114af9ff.jpg",
+      "addedAt": 1797908711300
+    },
+    {
+      "id": "9c81eeb5d913bc",
+      "name": "White Cotton Set",
+      "description": "White cotton two-piece set featuring a cropped, gathered camisole top with lace trim, pintuck detailing, and front ties. It is paired with matching high-waisted bloomer shorts with a ruffled waist and lace-trimmed hem.",
+      "type": "underwear",
+      "gender": "female",
+      "image": "items2/9c81eeb5d913bc.jpg",
+      "thumb": "thumbs2/9c81eeb5d913bc.jpg",
+      "addedAt": 1797908684052
+    },
+    {
+      "id": "1b8a31dbbfa6e7",
+      "name": "Leopard Set",
+      "description": "Leopard print short-sleeve button-up shirt, worn open at the collar. It is paired with matching leopard print shorts.",
+      "type": "beach",
+      "gender": "male",
+      "image": "items2/1b8a31dbbfa6e7.jpg",
+      "thumb": "thumbs2/1b8a31dbbfa6e7.jpg",
+      "addedAt": 1797908661412
+    },
+    {
+      "id": "1de13efe115f49",
+      "name": "Palm Leaf Set",
+      "description": "Black short-sleeve button-up shirt with green and pink palm leaf print. It is paired with matching black patterned shorts.",
+      "type": "beach",
+      "gender": "male",
+      "image": "items2/1de13efe115f49.jpg",
+      "thumb": "thumbs2/1de13efe115f49.jpg",
+      "addedAt": 1797908640231
+    },
+    {
+      "id": "a18fdaffa5acf8",
+      "name": "Turquoise Floral Set",
+      "description": "Turquoise satin long-sleeve button-up shirt with a white and green floral branch print. It is worn open at the collar with layered pearl and gold necklaces, paired with matching patterned shorts.",
+      "type": "beach",
+      "gender": "male",
+      "image": "items2/a18fdaffa5acf8.jpg",
+      "thumb": "thumbs2/a18fdaffa5acf8.jpg",
+      "addedAt": 1797908616124
+    },
+    {
+      "id": "add45cd67f07a2",
+      "name": "Jungle Silk Set",
+      "description": "Teal satin long-sleeve button-up shirt featuring an ornate jungle print with a tiger, birds, and vibrant flowers. It is worn open at the chest with layered pearl necklaces and paired with matching patterned shorts.",
+      "type": "beach",
+      "gender": "male",
+      "image": "items2/add45cd67f07a2.jpg",
+      "thumb": "thumbs2/add45cd67f07a2.jpg",
+      "addedAt": 1797908595552
+    },
+    {
+      "id": "e8aa3cfc97af82",
+      "name": "Cream Paisley Set",
+      "description": "Cream satin long-sleeve button-up shirt with ornate blue, gold, and brown paisley and medallion patterns. It is worn open at the chest with layered pearl and gold necklaces, paired with matching patterned shorts.",
+      "type": "beach",
+      "gender": "male",
+      "image": "items2/e8aa3cfc97af82.jpg",
+      "thumb": "thumbs2/e8aa3cfc97af82.jpg",
+      "addedAt": 1797908572068
+    },
+    {
+      "id": "9b0afb8dfde91d",
+      "name": "Teal Rose Gown",
+      "description": "Teal satin and chiffon ball gown with an off-the-shoulder ruffled neckline and a fitted corset bodice. The voluminous, draped skirt features cascading red rose appliqués and green vine details along the train.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/9b0afb8dfde91d.jpg",
+      "thumb": "thumbs2/9b0afb8dfde91d.jpg",
+      "addedAt": 1797908539564
+    },
+    {
+      "id": "c4ba6348ec19a7",
+      "name": "Champagne Fur Collar Gown",
+      "description": "Champagne and silver floral brocade gown with a fitted, flared peplum bodice and long sleeves. It features a large white faux fur collar and matching fur cuffs, paired with a full matching skirt.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/c4ba6348ec19a7.jpg",
+      "thumb": "thumbs2/c4ba6348ec19a7.jpg",
+      "addedAt": 1797908512480
+    },
+    {
+      "id": "fe8fe4fc84bbad",
+      "name": "Cream Fur Collar Coat",
+      "description": "Cream floor-length coat or gown with long sleeves and a fitted waist. It features a large white fur collar and button details along the bodice, with a full, flowing skirt.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/fe8fe4fc84bbad.jpg",
+      "thumb": "thumbs2/fe8fe4fc84bbad.jpg",
+      "addedAt": 1797908463960
+    },
+    {
+      "id": "ef1c8cf7fe5fb7",
+      "name": "Red Paisley Shirt",
+      "description": "Red long-sleeve shirt with an intricate floral and paisley pattern, worn open at the collar. It is paired with medium wash blue jeans, a brown leather belt with a gold buckle, a matching red patterned bandana, and layered gold necklaces.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/ef1c8cf7fe5fb7.jpg",
+      "thumb": "thumbs2/ef1c8cf7fe5fb7.jpg",
+      "addedAt": 1797908432146
+    },
+    {
+      "id": "5d4f2b67cc9467",
+      "name": "Bohemian Embroidered Set",
+      "description": "Bohemian ensemble featuring a heavily embroidered red, orange, and black open-front jacket with wide sleeves and tassel trim. It is worn over a patterned bustier top and a cream maxi skirt with large black tie-dye or floral blotches, accessorized with layered silver necklaces, stacked bracelets, and brown lace-up boots.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/5d4f2b67cc9467.jpg",
+      "thumb": "thumbs2/5d4f2b67cc9467.jpg",
+      "addedAt": 1797907967478
+    },
+    {
+      "id": "cbbcdb80bcaf6b",
+      "name": "Boho Brown",
+      "description": "Rust-brown patterned long-sleeve cropped top with lace trim along the hem. It is paired with a cream pleated maxi skirt, a wide brown leather belt with a large buckle, and layered silver necklaces.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/cbbcdb80bcaf6b.jpg",
+      "thumb": "thumbs2/cbbcdb80bcaf6b.jpg",
+      "addedAt": 1797907941175
+    },
+    {
+      "id": "d9b8d28b8e57ce",
+      "name": "Boho Sun Top",
+      "description": "Yellow crinkled crop top with wide, flowing bell sleeves, decorated with red-brown sun and geometric patterns. It is paired with burgundy wide-leg pants, a wide black leather belt with a large silver buckle, and a black leather pouch with feather fringe.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/d9b8d28b8e57ce.jpg",
+      "thumb": "thumbs2/d9b8d28b8e57ce.jpg",
+      "addedAt": 1797907920388
+    },
+    {
+      "id": "cd6d5ebf56c3e9",
+      "name": "Lime Green Set",
+      "description": "Lime green two-piece set featuring a strapless bandeau crop top with a large front tie detail. It is paired with a matching low-rise mini skirt, both adorned with delicate floral vine embroidery along the hems.",
+      "type": "beach",
+      "gender": "female",
+      "image": "items2/cd6d5ebf56c3e9.jpg",
+      "thumb": "thumbs2/cd6d5ebf56c3e9.jpg",
+      "addedAt": 1797907876799
+    },
+    {
+      "id": "ab5feceebce4a5",
+      "name": "Dark Green Suit",
+      "description": "Dark green suit jacket with silver buttons, worn over a black button-up shirt. Matching dark green wide-leg trousers and black leather shoes complete the look.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items2/ab5feceebce4a5.jpg",
+      "thumb": "thumbs2/ab5feceebce4a5.jpg",
+      "addedAt": 1797907853389
+    },
+    {
+      "id": "a356ca1dafc3aa",
+      "name": "Brown & Denim",
+      "description": "Dark brown button-up jacket worn over a dark plaid button-up shirt and a dark t-shirt. Light wash loose-fit blue jeans and tan leather shoes complete the look.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/a356ca1dafc3aa.jpg",
+      "thumb": "thumbs2/a356ca1dafc3aa.jpg",
+      "addedAt": 1797907829551
+    },
+    {
+      "id": "7ef32dc9d3daca",
+      "name": "Mermaid Anchor Costume",
+      "description": "Light blue and white corset-style mermaid dress with a sweetheart neckline. The bodice and layered, ruffled tulle skirt are heavily adorned with seashells, starfish, and a large gold anchor, paired with layered gold chain necklaces.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/7ef32dc9d3daca.jpg",
+      "thumb": "thumbs2/7ef32dc9d3daca.jpg",
+      "addedAt": 1797907807454
+    },
+    {
+      "id": "473cbef72ebc36",
+      "name": "Cream & Brown Suit",
+      "description": "Cream double-breasted suit with a tailored jacket and matching trousers. It is worn over a brown collared shirt, accessorized with layered gold chains and gold rings.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items2/473cbef72ebc36.jpg",
+      "thumb": "thumbs2/473cbef72ebc36.jpg",
+      "addedAt": 1797907783478
+    },
+    {
+      "id": "4f1bca5facafce",
+      "name": "Purple Velvet Suit",
+      "description": "Deep purple and blue iridescent velvet suit featuring a belted, tailored blazer and matching wide-leg trousers.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/4f1bca5facafce.jpg",
+      "thumb": "thumbs2/4f1bca5facafce.jpg",
+      "addedAt": 1797907758169
+    },
+    {
+      "id": "1ad8eab384be91",
+      "name": "Blue Satin Shirt",
+      "description": "Light blue satin long-sleeve button-up shirt with a subtle floral jacquard pattern. It is paired with cream trousers and a silver chain necklace.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/1ad8eab384be91.jpg",
+      "thumb": "thumbs2/1ad8eab384be91.jpg",
+      "addedAt": 1797907733865
+    },
+    {
+      "id": "e2ad5838224ea2",
+      "name": "Blue & Gold Brocade Gown",
+      "description": "Royal blue and gold brocade ensemble featuring a fitted, patterned central dress with a square neckline and a decorative gold waistband. It is layered under a voluminous blue robe with gold motifs, gold-trimmed wide sleeves, and a gold hem, accessorized with a gold necklace.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items2/e2ad5838224ea2.jpg",
+      "thumb": "thumbs2/e2ad5838224ea2.jpg",
+      "addedAt": 1797907712547
+    },
+    {
+      "id": "b5c4fbdaa55f4b",
+      "name": "Emerald Suit",
+      "description": "Emerald green suit with a tailored double-breasted jacket and matching trousers. It is worn over a black top and accessorized with a black crossbody bag and black shoes.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items2/b5c4fbdaa55f4b.jpg",
+      "thumb": "thumbs2/b5c4fbdaa55f4b.jpg",
+      "addedAt": 1797907677546
+    },
+    {
+      "id": "e923fc98bbaf3e",
+      "name": "Plum Suit",
+      "description": "Plum purple double-breasted suit with a tailored jacket and matching wide-leg trousers. It is worn over a white dress shirt and paired with brown leather dress shoes.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items2/e923fc98bbaf3e.jpg",
+      "thumb": "thumbs2/e923fc98bbaf3e.jpg",
+      "addedAt": 1797907654138
+    },
+    {
+      "id": "b6c0bedac948b8",
+      "name": "Red Velvet Set",
+      "description": "Deep red velvet zip-up jacket with a collar and chest pocket. It is paired with matching loose-fitting velvet trousers and black chunky shoes.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items2/b6c0bedac948b8.jpg",
+      "thumb": "thumbs2/b6c0bedac948b8.jpg",
+      "addedAt": 1797907626844
+    },
+    {
+      "id": "f7cfad00bb3efe",
+      "name": "Liquid Metal Set",
+      "description": "Dark brown/black glossy, liquid-like jacket and matching pants with bright silver-white reflective patterns. It features a large collar, dropped shoulders, and \"HE\" lettering on the chest and leg, worn over a black t-shirt.",
+      "type": "other",
+      "gender": "male",
+      "image": "items2/f7cfad00bb3efe.jpg",
+      "thumb": "thumbs2/f7cfad00bb3efe.jpg",
+      "addedAt": 1797907602492
+    },
+    {
+      "id": "043b02b0cbaf85",
+      "name": "Silver Fringe Dress",
+      "description": "Silver holographic fringe mini dress with thin spaghetti straps and a tiered skirt. It is paired with matching silver fringe leg warmers or boots.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/043b02b0cbaf85.jpg",
+      "thumb": "thumbs2/043b02b0cbaf85.jpg",
+      "addedAt": 1797907577125
+    },
+    {
+      "id": "4feb3dc9aa050a",
+      "name": "Pink Sequin Set",
+      "description": "Pale pink two-piece costume featuring a halter-style crop top and matching low-rise skirt, both heavily covered in large, iridescent pink disc sequins. The outfit includes a silver rhinestone choker and waistband, with clear crystal drops hanging from the edges.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/4feb3dc9aa050a.jpg",
+      "thumb": "thumbs2/4feb3dc9aa050a.jpg",
+      "addedAt": 1797907554303
+    },
+    {
+      "id": "d1927d608e1fff",
+      "name": "Bunny Costume",
+      "description": "Black strapless corset-style bunny suit with a sweetheart neckline. It is paired with black fishnet tights, white cuffs, a black bow tie, black bunny ears, and black pointed-toe heels.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/d1927d608e1fff.jpg",
+      "thumb": "thumbs2/d1927d608e1fff.jpg",
+      "addedAt": 1797907523724
+    },
+    {
+      "id": "0c1adcbe0a53d5",
+      "name": "Vintage Nurse Uniform",
+      "description": "Grey long-sleeve dress with a white collar. It is worn under a long white apron tied at the waist, accessorized with a white head covering and a grey armband featuring a red cross.",
+      "type": "work",
+      "gender": "female",
+      "image": "items2/0c1adcbe0a53d5.jpg",
+      "thumb": "thumbs2/0c1adcbe0a53d5.jpg",
+      "addedAt": 1797907497457
+    },
+    {
+      "id": "a05d5e84d059fb",
+      "name": "Vintage Nurse Uniform",
+      "description": "Blue and white striped long-sleeve dress with a white collar. It is worn under a white bib apron tied at the waist, paired with a matching white nurse's cap and a white armband with a red cross.",
+      "type": "work",
+      "gender": "female",
+      "image": "items2/a05d5e84d059fb.jpg",
+      "thumb": "thumbs2/a05d5e84d059fb.jpg",
+      "addedAt": 1797907474276
+    },
+    {
+      "id": "dddcb0b7d7eb01",
+      "name": "Red Corset & Lace",
+      "description": "Red brocade corset with white lace trim along the neckline and side lacing. It is paired with a white satin underlayer, red thigh-high stockings, a matching lace cape or veil, and a red jeweled necklace.",
+      "type": "underwear",
+      "gender": "female",
+      "image": "items2/dddcb0b7d7eb01.jpg",
+      "thumb": "thumbs2/dddcb0b7d7eb01.jpg",
+      "addedAt": 1797907439448
+    },
+    {
+      "id": "0abdefdb333cc3",
+      "name": "Grey Herringbone Set",
+      "description": "Dark grey herringbone tailored blazer with a crest patch, worn over a cream button-up shirt and a burgundy tie. Matching high-waisted pleated shorts complete the look.",
+      "type": "work",
+      "gender": "unisex",
+      "image": "items2/0abdefdb333cc3.jpg",
+      "thumb": "thumbs2/0abdefdb333cc3.jpg",
+      "addedAt": 1797907413358
+    },
+    {
+      "id": "da3a8d5d86bb3f",
+      "name": "Grey Preppy Uniform",
+      "description": "White long-sleeve button-up shirt with a grey tie. A grey cable-knit sweater vest, black pleated mini skirt, sheer black tights, grey knee-high socks, and black Mary Jane shoes complete the look.",
+      "type": "work",
+      "gender": "female",
+      "image": "items2/da3a8d5d86bb3f.jpg",
+      "thumb": "thumbs2/da3a8d5d86bb3f.jpg",
+      "addedAt": 1797907389325
+    },
+    {
+      "id": "eb260bdb4dbcea",
+      "name": "Cream & Black Lace Swimsuit",
+      "description": "Cream one-piece swimsuit with an asymmetrical halter neckline and a deep plunge. It features a black lace inset at the bust.",
+      "type": "beach",
+      "gender": "female",
+      "image": "items2/eb260bdb4dbcea.jpg",
+      "thumb": "thumbs2/eb260bdb4dbcea.jpg",
+      "addedAt": 1797907307503
+    },
+    {
+      "id": "4de8ace3dcc31e",
+      "name": "Burgundy Lace Swimsuit",
+      "description": "Burgundy one-piece swimsuit with an asymmetrical halter neckline and a deep plunge. It features a sheer red floral lace inset at the bust.",
+      "type": "beach",
+      "gender": "female",
+      "image": "items2/4de8ace3dcc31e.jpg",
+      "thumb": "thumbs2/4de8ace3dcc31e.jpg",
+      "addedAt": 1797907285454
+    },
+    {
+      "id": "dcfae3a89ff772",
+      "name": "Cream Seamless Set",
+      "description": "Cream seamless ribbed bralette with thin straps and a scoop neckline. It is paired with matching high-waisted briefs.",
+      "type": "underwear",
+      "gender": "female",
+      "image": "items2/dcfae3a89ff772.jpg",
+      "thumb": "thumbs2/dcfae3a89ff772.jpg",
+      "addedAt": 1797907255269
+    },
+    {
+      "id": "df4c160f8ebcaa",
+      "name": "Calvin Klein Denim",
+      "description": "Blue jeans with white Calvin Klein underwear visible at the waistband.",
+      "type": "other",
+      "gender": "male",
+      "image": "items2/df4c160f8ebcaa.jpg",
+      "thumb": "thumbs2/df4c160f8ebcaa.jpg",
+      "addedAt": 1797907227464
+    },
+    {
+      "id": "cacac4d33cae7b",
+      "name": "White & Grey Loungewear",
+      "description": "White oversized short-sleeve t-shirt with small black text on the chest. Light grey sweatpants and white slide slippers complete the look.",
+      "type": "home",
+      "gender": "male",
+      "image": "items2/cacac4d33cae7b.jpg",
+      "thumb": "thumbs2/cacac4d33cae7b.jpg",
+      "addedAt": 1797907205924
+    },
+    {
+      "id": "3b85a4d6ccfebf",
+      "name": "KHS Casual",
+      "description": "Heather grey hoodie with a distressed navy blue \"KHS\" crest graphic and front pocket. It is paired with blue, green, and yellow plaid shorts and black patterned crew socks.",
+      "type": "home",
+      "gender": "male",
+      "image": "items2/3b85a4d6ccfebf.jpg",
+      "thumb": "thumbs2/3b85a4d6ccfebf.jpg",
+      "addedAt": 1797907183136
+    },
+    {
+      "id": "b0ea5962c870ee",
+      "name": "Skeleton & Spooky Set",
+      "description": "Black long-sleeve t-shirt with a large neon green skeleton ribcage graphic. Grey shorts with an all-over black Halloween and spooky castle print, paired with a white drawstring.",
+      "type": "home",
+      "gender": "unisex",
+      "image": "items2/b0ea5962c870ee.jpg",
+      "thumb": "thumbs2/b0ea5962c870ee.jpg",
+      "addedAt": 1797907157427
+    },
+    {
+      "id": "aff5a1bd2fd8d0",
+      "name": "SpongeBob Pajama Set",
+      "description": "Cream ribbed two-piece pajama set with an all-over SpongeBob SquarePants character print. It features a scoop-neck camisole with thin straps and matching shorts.",
+      "type": "sleep",
+      "gender": "female",
+      "image": "items2/aff5a1bd2fd8d0.jpg",
+      "thumb": "thumbs2/aff5a1bd2fd8d0.jpg",
+      "addedAt": 1797907133839
+    },
+    {
+      "id": "a5faffa3d0dbf4",
+      "name": "Cow Print Pajama",
+      "description": "White and black cow print satin two-piece pajama set featuring a short-sleeve button-up shirt with a chest pocket and matching elastic-waist shorts.",
+      "type": "sleep",
+      "gender": "female",
+      "image": "items2/a5faffa3d0dbf4.jpg",
+      "thumb": "thumbs2/a5faffa3d0dbf4.jpg",
+      "addedAt": 1797907109221
+    },
+    {
+      "id": "86083a725afdb0",
+      "name": "Peach Satin Set",
+      "description": "Peach satin two-piece pajama set featuring a triangle bralette top and matching shorts, both trimmed with ruffles. A light pink ribbed knit cardigan is worn over it, accessorized with layered silver necklaces.",
+      "type": "sleep",
+      "gender": "female",
+      "image": "items2/86083a725afdb0.jpg",
+      "thumb": "thumbs2/86083a725afdb0.jpg",
+      "addedAt": 1797907075731
+    },
+    {
+      "id": "ba14ebc4410591",
+      "name": "Cream & Pink Lace Gown",
+      "description": "Cream floor-length dress with a deep V-neckline and wide, sheer sleeves. It features pink lace trim along the neckline and cuffs, and a matching lace waist panel with buttons.",
+      "type": "home",
+      "gender": "female",
+      "image": "items2/ba14ebc4410591.jpg",
+      "thumb": "thumbs2/ba14ebc4410591.jpg",
+      "addedAt": 1797907048482
+    },
+    {
+      "id": "6d1da564ab8f72",
+      "name": "Gingham & Embroidered Apron",
+      "description": "Blue and white gingham long-sleeve shirt dress with rolled sleeves. It is worn under a cream apron featuring red and green floral embroidery on the bib and pocket, along with a stitched floral border near the hem.",
+      "type": "work",
+      "gender": "female",
+      "image": "items2/6d1da564ab8f72.jpg",
+      "thumb": "thumbs2/6d1da564ab8f72.jpg",
+      "addedAt": 1797907028015
+    },
     {
       "id": "dfd7248cef69f2",
       "name": "Floral Fairy Costume",
