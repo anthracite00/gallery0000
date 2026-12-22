@@ -1,7 +1,277 @@
 {
   "version": 1,
-  "updatedAt": 1797908735881,
+  "updatedAt": 1797919434290,
   "items": [
+    {
+      "id": "31ae3dcba1da44",
+      "name": "Grunge Layered Graphic Tee",
+      "description": "A black \"DEATH ROW\" graphic t-shirt layered over a white long-sleeve shirt, paired with black trousers, a black belt with a silver wallet chain, and layered silver necklaces.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/31ae3dcba1da44.jpg",
+      "thumb": "thumbs2/31ae3dcba1da44.jpg",
+      "addedAt": 1797919434290
+    },
+    {
+      "id": "d1b2853971378f",
+      "name": "Alt Graphic Cargo Streetwear",
+      "description": "An oversized black long-sleeve graphic top with grey sleeve stripes, paired with black cargo pants featuring a glossy utility pocket, and black lace-up combat boots.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/d1b2853971378f.jpg",
+      "thumb": "thumbs2/d1b2853971378f.jpg",
+      "addedAt": 1797919409238
+    },
+    {
+      "id": "46ddcc0decff53",
+      "name": "Mono Grunge Distressed Knit",
+      "description": "An oversized black and grey distressed knit sweater with horizontal stripes, paired with black pants, black platform lace-up boots, and layered silver chain necklaces with a cross pendant.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/46ddcc0decff53.jpg",
+      "thumb": "thumbs2/46ddcc0decff53.jpg",
+      "addedAt": 1797919389073
+    },
+    {
+      "id": "d50cb05236d9dc",
+      "name": "Alt Grunge Striped Sweater",
+      "description": "A black, grey, and white color-blocked knit sweater with horizontal stripes, paired with black pants, layered silver and black necklaces, and a studded belt with a dangling chain.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/d50cb05236d9dc.jpg",
+      "thumb": "thumbs2/d50cb05236d9dc.jpg",
+      "addedAt": 1797919371423
+    },
+    {
+      "id": "a5c6d34edf7b8e",
+      "name": "Grey Star Top",
+      "description": "Charcoal grey satin long-sleeve top with a high neckline and white piping along the sides. It features a white \"risingstar\" text and star graphic on the chest, paired with glossy black trousers and a black belt with a large oval silver buckle.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/a5c6d34edf7b8e.jpg",
+      "thumb": "thumbs2/a5c6d34edf7b8e.jpg",
+      "addedAt": 1797919280202
+    },
+    {
+      "id": "c596f39ae57b51",
+      "name": "Silver Starfish Costume",
+      "description": "Silver heavily rhinestoned performance costume featuring a fitted bodysuit and a voluminous, high-slit skirt. It includes a dramatic headpiece with large, curved, tentacle-like spikes radiating outwards, paired with matching silver boots.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/c596f39ae57b51.jpg",
+      "thumb": "thumbs2/c596f39ae57b51.jpg",
+      "addedAt": 1797919254795
+    },
+    {
+      "id": "a59b7caf4cb3ae",
+      "name": "Fur & Corset Costume",
+      "description": "Cream and gold embellished strapless corset bodysuit with intricate embroidery. It is paired with detached fluffy white and brown fur cuffs and matching tall fur leg warmers over cream platform heels.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/a59b7caf4cb3ae.jpg",
+      "thumb": "thumbs2/a59b7caf4cb3ae.jpg",
+      "addedAt": 1797919231000
+    },
+    {
+      "id": "2b1b39aad8caa3",
+      "name": "Rose Mesh Dress",
+      "description": "Pink sheer mesh long-sleeve mini dress with a large red rose and green leaf print. It features a gathered halter-style neckline with a deep keyhole cutout, a corset-style waist, and a ruched skirt.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/2b1b39aad8caa3.jpg",
+      "thumb": "thumbs2/2b1b39aad8caa3.jpg",
+      "addedAt": 1797919210482
+    },
+    {
+      "id": "cebb0edfabf2db",
+      "name": "Gold Crystal Belly Dance Set",
+      "description": "Gold and iridescent crystal belly dance costume featuring a heavily jeweled bra top with floral motifs and dangling beaded fringe. It includes a matching ornate belt with fringe details.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/cebb0edfabf2db.jpg",
+      "thumb": "thumbs2/cebb0edfabf2db.jpg",
+      "addedAt": 1797919183451
+    },
+    {
+      "id": "e3fe86908db7f1",
+      "name": "Teal Mermaid Belly Dance Set",
+      "description": "Teal and gold belly dance costume featuring a heavily beaded bra top decorated with seahorse and shell motifs. It is paired with a matching jeweled belt and draped teal satin pants that flare into a floor-length skirt.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/e3fe86908db7f1.jpg",
+      "thumb": "thumbs2/e3fe86908db7f1.jpg",
+      "addedAt": 1797919162181
+    },
+    {
+      "id": "f7958c1d0c1a77",
+      "name": "Grey Lace-Up Set",
+      "description": "Dark grey fitted long-sleeve crop top with cutout side lacing and metal grommets. It is paired with matching low-rise mini shorts featuring intricate front and side lace-up details with long hanging cords.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/f7958c1d0c1a77.jpg",
+      "thumb": "thumbs2/f7958c1d0c1a77.jpg",
+      "addedAt": 1797919141708
+    },
+    {
+      "id": "311b85fd6dcbe4",
+      "name": "Butterfly Beach Set",
+      "description": "Iridescent purple, green, and silver beaded butterfly-shaped halter top with dangling crystal fringe. It is paired with a matching sheer purple and gold wrap skirt decorated with beaded chains and tassels.",
+      "type": "beach",
+      "gender": "female",
+      "image": "items2/311b85fd6dcbe4.jpg",
+      "thumb": "thumbs2/311b85fd6dcbe4.jpg",
+      "addedAt": 1797919112460
+    },
+    {
+      "id": "00a8c8546eb49a",
+      "name": "Iridescent Crystal Set",
+      "description": "Iridescent silver rhinestone two-piece costume featuring a halter-neck crop top and matching mini skirt. Both pieces are heavily covered in dangling teardrop-shaped crystal fringe with a colorful, prismatic shimmer.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/00a8c8546eb49a.jpg",
+      "thumb": "thumbs2/00a8c8546eb49a.jpg",
+      "addedAt": 1797919060289
+    },
+    {
+      "id": "dee3b5dda6372f",
+      "name": "Gold Chain Dress",
+      "description": "Gold chainmail mini dress constructed entirely from layered gold chains, pearls, cross charms, and multicolored jewels. It features a halter neckline and a heavily fringed, asymmetrical hem, paired with a large gold cross necklace.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/dee3b5dda6372f.jpg",
+      "thumb": "thumbs2/dee3b5dda6372f.jpg",
+      "addedAt": 1797919033943
+    },
+    {
+      "id": "3db7abbdcce69d",
+      "name": "Leopard Feather Costume",
+      "description": "Leopard print dance costume featuring a halter-neck bodysuit heavily embellished with silver crystals. It includes matching detached long sleeves, a cutout at the hip, and a cascading skirt made of cream and white feathers.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/3db7abbdcce69d.jpg",
+      "thumb": "thumbs2/3db7abbdcce69d.jpg",
+      "addedAt": 1797919011304
+    },
+    {
+      "id": "3d827ea33dd6d5",
+      "name": "Silver Crystal Bodysuit",
+      "description": "Silver rhinestone-embellished bodysuit with thin beaded straps. It features a V-neckline, a heavily jeweled bust, and a matching jeweled belt at the waist, paired with a thick crystal choker necklace.",
+      "type": "underwear",
+      "gender": "female",
+      "image": "items2/3d827ea33dd6d5.jpg",
+      "thumb": "thumbs2/3d827ea33dd6d5.jpg",
+      "addedAt": 1797918990093
+    },
+    {
+      "id": "56edad72262538",
+      "name": "White Embroidered Veil Dress",
+      "description": "White strapless floor-length dress with a pleated skirt. It is paired with a sheer white tulle veil embroidered with red floral and geometric motifs and finished with a beaded edge.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items2/56edad72262538.jpg",
+      "thumb": "thumbs2/56edad72262538.jpg",
+      "addedAt": 1797918941396
+    },
+    {
+      "id": "e7e4aaa9c1e98b",
+      "name": "Embroidered Folk Dress",
+      "description": "Cream floor-length peasant dress with long, wide bell sleeves and a gathered neckline. It is decorated with red geometric embroidery across the chest, waist, cuffs, and down a central front panel.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items2/e7e4aaa9c1e98b.jpg",
+      "thumb": "thumbs2/e7e4aaa9c1e98b.jpg",
+      "addedAt": 1797918920989
+    },
+    {
+      "id": "a80f3c3bbb12d4",
+      "name": "Leather Sorceress",
+      "description": "Dark brown leather fantasy outfit featuring a fitted, laced bodice with a high collar and long sleeves. It is paired with a matching maxi skirt with high thigh slits, a wide leather belt, and black thigh-high boots.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/a80f3c3bbb12d4.jpg",
+      "thumb": "thumbs2/a80f3c3bbb12d4.jpg",
+      "addedAt": 1797918901038
+    },
+    {
+      "id": "5938e50efbe2d0",
+      "name": "Fantasy Assassin Armor",
+      "description": "Black fantasy armor set featuring a fitted corset-style bodice with front lacing and ornate gold-detailed shoulder guards. It is paired with black fitted leather pants, armored gauntlets, a brown leather utility belt with pouches, and tall black and gold greaves.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/5938e50efbe2d0.jpg",
+      "thumb": "thumbs2/5938e50efbe2d0.jpg",
+      "addedAt": 1797918881996
+    },
+    {
+      "id": "fe356ac51ac7ed",
+      "name": "Snowy Pine Gown",
+      "description": "Dark green off-the-shoulder ball gown heavily decorated with snow-flocked pine branches. It features a fitted bodice and a voluminous skirt that resembles a snow-covered Christmas tree, paired with a matching spiky crown.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/fe356ac51ac7ed.jpg",
+      "thumb": "thumbs2/fe356ac51ac7ed.jpg",
+      "addedAt": 1797918860826
+    },
+    {
+      "id": "dd0dd89bb7abdb",
+      "name": "Emerald Tree Gown",
+      "description": "Dark green strapless ball gown with a sweetheart neckline. The bodice and voluminous skirt are heavily embellished with shimmering green sequins arranged in a fir-tree pattern, accented with silver star appliqués.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/dd0dd89bb7abdb.jpg",
+      "thumb": "thumbs2/dd0dd89bb7abdb.jpg",
+      "addedAt": 1797918837208
+    },
+    {
+      "id": "d876cb5b0f494e",
+      "name": "Winter Tree Gown",
+      "description": "Forest green ball gown with a fitted bodice and an off-the-shoulder neckline. The voluminous skirt and shoulders are heavily decorated with snow-dusted pine branches and red and gold ornaments, paired with a tall snowflake-inspired crown.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/d876cb5b0f494e.jpg",
+      "thumb": "thumbs2/d876cb5b0f494e.jpg",
+      "addedAt": 1797918807563
+    },
+    {
+      "id": "4b6df94b5dc29a",
+      "name": "Christmas Velvet Gown",
+      "description": "Emerald green velvet floor-length gown with long, draped split sleeves. It is decorated with draped silver beaded chains and colorful Christmas ornament balls in red, blue, and gold, paired with a small sparkly silver handbag.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/4b6df94b5dc29a.jpg",
+      "thumb": "thumbs2/4b6df94b5dc29a.jpg",
+      "addedAt": 1797918786769
+    },
+    {
+      "id": "b5296db94c383d",
+      "name": "Festive Plaid Dress",
+      "description": "Green plaid long-sleeve Christmas-themed dress with a white fur collar, red bows, and small holly details. It features a ruffled capelet, white fur cuffs, a matching green beret, red striped tights, and green shoes with red bows.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/b5296db94c383d.jpg",
+      "thumb": "thumbs2/b5296db94c383d.jpg",
+      "addedAt": 1797918764889
+    },
+    {
+      "id": "26bde0b974083b",
+      "name": "Orange Satin Gown",
+      "description": "Burnt orange satin floor-length gown with a fitted bodice and a flared mermaid skirt. It features black lace appliqués at the neckline and waist, and is paired with a voluminous black fur stole.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/26bde0b974083b.jpg",
+      "thumb": "thumbs2/26bde0b974083b.jpg",
+      "addedAt": 1797918742981
+    },
+    {
+      "id": "bd5b3da6cba777",
+      "name": "Vetements Layered",
+      "description": "Black short-sleeve t-shirt with \"VETEMENTS HAUTE COUTURE\" text, layered over a white long-sleeve dress shirt and a black tie. Light grey high-waisted pleated trousers with a black belt and heavy silver chains complete the look.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/bd5b3da6cba777.jpg",
+      "thumb": "thumbs2/bd5b3da6cba777.jpg",
+      "addedAt": 1797918713352
+    },
     {
       "id": "4b4d787acdef06",
       "name": "Taupe Lace-Up Set",
