@@ -1,7 +1,407 @@
 {
   "version": 1,
-  "updatedAt": 1797919434290,
+  "updatedAt": 1798012761824,
   "items": [
+    {
+      "id": "6b89ebb318d9d7",
+      "name": "Black Velvet Beaded Fur Gown",
+      "description": "A floor-length black velvet gown with a black fur collar and cuffs, heavily embellished with intricate silver beading and embroidery, flared sleeves with hanging tassels, and a ruffled train.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/6b89ebb318d9d7.jpg",
+      "thumb": "thumbs2/6b89ebb318d9d7.jpg",
+      "addedAt": 1798012761824
+    },
+    {
+      "id": "5f1a2bd8a8b6cb",
+      "name": "Dusty Rose Velvet Lace Gown",
+      "description": "A dusty rose sheer lace gown with a dark purple velvet bodice, flared ruffled sleeves, pearl draping, and a tiered ruffled hem, paired with a matching ruffled bonnet.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/5f1a2bd8a8b6cb.jpg",
+      "thumb": "thumbs2/5f1a2bd8a8b6cb.jpg",
+      "addedAt": 1798012744754
+    },
+    {
+      "id": "8b51b9eb70df2e",
+      "name": "Black Mauve Fringe Dress",
+      "description": "A black sleeveless mini dress with mauve lace overlay, pink fringe trim, and large fabric rose appliqués, accessorized with a long pearl and beaded necklace.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/8b51b9eb70df2e.jpg",
+      "thumb": "thumbs2/8b51b9eb70df2e.jpg",
+      "addedAt": 1798012712446
+    },
+    {
+      "id": "f00aa7709b3e4b",
+      "name": "Brown Plaid Bow Dress",
+      "description": "A brown plaid long-sleeve dress with a high neck, a deep V-neckline with a large bow at the bust, and a pleated drop-waist skirt.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/f00aa7709b3e4b.jpg",
+      "thumb": "thumbs2/f00aa7709b3e4b.jpg",
+      "addedAt": 1798012652969
+    },
+    {
+      "id": "afca919bd7e5ab",
+      "name": "1920s Navy Coat Dress",
+      "description": "A dark navy knee-length coat dress with wide sleeves and a matching cloche hat, accessorized with a long patterned silk scarf and navy Mary Jane shoes.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/afca919bd7e5ab.jpg",
+      "thumb": "thumbs2/afca919bd7e5ab.jpg",
+      "addedAt": 1798012602512
+    },
+    {
+      "id": "f611a52408d2b2",
+      "name": "Navy Striped Pleated Skirt Outfit",
+      "description": "A navy and white horizontally striped short-sleeve knit top tucked into a navy pleated mini skirt, cinched with a dark brown leather belt.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/f611a52408d2b2.jpg",
+      "thumb": "thumbs2/f611a52408d2b2.jpg",
+      "addedAt": 1798012566061
+    },
+    {
+      "id": "d07c25627bce3c",
+      "name": "Beige Fur-Trimmed Burgundy Ensemble",
+      "description": "A long beige coat with grey faux fur trim on the hood, front opening, cuffs, and hem, layered over a cream draped cowl-neck top and a burgundy lace skirt, accessorized with floral-embroidered tights, a grape pendant necklace, a gold waist ornament with a pearl chain, and a burgundy floral clutch.",
+      "type": "outer",
+      "gender": "female",
+      "image": "items2/d07c25627bce3c.jpg",
+      "thumb": "thumbs2/d07c25627bce3c.jpg",
+      "addedAt": 1798012547024
+    },
+    {
+      "id": "4ab79c4893bd9d",
+      "name": "Beige Knit Plaid Skirt Outfit",
+      "description": "A beige short-sleeve knit top with a round neckline, paired with a blue, brown, and yellow plaid A-line mini skirt featuring side button detailing and a thin brown belt, accessorized with a gold pendant necklace.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/4ab79c4893bd9d.jpg",
+      "thumb": "thumbs2/4ab79c4893bd9d.jpg",
+      "addedAt": 1798012525295
+    },
+    {
+      "id": "34a1ddad7adaf5",
+      "name": "Burgundy Argyle Collared Sweater",
+      "description": "A burgundy collared knit sweater with a multi-colored argyle diamond pattern, paired with light blue jeans.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/34a1ddad7adaf5.jpg",
+      "thumb": "thumbs2/34a1ddad7adaf5.jpg",
+      "addedAt": 1798012507399
+    },
+    {
+      "id": "483c2d3274d0b7",
+      "name": "Green Cable-Knit Sweater Dress",
+      "description": "A bright green oversized cable-knit sweater dress with long sleeves, paired with white socks, brown shearling-lined clogs, and a beige woven tote bag with bunny appliqués.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/483c2d3274d0b7.jpg",
+      "thumb": "thumbs2/483c2d3274d0b7.jpg",
+      "addedAt": 1798012464505
+    },
+    {
+      "id": "b4b9dbf3cea8c8",
+      "name": "Black White Rose Sweater",
+      "description": "A black oversized knit sweater with a large white rose pattern and checkered sleeves, paired with black lace thigh-high stockings and a small heart pendant necklace.",
+      "type": "home",
+      "gender": "female",
+      "image": "items2/b4b9dbf3cea8c8.jpg",
+      "thumb": "thumbs2/b4b9dbf3cea8c8.jpg",
+      "addedAt": 1798012447072
+    },
+    {
+      "id": "b0da4b23daaecd",
+      "name": "Floral Patchwork Knit Sweater",
+      "description": "An oversized grey, black, and burgundy floral-patterned knit sweater with a patchwork-style rose motif, paired with layered pendant necklaces.",
+      "type": "home",
+      "gender": "female",
+      "image": "items2/b0da4b23daaecd.jpg",
+      "thumb": "thumbs2/b0da4b23daaecd.jpg",
+      "addedAt": 1798012428999
+    },
+    {
+      "id": "92856fde359db9",
+      "name": "Earth-Tone Patterned Sweater",
+      "description": "An oversized brown, beige, and olive-green patterned knit sweater with a crew neck, layered over a white t-shirt and paired with loose blue jeans.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/92856fde359db9.jpg",
+      "thumb": "thumbs2/92856fde359db9.jpg",
+      "addedAt": 1798012406842
+    },
+    {
+      "id": "7bc974fd65fb41",
+      "name": "Grey Cable-Knit Cropped Sweater",
+      "description": "A cropped grey cable-knit turtleneck sweater layered over a white collared shirt, tucked into black high-waisted trousers with a black belt, and paired with black platform Chelsea boots.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/7bc974fd65fb41.jpg",
+      "thumb": "thumbs2/7bc974fd65fb41.jpg",
+      "addedAt": 1798012388614
+    },
+    {
+      "id": "cbbafbfa4a92f0",
+      "name": "Black Knit Striped Layer Outfit",
+      "description": "A black textured knit sweater with voluminous sleeves layered over a black collared shirt and a black-and-white striped top, paired with black trousers, black platform ankle boots, and a small brown woven handbag.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/cbbafbfa4a92f0.jpg",
+      "thumb": "thumbs2/cbbafbfa4a92f0.jpg",
+      "addedAt": 1798012372872
+    },
+    {
+      "id": "004fc0dcc2d724",
+      "name": "Mint Corset Ruffle Gown",
+      "description": "A mint green strapless corset gown with off-the-shoulder ruffled sleeves, a pointed Basque waist, and a fitted satin skirt with a cascading ruffled hem.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/004fc0dcc2d724.jpg",
+      "thumb": "thumbs2/004fc0dcc2d724.jpg",
+      "addedAt": 1798012354732
+    },
+    {
+      "id": "75e62dca03f358",
+      "name": "Teal Satin Sheath Dress",
+      "description": "A teal satin knee-length sheath dress with a wide V-neckline, short structured cap sleeves, a wrap-style bodice, and a matching buckled belt.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/75e62dca03f358.jpg",
+      "thumb": "thumbs2/75e62dca03f358.jpg",
+      "addedAt": 1798012329358
+    },
+    {
+      "id": "27fdfdbca24d0e",
+      "name": "Boho Fur Lace Ensemble",
+      "description": "A mustard-brown faux fur coat with a wide collar, layered over a white lace top with ruffled cuffs, a brown plaid peplum layer, and blue jeans, accessorized with a paisley fringed scarf, a wide brown belt, layered beaded necklaces, and a brown studded tassel bag.",
+      "type": "outer",
+      "gender": "female",
+      "image": "items2/27fdfdbca24d0e.jpg",
+      "thumb": "thumbs2/27fdfdbca24d0e.jpg",
+      "addedAt": 1798012310347
+    },
+    {
+      "id": "f05bb413d2c9f9",
+      "name": "Navy Velvet Embroidered Top",
+      "description": "A dark navy velvet long-sleeve top with a wide scoop neckline and cuffs trimmed in white floral embroidery, paired with black high-waisted pleated trousers, a black belt with a gold buckle, and a gold cross necklace.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/f05bb413d2c9f9.jpg",
+      "thumb": "thumbs2/f05bb413d2c9f9.jpg",
+      "addedAt": 1798012286702
+    },
+    {
+      "id": "a32930ad6dae5d",
+      "name": "Striped Cardigan Waistcoat Outfit",
+      "description": "A beige double-breasted knit waistcoat with a wide shawl collar, layered over a white collared shirt and paired with a black-and-white striped cardigan-style jacket and grey tailored trousers.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items2/a32930ad6dae5d.jpg",
+      "thumb": "thumbs2/a32930ad6dae5d.jpg",
+      "addedAt": 1798012268746
+    },
+    {
+      "id": "a36fb828be43ed",
+      "name": "Red Skull Graphic Y2K Outfit",
+      "description": "A cropped red graphic t-shirt with skull prints, layered under a black leather jacket, paired with distressed dark grey jeans, a black grommet belt, layered necklaces, and black headphones around the neck.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/a36fb828be43ed.jpg",
+      "thumb": "thumbs2/a36fb828be43ed.jpg",
+      "addedAt": 1798012249252
+    },
+    {
+      "id": "1a11a9bdbd1011",
+      "name": "Red Layered Tee Jeans",
+      "description": "A red short-sleeve graphic t-shirt layered over a black long-sleeve shirt, paired with loose blue jeans, red canvas sneakers, and a silver cross necklace.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/1a11a9bdbd1011.jpg",
+      "thumb": "thumbs2/1a11a9bdbd1011.jpg",
+      "addedAt": 1798012232519
+    },
+    {
+      "id": "24cafdef218c64",
+      "name": "Plaid Shirt Turtleneck Outfit",
+      "description": "A beige and brown plaid button-up shirt worn open over a cream turtleneck sweater, paired with taupe trousers and a rectangular gold watch.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/24cafdef218c64.jpg",
+      "thumb": "thumbs2/24cafdef218c64.jpg",
+      "addedAt": 1798012211637
+    },
+    {
+      "id": "dfebf8209fddf7",
+      "name": "White Ruffle Lace Set",
+      "description": "A white ruffled cropped cardigan with long sleeves and front tie, worn over a white lace bralette, paired with a matching white tiered ruffled mini skirt.",
+      "type": "underwear",
+      "gender": "female",
+      "image": "items2/dfebf8209fddf7.jpg",
+      "thumb": "thumbs2/dfebf8209fddf7.jpg",
+      "addedAt": 1798012193216
+    },
+    {
+      "id": "ff03eca7ff2c25",
+      "name": "Black Lace Top White Skirt",
+      "description": "A fitted black long-sleeve top with lace-trimmed deep V-neckline, cuffs, and hem, paired with a white low-rise skirt, a pearl chain belt, layered pearl and gold pendant necklaces, and a brown shoulder bag.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/ff03eca7ff2c25.jpg",
+      "thumb": "thumbs2/ff03eca7ff2c25.jpg",
+      "addedAt": 1798012170790
+    },
+    {
+      "id": "edc2e77beec0ae",
+      "name": "Grey V-Neck Chain Sweater",
+      "description": "A heather grey V-neck knit sweater with ribbed trim and long bishop sleeves, paired with blue jeans, layered silver necklaces, and a draped silver chain belt.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/edc2e77beec0ae.jpg",
+      "thumb": "thumbs2/edc2e77beec0ae.jpg",
+      "addedAt": 1798012120966
+    },
+    {
+      "id": "8bfe8baedf9fbc",
+      "name": "Burgundy Waistcoat Overcoat",
+      "description": "A long burgundy wool overcoat layered over a black waistcoat, a white collared shirt with a black tie and silver clip, and black trousers with a black belt.",
+      "type": "outer",
+      "gender": "male",
+      "image": "items2/8bfe8baedf9fbc.jpg",
+      "thumb": "thumbs2/8bfe8baedf9fbc.jpg",
+      "addedAt": 1798012103901
+    },
+    {
+      "id": "baec15b3a5b682",
+      "name": "Black Fur Collar Coat",
+      "description": "A black double-breasted wool coat with a large black fur shawl collar, paired with black trousers, black leather gloves, and a white shirt with a striped tie.",
+      "type": "outer",
+      "gender": "male",
+      "image": "items2/baec15b3a5b682.jpg",
+      "thumb": "thumbs2/baec15b3a5b682.jpg",
+      "addedAt": 1798012035709
+    },
+    {
+      "id": "d0dac4ead11eec",
+      "name": "Taupe Athletic Shrug Set",
+      "description": "A grey-brown athletic set featuring a cropped sports bra, a matching long-sleeve hooded shrug, and high-waisted fitted leggings with curved seam detailing, paired with black fingerless gloves and blue-grey chunky sneakers.",
+      "type": "sport",
+      "gender": "female",
+      "image": "items2/d0dac4ead11eec.jpg",
+      "thumb": "thumbs2/d0dac4ead11eec.jpg",
+      "addedAt": 1798011998297
+    },
+    {
+      "id": "02ddfbab63f2a7",
+      "name": "Ivory Lace Shawl Gown",
+      "description": "An ivory square-neck gown with floral embroidery and a full skirt, layered with a fringed white lace shawl, accessorized with a white choker, a gold pendant necklace, and pearl bracelets.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/02ddfbab63f2a7.jpg",
+      "thumb": "thumbs2/02ddfbab63f2a7.jpg",
+      "addedAt": 1798011973769
+    },
+    {
+      "id": "7bcfe717d319d9",
+      "name": "Cream Bow Coat Ensemble",
+      "description": "An oversized cream textured coat with a large draped collar and bow detail, layered over a white lace-trimmed top, accessorized with white polka-dot gloves, a pearl choker, and a floral chain-handle clutch.",
+      "type": "outer",
+      "gender": "female",
+      "image": "items2/7bcfe717d319d9.jpg",
+      "thumb": "thumbs2/7bcfe717d319d9.jpg",
+      "addedAt": 1798011956001
+    },
+    {
+      "id": "b6c6cb03a0cac4",
+      "name": "White Victorian Chemise",
+      "description": "A white cotton Victorian-style chemise or nightgown with lace-trimmed shoulder straps and neckline, a front button placket, a ribbon waist detail, and pintucked ruffled hem.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items2/b6c6cb03a0cac4.jpg",
+      "thumb": "thumbs2/b6c6cb03a0cac4.jpg",
+      "addedAt": 1798011924667
+    },
+    {
+      "id": "aea46e1baaa61e",
+      "name": "Taupe Embroidered Tulle Gown",
+      "description": "A dark taupe strapless A-line gown with a sweetheart neckline, silver embroidered bodice and hem, a draped tulle overskirt, and a belted waist with a silver pendant.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/aea46e1baaa61e.jpg",
+      "thumb": "thumbs2/aea46e1baaa61e.jpg",
+      "addedAt": 1798011905909
+    },
+    {
+      "id": "60f7ef7a62b0ef",
+      "name": "Champagne Rose Tassel Gown",
+      "description": "A champagne-colored strapless ballgown with a corset bodice, layered sheer overlay skirt, gold braided cord accents, and dusty rose floral appliqués with tassels.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items2/60f7ef7a62b0ef.jpg",
+      "thumb": "thumbs2/60f7ef7a62b0ef.jpg",
+      "addedAt": 1798011885625
+    },
+    {
+      "id": "ceff60ce0dfd73",
+      "name": "Rococo Floral Ballgown",
+      "description": "A white and pale blue Rococo-style ballgown with a strapless sweetheart neckline, gold-trimmed draped overskirts, floral and ribbon accents, and a long tiered train.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items2/ceff60ce0dfd73.jpg",
+      "thumb": "thumbs2/ceff60ce0dfd73.jpg",
+      "addedAt": 1798011863546
+    },
+    {
+      "id": "3cc5bbc8a2305d",
+      "name": "Victorian Lace Floral Ballgown",
+      "description": "A white Victorian-style ballgown with a high lace collar, sheer puff sleeves, an intricately beaded bodice, and a voluminous tiered skirt accented with pale yellow floral appliqués and scalloped lace.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items2/3cc5bbc8a2305d.jpg",
+      "thumb": "thumbs2/3cc5bbc8a2305d.jpg",
+      "addedAt": 1798011827811
+    },
+    {
+      "id": "f986939f0acdbe",
+      "name": "Celestial Lavender Tulle Gown",
+      "description": "A pale lavender floor-length gown featuring an off-the-shoulder bow neckline, a heavily beaded corset bodice, a sparkling star-patterned center skirt, and cascading ruffled tulle with a sweeping train.",
+      "type": "wedding",
+      "gender": "female",
+      "image": "items2/f986939f0acdbe.jpg",
+      "thumb": "thumbs2/f986939f0acdbe.jpg",
+      "addedAt": 1798011666050
+    },
+    {
+      "id": "8d3f46be71c964",
+      "name": "Lavender Beaded Ballgown",
+      "description": "A lavender sleeveless ballgown with a sweetheart neckline, a fitted corset bodice, a draped overskirt, and a full pleated tulle skirt adorned with silver floral embroidery and beadwork.",
+      "type": "wedding",
+      "gender": "female",
+      "image": "items2/8d3f46be71c964.jpg",
+      "thumb": "thumbs2/8d3f46be71c964.jpg",
+      "addedAt": 1798011650980
+    },
+    {
+      "id": "bddaecfffdded9",
+      "name": "Crimson Embellished Fringe Gown",
+      "description": "A floor-length deep red velvet halter gown with a plunging neckline, ornate silver and gold embroidered motifs, a sheer mesh waist panel, and tiered metallic fringe detailing at the skirt.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/bddaecfffdded9.jpg",
+      "thumb": "thumbs2/bddaecfffdded9.jpg",
+      "addedAt": 1798011625223
+    },
+    {
+      "id": "bd522dac8fffbb",
+      "name": "Cream Ruffle Knit Dress",
+      "description": "A cream cable-knit sweater dress with a high mock neck, ruffled trim, and pom-pom details, paired with sheer white polka-dot tights and drop pearl earrings.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/bd522dac8fffbb.jpg",
+      "thumb": "thumbs2/bd522dac8fffbb.jpg",
+      "addedAt": 1798011606144
+    },
     {
       "id": "31ae3dcba1da44",
       "name": "Grunge Layered Graphic Tee",
