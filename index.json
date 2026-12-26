@@ -1,7 +1,147 @@
 {
   "version": 1,
-  "updatedAt": 1798012761824,
+  "updatedAt": 1798296917792,
   "items": [
+    {
+      "id": "7a6ebfb9125cfb",
+      "name": "White Collared Nightshirt",
+      "description": "A long white cotton nightshirt with a pointed collar, a front button placket, long gathered sleeves with wide cuffs, and a small side slit at the hem.",
+      "type": "sleep",
+      "gender": "unisex",
+      "image": "items2/7a6ebfb9125cfb.jpg",
+      "thumb": "thumbs2/7a6ebfb9125cfb.jpg",
+      "addedAt": 1798296917792
+    },
+    {
+      "id": "ad31d6ff326dc3",
+      "name": "White Lace Pintuck Nightgown",
+      "description": "A white sleeveless cotton nightgown with a lace-trimmed square neckline, pintucked bodice, horizontal pintuck detailing, and a ruffled eyelet lace hem.",
+      "type": "sleep",
+      "gender": "female",
+      "image": "items2/ad31d6ff326dc3.jpg",
+      "thumb": "thumbs2/ad31d6ff326dc3.jpg",
+      "addedAt": 1798296890568
+    },
+    {
+      "id": "b55655be030c4f",
+      "name": "Blue Floral Dress Knit Shrug",
+      "description": "A dusty blue floral-print sleeveless dress with a ruffled white-trimmed hem, layered under a beige open-knit tie-front shrug.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/b55655be030c4f.jpg",
+      "thumb": "thumbs2/b55655be030c4f.jpg",
+      "addedAt": 1798296874293
+    },
+    {
+      "id": "cabb1f885b6a0f",
+      "name": "Navy Plaid Knit Dress",
+      "description": "A sleeveless navy knit dress with a split V-neckline, featuring a pink, grey, and white diagonal plaid pattern, a ribbed waistband, and a front slit hem.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/cabb1f885b6a0f.jpg",
+      "thumb": "thumbs2/cabb1f885b6a0f.jpg",
+      "addedAt": 1798296856955
+    },
+    {
+      "id": "efe19fbfc6af95",
+      "name": "Green Patterned Knit Co-ord Set",
+      "description": "A green, blue, and white patterned short-sleeve knit top with a matching vertically striped front panel, paired with matching green-and-white patterned wide-leg pants.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/efe19fbfc6af95.jpg",
+      "thumb": "thumbs2/efe19fbfc6af95.jpg",
+      "addedAt": 1798296839640
+    },
+    {
+      "id": "75ce1bd868c94d",
+      "name": "Red Jacket White Maxi Dress",
+      "description": "A white textured maxi dress with a collared neckline and ruffled hem, layered with a red short-sleeve cropped jacket and cinched with a red floral-buckle belt.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/75ce1bd868c94d.jpg",
+      "thumb": "thumbs2/75ce1bd868c94d.jpg",
+      "addedAt": 1798296824118
+    },
+    {
+      "id": "51721bf83d7ac7",
+      "name": "Cream Bolero Striped Dress Set",
+      "description": "A cream cropped knit bolero with short sleeves and a wide blue-and-white striped collar, layered over a matching blue-and-white striped fitted midi dress.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/51721bf83d7ac7.jpg",
+      "thumb": "thumbs2/51721bf83d7ac7.jpg",
+      "addedAt": 1798296808473
+    },
+    {
+      "id": "2833c3d9c3002e",
+      "name": "Blue Floral Jacquard Knit Set",
+      "description": "A blue zip-front knit cardigan with colorful floral and abstract jacquard patterns, paired with a matching blue, yellow, and pink floral-patterned midi skirt and pink patterned socks with gold shoes.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/2833c3d9c3002e.jpg",
+      "thumb": "thumbs2/2833c3d9c3002e.jpg",
+      "addedAt": 1798296794015
+    },
+    {
+      "id": "f4faeedc9792f3",
+      "name": "Tan Striped Cardigan Skirt Suit",
+      "description": "A tan and brown striped cropped knit cardigan layered over a patterned blouse with a tied neck bow, paired with a matching tan pleated knee-length skirt and black pumps.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/f4faeedc9792f3.jpg",
+      "thumb": "thumbs2/f4faeedc9792f3.jpg",
+      "addedAt": 1798296777294
+    },
+    {
+      "id": "edd5e8b7acfe80",
+      "name": "Sage Distressed Lace Mini Dress",
+      "description": "A sage green spaghetti-strap mini dress with a distressed, frayed bodice, lace appliqués, and a tattered, layered skirt accented with small pearl-like beads.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/edd5e8b7acfe80.jpg",
+      "thumb": "thumbs2/edd5e8b7acfe80.jpg",
+      "addedAt": 1798296742539
+    },
+    {
+      "id": "fbdb3de3b50aa8",
+      "name": "Lace Corset Asymmetrical Dress",
+      "description": "A cream and dusty mauve lace corset dress with a ruffled neckline, ribbon lace-up front, and an asymmetrical layered skirt featuring tattered lace and satin trim.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/fbdb3de3b50aa8.jpg",
+      "thumb": "thumbs2/fbdb3de3b50aa8.jpg",
+      "addedAt": 1798296716503
+    },
+    {
+      "id": "4eda31f3a1a3a3",
+      "name": "Vintage Distressed Smock Dress",
+      "description": "A vintage cream-colored short-sleeve smock dress with a gathered square neckline, front button placket, and a distressed, stained finish.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/4eda31f3a1a3a3.jpg",
+      "thumb": "thumbs2/4eda31f3a1a3a3.jpg",
+      "addedAt": 1798296689521
+    },
+    {
+      "id": "7f535e76149b9c",
+      "name": "Cable-Knit Pinstripe Skirt Outfit",
+      "description": "A grey-brown cable-knit cropped sweater paired with a dark grey pinstriped high-waisted skirt featuring a buttoned front placket and a braided rope belt with a hanging cloth detail.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/7f535e76149b9c.jpg",
+      "thumb": "thumbs2/7f535e76149b9c.jpg",
+      "addedAt": 1798296666646
+    },
+    {
+      "id": "ae5cf1cd425259",
+      "name": "Olive Knit Gingham Outfit",
+      "description": "A dark olive-grey V-neck knit vest layered over a brown-and-white gingham collared shirt with rolled sleeves, paired with a matching gingham skirt and cinched with a wide brown leather belt.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/ae5cf1cd425259.jpg",
+      "thumb": "thumbs2/ae5cf1cd425259.jpg",
+      "addedAt": 1798296649000
+    },
     {
       "id": "6b89ebb318d9d7",
       "name": "Black Velvet Beaded Fur Gown",
