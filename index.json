@@ -1,7 +1,607 @@
 {
   "version": 1,
-  "updatedAt": 1798629774895,
+  "updatedAt": 1798658747278,
   "items": [
+    {
+      "id": "41db5d30eaedb4",
+      "name": "Navy Gold Star Holiday Vest Set",
+      "description": "A navy velvet Christmas-themed outfit featuring an open-front vest with gold star embroidery and chains, matching star-embroidered shorts, a gold-star bow tie, and a Santa hat with white fur trim.",
+      "type": "other",
+      "gender": "male",
+      "image": "items2/41db5d30eaedb4.jpg",
+      "thumb": "thumbs2/41db5d30eaedb4.jpg",
+      "addedAt": 1798658747278
+    },
+    {
+      "id": "acbfd33cedaece",
+      "name": "Green Velvet Snowflake Corset Set",
+      "description": "An olive green velvet hooded cropped jacket with white snowflake motifs and red patterned trim, layered over a red-and-white snowflake corset top, paired with matching wide-leg velvet pants with red patterned side stripes.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/acbfd33cedaece.jpg",
+      "thumb": "thumbs2/acbfd33cedaece.jpg",
+      "addedAt": 1798658730641
+    },
+    {
+      "id": "2ab26ae8dca68a",
+      "name": "Sage Draped Floral Gown",
+      "description": "A sage green strapless floor-length gown with ruched bodice draping, a cascading side sash, and a pink floral appliqué.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/2ab26ae8dca68a.jpg",
+      "thumb": "thumbs2/2ab26ae8dca68a.jpg",
+      "addedAt": 1798658710337
+    },
+    {
+      "id": "debb175ba527cb",
+      "name": "Bowie Tee Plaid Shorts Set",
+      "description": "A cream David Bowie graphic t-shirt with a red lightning bolt, paired with navy-and-white plaid drawstring shorts.",
+      "type": "home",
+      "gender": "male",
+      "image": "items2/debb175ba527cb.jpg",
+      "thumb": "thumbs2/debb175ba527cb.jpg",
+      "addedAt": 1798658690512
+    },
+    {
+      "id": "4f604bacdaea27",
+      "name": "Yellow Chiffon Floral Gown",
+      "description": "A pale yellow floor-length chiffon gown with a ruffled bodice, sheer flared sleeves, a large floral shoulder appliqué, and a flowing layered train.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/4f604bacdaea27.jpg",
+      "thumb": "thumbs2/4f604bacdaea27.jpg",
+      "addedAt": 1798658674255
+    },
+    {
+      "id": "8dffbbf43d404a",
+      "name": "Floral Chiffon Appliqué Gown",
+      "description": "A sheer multicolored floral chiffon gown with a square neckline, floral-appliqué shoulders, and ruffled three-quarter sleeves.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/8dffbbf43d404a.jpg",
+      "thumb": "thumbs2/8dffbbf43d404a.jpg",
+      "addedAt": 1798658655797
+    },
+    {
+      "id": "859fd44037b3e8",
+      "name": "Red Poppy Slip Mini Dress",
+      "description": "A red and pink poppy-print slip mini dress with thin straps and a ruffled hem.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/859fd44037b3e8.jpg",
+      "thumb": "thumbs2/859fd44037b3e8.jpg",
+      "addedAt": 1798658637333
+    },
+    {
+      "id": "7d3ad9546526d1",
+      "name": "Pop-Art Monroe Mini Dress",
+      "description": "A sleeveless mini dress with an all-over pop-art Marilyn Monroe print in yellow, red, and white.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/7d3ad9546526d1.jpg",
+      "thumb": "thumbs2/7d3ad9546526d1.jpg",
+      "addedAt": 1798658617886
+    },
+    {
+      "id": "3bcdbd170aeb68",
+      "name": "Cherry Print Mini Dress",
+      "description": "A cream sleeveless scoop-neck mini dress with an all-over red cherry print.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/3bcdbd170aeb68.jpg",
+      "thumb": "thumbs2/3bcdbd170aeb68.jpg",
+      "addedAt": 1798658601401
+    },
+    {
+      "id": "dbaa3edc7aad1b",
+      "name": "Black Floral Bird Mini Dress",
+      "description": "A black short-sleeve scoop-neck mini dress with pink cherry blossom and white bird prints, fading into a cream hem with a white ruffle detail.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/dbaa3edc7aad1b.jpg",
+      "thumb": "thumbs2/dbaa3edc7aad1b.jpg",
+      "addedAt": 1798658584716
+    },
+    {
+      "id": "7337bb2ed9e08f",
+      "name": "Rose Print Black Pencil Skirt Dress",
+      "description": "A cream and black rose-print short-sleeve bodice with a split V-neck, paired with a black button-front pencil skirt cinched with a black belt.",
+      "type": "work",
+      "gender": "female",
+      "image": "items2/7337bb2ed9e08f.jpg",
+      "thumb": "thumbs2/7337bb2ed9e08f.jpg",
+      "addedAt": 1798658566990
+    },
+    {
+      "id": "b1b7e9c108e8c5",
+      "name": "Grey Blouse Purple Embroidered Skirt Outfit",
+      "description": "A light grey pleated long-sleeve blouse with tied cuffs and neck scarf, paired with a high-waisted dusty purple velvet embroidered skirt with a front slit.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/b1b7e9c108e8c5.jpg",
+      "thumb": "thumbs2/b1b7e9c108e8c5.jpg",
+      "addedAt": 1798658550136
+    },
+    {
+      "id": "d8c4e7f5f9b86c",
+      "name": "Orange Shirt Brown Cargo Outfit",
+      "description": "An orange button-up shirt worn open over a white tank top, paired with brown cargo pants and white sneakers.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/d8c4e7f5f9b86c.jpg",
+      "thumb": "thumbs2/d8c4e7f5f9b86c.jpg",
+      "addedAt": 1798658533204
+    },
+    {
+      "id": "b5b3aae1a13ccf",
+      "name": "Grey Fur Coat Red Tie Outfit",
+      "description": "A long grey fur coat with a wide shawl collar, layered over a white shirt and a red patterned tie.",
+      "type": "outer",
+      "gender": "male",
+      "image": "items2/b5b3aae1a13ccf.jpg",
+      "thumb": "thumbs2/b5b3aae1a13ccf.jpg",
+      "addedAt": 1798658516829
+    },
+    {
+      "id": "f55b11cdcd428f",
+      "name": "Grey Graphic Tee Plaid Shorts Set",
+      "description": "A dark grey graphic t-shirt with white lettering and doodles, paired with dark plaid shorts and patterned black-and-white socks.",
+      "type": "home",
+      "gender": "unisex",
+      "image": "items2/f55b11cdcd428f.jpg",
+      "thumb": "thumbs2/f55b11cdcd428f.jpg",
+      "addedAt": 1798658495468
+    },
+    {
+      "id": "7aeeba6dd7b4fa",
+      "name": "Periwinkle Tee Navy Leggings Set",
+      "description": "A periwinkle oversized t-shirt layered over navy long sleeves, paired with navy leggings, white socks, and white sneakers.",
+      "type": "sport",
+      "gender": "female",
+      "image": "items2/7aeeba6dd7b4fa.jpg",
+      "thumb": "thumbs2/7aeeba6dd7b4fa.jpg",
+      "addedAt": 1798658459228
+    },
+    {
+      "id": "bea8c2fe6defdb",
+      "name": "Pepsi Camisole Shorts Set",
+      "description": "A white-and-blue striped Pepsi camisole with red lace trim, paired with white Pepsi-print shorts.",
+      "type": "home",
+      "gender": "female",
+      "image": "items2/bea8c2fe6defdb.jpg",
+      "thumb": "thumbs2/bea8c2fe6defdb.jpg",
+      "addedAt": 1798658438057
+    },
+    {
+      "id": "932db2ec67bc19",
+      "name": "Cream Blazer Denim Shirt Rust Trousers Outfit",
+      "description": "A cream double-breasted blazer with gold buttons, layered over a blue denim button-up shirt and a striped silk neck scarf, paired with rust-brown tailored trousers and black leather horsebit loafers.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items2/932db2ec67bc19.jpg",
+      "thumb": "thumbs2/932db2ec67bc19.jpg",
+      "addedAt": 1798658410092
+    },
+    {
+      "id": "8b07d4c9fe51b2",
+      "name": "Brown Blazer Orange Shirt Khaki Trousers Outfit",
+      "description": "An oversized dark brown blazer layered over a bright orange button-up shirt with patterned inner placket detail, tucked into khaki pleated trousers with a black belt.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items2/8b07d4c9fe51b2.jpg",
+      "thumb": "thumbs2/8b07d4c9fe51b2.jpg",
+      "addedAt": 1798658393767
+    },
+    {
+      "id": "1d1aaaaee48e9e",
+      "name": "Grey Dino Tee Plaid Shorts Set",
+      "description": "A heather grey short-sleeve t-shirt with a large black dinosaur graphic, paired with blue, black, and white plaid cargo shorts.",
+      "type": "home",
+      "gender": "male",
+      "image": "items2/1d1aaaaee48e9e.jpg",
+      "thumb": "thumbs2/1d1aaaaee48e9e.jpg",
+      "addedAt": 1798658367307
+    },
+    {
+      "id": "ec51bbaa5b3f5b",
+      "name": "Cream Quilted Cat Appliqué Dress",
+      "description": "A cream sleeveless quilted A-line dress with red heart embroidery along the neckline, a patchwork pocket detail, and a large black-and-white cat appliqué on the skirt.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/ec51bbaa5b3f5b.jpg",
+      "thumb": "thumbs2/ec51bbaa5b3f5b.jpg",
+      "addedAt": 1798658347905
+    },
+    {
+      "id": "ecde0bf1821578",
+      "name": "Green Rabbit Print Mini Dress",
+      "description": "An olive green long-sleeve mini dress with a white rabbit and floral print, a square neckline, and a long red-and-olive patterned scarf.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/ecde0bf1821578.jpg",
+      "thumb": "thumbs2/ecde0bf1821578.jpg",
+      "addedAt": 1798658329084
+    },
+    {
+      "id": "892de2fedc49aa",
+      "name": "Floral Ladybug Jacket Pleated Skirt Outfit",
+      "description": "A cream zip-up bomber jacket printed with red flowers, ladybugs, and black graphic motifs, layered over a cream and navy pleated mini skirt, paired with olive green buttoned knee-high boots and red patterned glasses.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/892de2fedc49aa.jpg",
+      "thumb": "thumbs2/892de2fedc49aa.jpg",
+      "addedAt": 1798658313513
+    },
+    {
+      "id": "b14dced5c12ad7",
+      "name": "Red Cat-Ear Fur Jacket Outfit",
+      "description": "A red faux fur hooded jacket with cat ears and black pom-pom closures, paired with a black-and-red patterned midi skirt with a red fur hem, striped socks, and chunky red-and-black shoes.",
+      "type": "outer",
+      "gender": "female",
+      "image": "items2/b14dced5c12ad7.jpg",
+      "thumb": "thumbs2/b14dced5c12ad7.jpg",
+      "addedAt": 1798658281243
+    },
+    {
+      "id": "ab1a2203522d4d",
+      "name": "Pastel Floral Knit Pink Trousers Outfit",
+      "description": "A pastel blue floral jacquard knit sweater paired with light pink wide-leg pleated trousers, accessorized with a pink beret, flower-shaped sunglasses, a green mini handbag, white-and-pink Nike sneakers, and a floral phone case.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/ab1a2203522d4d.jpg",
+      "thumb": "thumbs2/ab1a2203522d4d.jpg",
+      "addedAt": 1798658252275
+    },
+    {
+      "id": "1fc980dfea97ee",
+      "name": "Lavender Suit Green Shirt Outfit",
+      "description": "A lavender two-piece suit with a single-breasted jacket and flat-front trousers, worn with a light green collared shirt, a brown geometric-patterned tie, a black belt, and brown leather dress shoes.",
+      "type": "formal",
+      "gender": "male",
+      "image": "items2/1fc980dfea97ee.jpg",
+      "thumb": "thumbs2/1fc980dfea97ee.jpg",
+      "addedAt": 1798658233863
+    },
+    {
+      "id": "f51dd2bbdcf9bf",
+      "name": "Teal Waistcoat Striped Shirt Outfit",
+      "description": "A dark teal buttoned waistcoat with gold buttons and four welt pockets, paired with matching pleated trousers, a cream-and-brown striped shirt, a green striped tie, a dark grey fedora, and brown leather shoes.",
+      "type": "vintage",
+      "gender": "male",
+      "image": "items2/f51dd2bbdcf9bf.jpg",
+      "thumb": "thumbs2/f51dd2bbdcf9bf.jpg",
+      "addedAt": 1798658213627
+    },
+    {
+      "id": "c8ac6d315b80ef",
+      "name": "Rust Overcoat Olive Trousers Outfit",
+      "description": "A rust-brown long overcoat layered over a blue-and-white striped button-up shirt with rolled sleeves, paired with olive green cuffed trousers, a brown braided leather belt, and navy-and-white striped saddle shoes.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/c8ac6d315b80ef.jpg",
+      "thumb": "thumbs2/c8ac6d315b80ef.jpg",
+      "addedAt": 1798658195820
+    },
+    {
+      "id": "cfa53dadfe5ce7",
+      "name": "Grey Shawl Sweater Pleated Trousers Outfit",
+      "description": "A light grey shawl-collar pullover sweater layered over a beige collared shirt with a grey patterned neck scarf, tucked into taupe pleated wide-leg trousers with a tan leather belt.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/cfa53dadfe5ce7.jpg",
+      "thumb": "thumbs2/cfa53dadfe5ce7.jpg",
+      "addedAt": 1798658178592
+    },
+    {
+      "id": "c9fe1ab0d62b4e",
+      "name": "Brown Cardigan Taupe Trousers Outfit",
+      "description": "A dark brown buttoned knit cardigan layered over a collared V-neck top, paired with light taupe pleated trousers.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/c9fe1ab0d62b4e.jpg",
+      "thumb": "thumbs2/c9fe1ab0d62b4e.jpg",
+      "addedAt": 1798658161696
+    },
+    {
+      "id": "c6daff7e9c65ee",
+      "name": "Black Cutout Slip Gown",
+      "description": "A black floor-length slip gown with thin spaghetti straps, a V-neckline, and high side cutouts, worn over a black bodysuit and sheer black tights with black shoes.",
+      "type": "other",
+      "gender": "female",
+      "image": "items2/c6daff7e9c65ee.jpg",
+      "thumb": "thumbs2/c6daff7e9c65ee.jpg",
+      "addedAt": 1798658144374
+    },
+    {
+      "id": "4728c30adddcc2",
+      "name": "Purple Studded Coat Ruffle Shirt Outfit",
+      "description": "A long purple coat with a silver-studded epaulette on one shoulder, layered over a white ruffled high-collared shirt, black trousers with white buttons, white gloves, and black shoes.",
+      "type": "vintage",
+      "gender": "male",
+      "image": "items2/4728c30adddcc2.jpg",
+      "thumb": "thumbs2/4728c30adddcc2.jpg",
+      "addedAt": 1798658117320
+    },
+    {
+      "id": "addfaf4d6cd17f",
+      "name": "Rust Green Patchwork Dress Outfit",
+      "description": "A long sheer rust, green, and patterned patchwork dress with wide flared sleeves and ruffled cuffs, accessorized with a matching patterned scarf, green velvet knee-high stiletto boots, a rust leather handbag with a gold chain, and gold hoop earrings.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/addfaf4d6cd17f.jpg",
+      "thumb": "thumbs2/addfaf4d6cd17f.jpg",
+      "addedAt": 1798658099143
+    },
+    {
+      "id": "9fbbacdf14af33",
+      "name": "Charcoal Fur Collar Coat Dress",
+      "description": "A charcoal grey fitted wool coat dress with a large grey fur shawl collar, ornate braided frog closures along the waist and cuffs, and a long split draped skirt over a dark grey underskirt.",
+      "type": "outer",
+      "gender": "female",
+      "image": "items2/9fbbacdf14af33.jpg",
+      "thumb": "thumbs2/9fbbacdf14af33.jpg",
+      "addedAt": 1798658081495
+    },
+    {
+      "id": "8da68dcf311c63",
+      "name": "Black Velvet Embroidered Feather-Cuff Coat",
+      "description": "A black velvet knee-length coat with embroidered purple and pink floral motifs, a green embroidered belt with hanging tassels, and black feathered cuffs.",
+      "type": "home",
+      "gender": "unisex",
+      "image": "items2/8da68dcf311c63.jpg",
+      "thumb": "thumbs2/8da68dcf311c63.jpg",
+      "addedAt": 1798658063810
+    },
+    {
+      "id": "c05dd8380b5fd9",
+      "name": "Magenta Paisley Feather-Cuff Robe",
+      "description": "A long magenta, navy, and gold paisley-print robe with a leopard-print shawl collar, a matching tie belt, and bright pink feathered cuffs.",
+      "type": "home",
+      "gender": "female",
+      "image": "items2/c05dd8380b5fd9.jpg",
+      "thumb": "thumbs2/c05dd8380b5fd9.jpg",
+      "addedAt": 1798658039148
+    },
+    {
+      "id": "27af76dc0a58fa",
+      "name": "Pink Cat Dessert Pajama Set",
+      "description": "A pink satin long-sleeve pajama shirt with notched lapels and piping, paired with matching pajama pants, both printed with colorful cats and assorted desserts.",
+      "type": "sleep",
+      "gender": "female",
+      "image": "items2/27af76dc0a58fa.jpg",
+      "thumb": "thumbs2/27af76dc0a58fa.jpg",
+      "addedAt": 1798658022566
+    },
+    {
+      "id": "21f8fb60935ec9",
+      "name": "Blue Beaded Corset Chiffon Gown",
+      "description": "A light blue floor-length fantasy gown with a heavily beaded sheer corset bodice, matching beaded hip draping, flowing chiffon skirt, and detached sheer draped arm sleeves.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/21f8fb60935ec9.jpg",
+      "thumb": "thumbs2/21f8fb60935ec9.jpg",
+      "addedAt": 1798658004538
+    },
+    {
+      "id": "9ff1275a94efff",
+      "name": "Red Tartan Bow Peplum Set",
+      "description": "A red tartan plaid sleeveless top with thin straps, a large red bow at the bust, and a ruffled peplum hem, paired with matching red plaid wide-leg pants with ruffled cuffs.",
+      "type": "home",
+      "gender": "female",
+      "image": "items2/9ff1275a94efff.jpg",
+      "thumb": "thumbs2/9ff1275a94efff.jpg",
+      "addedAt": 1798657982182
+    },
+    {
+      "id": "bf6b6d37ba86cf",
+      "name": "Cream Olive Color-Block Polo Outfit",
+      "description": "A cream and olive-green diagonally color-blocked ribbed long-sleeve polo sweater with a collar and button placket, paired with dark brown pleated trousers, a brown leather belt, and tan suede loafers.",
+      "type": "casual",
+      "gender": "male",
+      "image": "items2/bf6b6d37ba86cf.jpg",
+      "thumb": "thumbs2/bf6b6d37ba86cf.jpg",
+      "addedAt": 1798657964738
+    },
+    {
+      "id": "be00a63afd391f",
+      "name": "White Gold Filigree Mermaid Gown",
+      "description": "A floor-length white satin off-the-shoulder mermaid gown with gold filigree trim at the neckline, a jeweled gold belt with hanging chains, dramatic cape sleeves with gold-edged ruffles, and a decorative gold-and-blue gemstone motif down the front of the skirt.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/be00a63afd391f.jpg",
+      "thumb": "thumbs2/be00a63afd391f.jpg",
+      "addedAt": 1798657948087
+    },
+    {
+      "id": "cea5098fcd2f5c",
+      "name": "White Beaded V-Neck Gown",
+      "description": "A floor-length white gown with a plunging V-neckline, sheer beaded flutter sleeves, an embellished empire waist, and a flowing column skirt with scattered pearl-like beadwork.",
+      "type": "wedding",
+      "gender": "female",
+      "image": "items2/cea5098fcd2f5c.jpg",
+      "thumb": "thumbs2/cea5098fcd2f5c.jpg",
+      "addedAt": 1798657932885
+    },
+    {
+      "id": "f3cafbb8c6dc2f",
+      "name": "Pink Floral Lace Nightgown",
+      "description": "A pink floral-print sleeveless nightgown with lace-trimmed straps, white ribbon bows at the shoulders, ruffled bust and waist trim, and a white lace-edged hem.",
+      "type": "sleep",
+      "gender": "female",
+      "image": "items2/f3cafbb8c6dc2f.jpg",
+      "thumb": "thumbs2/f3cafbb8c6dc2f.jpg",
+      "addedAt": 1798657914546
+    },
+    {
+      "id": "ebd6af162f57ea",
+      "name": "Blue Strawberry Print Dress",
+      "description": "A blue sleeveless knee-length dress with wide straps, a fitted bodice, and a gathered A-line skirt printed with strawberries and white blossoms.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/ebd6af162f57ea.jpg",
+      "thumb": "thumbs2/ebd6af162f57ea.jpg",
+      "addedAt": 1798657898411
+    },
+    {
+      "id": "03f03cbc1ffc4b",
+      "name": "Blue Dog Lover Tee Shorts Set",
+      "description": "A blue short-sleeve t-shirt with \"i love my dog\" lettering and a rhinestone accent, paired with white drawstring shorts printed with colorful \"MY DOG IS CUTER THAN YOURS\" text.",
+      "type": "home",
+      "gender": "female",
+      "image": "items2/03f03cbc1ffc4b.jpg",
+      "thumb": "thumbs2/03f03cbc1ffc4b.jpg",
+      "addedAt": 1798657879015
+    },
+    {
+      "id": "a57f218033bdea",
+      "name": "Yellow Purrfect Kitty Pajama Set",
+      "description": "A yellow polka-dot short-sleeve sleep top with a ruffled hem and a graphic of a crowned kitten with the word \"Purrfect,\" paired with matching yellow kitten-print pajama shorts with a pink drawstring bow.",
+      "type": "sleep",
+      "gender": "female",
+      "image": "items2/a57f218033bdea.jpg",
+      "thumb": "thumbs2/a57f218033bdea.jpg",
+      "addedAt": 1798657857970
+    },
+    {
+      "id": "0e0cb44aa9d533",
+      "name": "Navy Snowflake Pajama Set",
+      "description": "A navy blue and light blue snowflake-patterned long-sleeve pajama top with a buttoned henley neckline, matching pajama pants with solid blue cuffs, and a matching sleep mask.",
+      "type": "sleep",
+      "gender": "female",
+      "image": "items2/0e0cb44aa9d533.jpg",
+      "thumb": "thumbs2/0e0cb44aa9d533.jpg",
+      "addedAt": 1798657842537
+    },
+    {
+      "id": "0c5e6fd0355fbb",
+      "name": "Blue Corset Vest Fantasy Outfit",
+      "description": "A dusty blue fitted corset-style vest with gold front clasps and a pointed hem, layered over a light blue sheer long-sleeve blouse, paired with dark grey fitted pants and tall dark grey lace-up boots.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/0c5e6fd0355fbb.jpg",
+      "thumb": "thumbs2/0c5e6fd0355fbb.jpg",
+      "addedAt": 1798657817989
+    },
+    {
+      "id": "e1570ffbafe68c",
+      "name": "Burgundy Black Tulle Gown",
+      "description": "A floor-length burgundy and black gown with sheer lace short sleeves, a V-neckline, gold-embroidered empire waist trim, and a flowing burgundy tulle overskirt over a black base skirt.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/e1570ffbafe68c.jpg",
+      "thumb": "thumbs2/e1570ffbafe68c.jpg",
+      "addedAt": 1798657801510
+    },
+    {
+      "id": "7fffccaa9dbd01",
+      "name": "Brown Blue Fantasy Robe Outfit",
+      "description": "A brown quilted floor-length fantasy robe with blue-grey shoulder and center-front panels, a silver-trimmed belt with a blue sash, brown gloves, and boots.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/7fffccaa9dbd01.jpg",
+      "thumb": "thumbs2/7fffccaa9dbd01.jpg",
+      "addedAt": 1798657785453
+    },
+    {
+      "id": "4abeeeecfb2a8f",
+      "name": "Black Cream Winter Print Pajama Set",
+      "description": "A black and cream fair-isle patterned cropped camisole with reindeer and snowflake motifs, paired with matching wide-leg drawstring pajama pants.",
+      "type": "home",
+      "gender": "female",
+      "image": "items2/4abeeeecfb2a8f.jpg",
+      "thumb": "thumbs2/4abeeeecfb2a8f.jpg",
+      "addedAt": 1798657770262
+    },
+    {
+      "id": "51b26e1c3bbd28",
+      "name": "Navy Corduroy Teddy Jumper Dress",
+      "description": "A navy blue corduroy sleeveless jumper dress with a teddy bear and flower embroidery on the bodice, ruffled front pockets with strawberry embroidery, and a white lace-trimmed ruffled hem.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/51b26e1c3bbd28.jpg",
+      "thumb": "thumbs2/51b26e1c3bbd28.jpg",
+      "addedAt": 1798657753435
+    },
+    {
+      "id": "bfd58ebeffb902",
+      "name": "Silver Sequin Collar Coat Dress",
+      "description": "A silver jacquard wide-sleeve mini coat dress with a heavily sequined gold and silver V-neck collar and pale pink ribbon bows down the front, layered over a pale pink top and accessorized with a small gold velvet box bag with tassels.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/bfd58ebeffb902.jpg",
+      "thumb": "thumbs2/bfd58ebeffb902.jpg",
+      "addedAt": 1798657737402
+    },
+    {
+      "id": "32ddc3dbed35db",
+      "name": "Mint Quilted Floral Robe Coat",
+      "description": "A floor-length mint green floral quilted robe coat with wide cuffed sleeves and braided trim, accessorized with a pink faux fur heart-shaped bag.",
+      "type": "outer",
+      "gender": "female",
+      "image": "items2/32ddc3dbed35db.jpg",
+      "thumb": "thumbs2/32ddc3dbed35db.jpg",
+      "addedAt": 1798657714695
+    },
+    {
+      "id": "def583680be5ef",
+      "name": "Blue Floral Quilted Coat Dress Outfit",
+      "description": "An oversized light blue quilted coat with large white floral appliqués and long hanging straps, layered over a white embroidered midi dress and paired with glossy blue mid-calf boots.",
+      "type": "outer",
+      "gender": "female",
+      "image": "items2/def583680be5ef.jpg",
+      "thumb": "thumbs2/def583680be5ef.jpg",
+      "addedAt": 1798657700662
+    },
+    {
+      "id": "be12aeaa20f8de",
+      "name": "Tan Edwardian Traveling Coat Outfit",
+      "description": "A tan Edwardian-style traveling coat with black piping and a layered long skirt, worn over a white blouse with a black belt, accessorized with a wide straw hat and cream veil, goggles, burgundy gloves, a brown purse, and black shoes.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items2/be12aeaa20f8de.jpg",
+      "thumb": "thumbs2/be12aeaa20f8de.jpg",
+      "addedAt": 1798657684160
+    },
+    {
+      "id": "758bfe4cffdd0e",
+      "name": "Brown Fur Victorian Coat Dress",
+      "description": "A floor-length brown fur Victorian coat with a matching fur hat, high fur collar, and fur muff, layered over a cream polka-dot skirt with a draped front.",
+      "type": "historical",
+      "gender": "female",
+      "image": "items2/758bfe4cffdd0e.jpg",
+      "thumb": "thumbs2/758bfe4cffdd0e.jpg",
+      "addedAt": 1798657668226
+    },
+    {
+      "id": "f47aad7f230efc",
+      "name": "Cream Lace Overlay Dress",
+      "description": "A cream sleeveless knee-length dress with a floral lace V-shaped overlay on the bodice, a bow detail at the waist, and a matching lace sash hanging down the front, accessorized with a gold pendant necklace.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/f47aad7f230efc.jpg",
+      "thumb": "thumbs2/f47aad7f230efc.jpg",
+      "addedAt": 1798657652466
+    },
+    {
+      "id": "9a3a91fbcb124f",
+      "name": "Grey Utility Jumpsuit",
+      "description": "A slate-grey short-sleeve utility jumpsuit with a notched collar, chest flap pockets, and an elasticized waist, paired with black shoes.",
+      "type": "work",
+      "gender": "male",
+      "image": "items2/9a3a91fbcb124f.jpg",
+      "thumb": "thumbs2/9a3a91fbcb124f.jpg",
+      "addedAt": 1798657618703
+    },
+    {
+      "id": "9ed56810f313fb",
+      "name": "Mauve Draped Capelet Gown",
+      "description": "A floor-length mauve gown with a draped capelet bodice, a deep V-neckline trimmed in gold, ruched detailing at the waist, and a flowing skirt, accessorized with a gold pendant necklace and a red bracelet.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/9ed56810f313fb.jpg",
+      "thumb": "thumbs2/9ed56810f313fb.jpg",
+      "addedAt": 1798657304355
+    },
     {
       "id": "85cf7d584aaf75",
       "name": "Black Tailcoat White Gloves Outfit",
