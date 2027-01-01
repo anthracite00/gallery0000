@@ -1,7 +1,207 @@
 {
   "version": 1,
-  "updatedAt": 1798658747278,
+  "updatedAt": 1798830840556,
   "items": [
+    {
+      "id": "1c0516af2d0e1c",
+      "name": "Bronze Crested Fantasy Armor",
+      "description": "An ornate bronze fantasy plate armor set with a crested face-plate helmet, embossed pauldrons, scale-like cuirass, tassets, bracers, and greaves, layered over a slate-blue tunic and trousers.",
+      "type": "fantasy",
+      "gender": "male",
+      "image": "items2/1c0516af2d0e1c.jpg",
+      "thumb": "thumbs2/1c0516af2d0e1c.jpg",
+      "addedAt": 1798830840556
+    },
+    {
+      "id": "f4670ae9d0d962",
+      "name": "Bear-Head Steel Fantasy Armor",
+      "description": "A grey steel fantasy plate armor set with a bear-head helmet, fur-trimmed pauldrons, embossed breastplate, layered tassets, fur trim, and brown boots, holding a two-handed battle axe.",
+      "type": "fantasy",
+      "gender": "male",
+      "image": "items2/f4670ae9d0d962.jpg",
+      "thumb": "thumbs2/f4670ae9d0d962.jpg",
+      "addedAt": 1798830825537
+    },
+    {
+      "id": "8f4e8450096d48",
+      "name": "Grey Fur-Trimmed Fantasy Armor Set",
+      "description": "A grey steel fantasy plate armor set with a helmet, fur-trimmed pauldrons, embossed breastplate, bracers, fur-covered tassets, and fur-lined greaves and boots.",
+      "type": "fantasy",
+      "gender": "male",
+      "image": "items2/8f4e8450096d48.jpg",
+      "thumb": "thumbs2/8f4e8450096d48.jpg",
+      "addedAt": 1798830808040
+    },
+    {
+      "id": "0beaadd0ad0bbc",
+      "name": "Blue Puff-Sleeve Ruffle Mini Dress",
+      "description": "A light blue puff-sleeve mini dress with a ruffled tiered skirt, paired with white satin ribbon-tied thigh-high stockings, white ankle-strap heels, and a pearl bracelet.",
+      "type": "casual",
+      "gender": "female",
+      "image": "items2/0beaadd0ad0bbc.jpg",
+      "thumb": "thumbs2/0beaadd0ad0bbc.jpg",
+      "addedAt": 1798830791408
+    },
+    {
+      "id": "bfff8db9fa40dc",
+      "name": "Black White Fur Floral Gown",
+      "description": "A floor-length black long-sleeve gown with a white fur V-neck collar and white, purple, and silver floral embroidery on the skirt.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/bfff8db9fa40dc.jpg",
+      "thumb": "thumbs2/bfff8db9fa40dc.jpg",
+      "addedAt": 1798830772272
+    },
+    {
+      "id": "dfee0eef6e1f4a",
+      "name": "Black Coat Brown Fur Collar Outfit",
+      "description": "A black double-breasted coat with a large brown fur shawl collar, layered over a black turtleneck and paired with grey trousers.",
+      "type": "outer",
+      "gender": "male",
+      "image": "items2/dfee0eef6e1f4a.jpg",
+      "thumb": "thumbs2/dfee0eef6e1f4a.jpg",
+      "addedAt": 1798830753671
+    },
+    {
+      "id": "e3de4ae19fab8a",
+      "name": "White Silver Fantasy Plate Armor",
+      "description": "A white and silver ornate fantasy plate armor set with a hooded helmet, intricate embossed breastplate, pauldrons, gauntlets, tassets, greaves, and sandals, paired with a dark sword.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/e3de4ae19fab8a.jpg",
+      "thumb": "thumbs2/e3de4ae19fab8a.jpg",
+      "addedAt": 1798830730016
+    },
+    {
+      "id": "bd1d45ea8d9036",
+      "name": "Blue Snoopy Hoodie Pajama Set",
+      "description": "A light blue Snoopy zip-up hoodie paired with grey Snoopy-print pajama pants.",
+      "type": "home",
+      "gender": "unisex",
+      "image": "items2/bd1d45ea8d9036.jpg",
+      "thumb": "thumbs2/bd1d45ea8d9036.jpg",
+      "addedAt": 1798830711874
+    },
+    {
+      "id": "d14bb8da0dabfb",
+      "name": "Black Floral Jacquard Cardigan",
+      "description": "A black open-front longline knit cardigan with an all-over magenta, orange, and green floral jacquard pattern.",
+      "type": "home",
+      "gender": "female",
+      "image": "items2/d14bb8da0dabfb.jpg",
+      "thumb": "thumbs2/d14bb8da0dabfb.jpg",
+      "addedAt": 1798830691211
+    },
+    {
+      "id": "78d8b5effba5aa",
+      "name": "Green Holiday Bear Pajama Set",
+      "description": "A dark green short-sleeve t-shirt and matching hoodie, paired with green teddy-bear and candy-cane printed pajama pants and black socks.",
+      "type": "home",
+      "gender": "male",
+      "image": "items2/78d8b5effba5aa.jpg",
+      "thumb": "thumbs2/78d8b5effba5aa.jpg",
+      "addedAt": 1798830671399
+    },
+    {
+      "id": "deaa13b727b60b",
+      "name": "Pink Black Trim Robe Set",
+      "description": "A pale pink satin kimono robe with black trim, a matching belt, and side bow details, layered over a black lace bra.",
+      "type": "underwear",
+      "gender": "female",
+      "image": "items2/deaa13b727b60b.jpg",
+      "thumb": "thumbs2/deaa13b727b60b.jpg",
+      "addedAt": 1798830654470
+    },
+    {
+      "id": "6c2e5c3a1be657",
+      "name": "Blue Shirt Black Lace Briefs",
+      "description": "An oversized slate blue button-up shirt paired with black lace string briefs.",
+      "type": "underwear",
+      "gender": "female",
+      "image": "items2/6c2e5c3a1be657.jpg",
+      "thumb": "thumbs2/6c2e5c3a1be657.jpg",
+      "addedAt": 1798830637400
+    },
+    {
+      "id": "e1c5ce3b4c2bec",
+      "name": "Taupe Linen Shirt Silver Briefs",
+      "description": "A taupe short-sleeve linen button-up shirt with a chest pocket, paired with metallic silver briefs.",
+      "type": "underwear",
+      "gender": "male",
+      "image": "items2/e1c5ce3b4c2bec.jpg",
+      "thumb": "thumbs2/e1c5ce3b4c2bec.jpg",
+      "addedAt": 1798830619928
+    },
+    {
+      "id": "b28c46d809eabf",
+      "name": "Argentina Adidas Tracksuit Set",
+      "description": "A white, light blue, and navy Argentina Adidas zip-up track jacket with black sleeve stripes, paired with matching navy track pants and white sneakers.",
+      "type": "sport",
+      "gender": "male",
+      "image": "items2/b28c46d809eabf.jpg",
+      "thumb": "thumbs2/b28c46d809eabf.jpg",
+      "addedAt": 1798830589189
+    },
+    {
+      "id": "da2f5dd89e19a6",
+      "name": "Teal Circle Print Fur Stole Gown",
+      "description": "A floor-length teal satin gown with black concentric circle patterns, paired with a long white fur-trimmed stole and a matching choker.",
+      "type": "formal",
+      "gender": "female",
+      "image": "items2/da2f5dd89e19a6.jpg",
+      "thumb": "thumbs2/da2f5dd89e19a6.jpg",
+      "addedAt": 1798830569578
+    },
+    {
+      "id": "8c6a268ed5ba9f",
+      "name": "Ivory Tiered Beaded Bridal Gown",
+      "description": "An ivory floor-length bridal gown with long sheer beaded sleeves, a heavily embellished bodice, a tiered ruffled tulle skirt, a matching lace veil, and layered pearl necklaces.",
+      "type": "wedding",
+      "gender": "female",
+      "image": "items2/8c6a268ed5ba9f.jpg",
+      "thumb": "thumbs2/8c6a268ed5ba9f.jpg",
+      "addedAt": 1798830552639
+    },
+    {
+      "id": "bf057eb070ccf5",
+      "name": "White Lace Bell-Sleeve Gown",
+      "description": "A floor-length white lace mermaid gown with a deep V-neckline, long wide bell sleeves, a fitted bodice, and a matching lace veil.",
+      "type": "wedding",
+      "gender": "female",
+      "image": "items2/bf057eb070ccf5.jpg",
+      "thumb": "thumbs2/bf057eb070ccf5.jpg",
+      "addedAt": 1798830535347
+    },
+    {
+      "id": "f0d6e026fa2ef9",
+      "name": "Gold Armor Fantasy Archer Outfit",
+      "description": "A fantasy archer outfit featuring ornate gold plate armor over chainmail, a red patterned tunic, a maroon cape, a gold crown, olive green leggings, brown boots, and a bow with an arrow.",
+      "type": "fantasy",
+      "gender": "female",
+      "image": "items2/f0d6e026fa2ef9.jpg",
+      "thumb": "thumbs2/f0d6e026fa2ef9.jpg",
+      "addedAt": 1798830513202
+    },
+    {
+      "id": "ae12a2ee7b9b77",
+      "name": "Maroon Gold Fantasy Armor Outfit",
+      "description": "A fantasy warrior outfit featuring maroon leather armor with gold ornamentation, a blue floral tunic skirt, a hanging scale maille panel, maroon leather gauntlets and boots, an archer's quiver, a sword, and a gold face-shaped buckler.",
+      "type": "fantasy",
+      "gender": "unisex",
+      "image": "items2/ae12a2ee7b9b77.jpg",
+      "thumb": "thumbs2/ae12a2ee7b9b77.jpg",
+      "addedAt": 1798830495683
+    },
+    {
+      "id": "1aadfd0c7db884",
+      "name": "Red Rose Sheer Lace Gown",
+      "description": "A floor-length sheer grey gown with long bell sleeves, black lace neckline and cuff trim, and an all-over red rose embroidery.",
+      "type": "vintage",
+      "gender": "female",
+      "image": "items2/1aadfd0c7db884.jpg",
+      "thumb": "thumbs2/1aadfd0c7db884.jpg",
+      "addedAt": 1798830468666
+    },
     {
       "id": "41db5d30eaedb4",
       "name": "Navy Gold Star Holiday Vest Set",
